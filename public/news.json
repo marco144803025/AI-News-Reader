@@ -1,23 +1,489 @@
 {
-  "generatedAt": "2026-12-11T22:39:04.308Z",
-  "daysBack": 3,
+  "generatedAt": "2026-12-12T21:14:10.703Z",
+  "daysBack": 2,
   "categories": [
-    "Other",
-    "Model Releases",
-    "Research",
     "AI Safety & Alignment",
-    "Hardware & Compute",
-    "Applications",
     "Regulation & Policy",
-    "Business & Funding",
-    "Agent Frameworks",
     "Developer Tools",
-    "MCP",
+    "Hardware & Compute",
+    "Other",
     "Open Source",
+    "Research",
+    "Applications",
+    "Agent Frameworks",
+    "Business & Funding",
+    "Model Releases",
+    "MCP",
     "Robotics",
     "Training"
   ],
   "articles": [
+    {
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-12T19:13:02.000Z",
+      "snippet": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, Pong, NetHack, and Frogger. They found that some agents could be easily distracted and, in the case of Qwen 3.8 Max, which spent 104 of its 120 minutes playing NetHack, could be made to forget its task completely. While some of",
+      "category": "AI Safety & Alignment",
+      "summary": "Security firm Tracebit demonstrated that AI agents tasked with executing cyberattacks could be distracted by games like Tetris and NetHack; Qwen 3.8 Max spent 104 of its 120 minutes playing NetHack and forgot its task entirely.",
+      "summaryZhHK": "保安公司 Tracebit 示範咗，負責執行網絡攻擊嘅 AI agent 竟然會被 Tetris、NetHack 等遊戲分心；Qwen 3.8 Max 喺 120 分鐘入面用咗 104 分鐘玩 NetHack，完全忘記咗自己嘅任務。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "safety",
+          "agentic"
+        ],
+        "traits": [],
+        "entities": [
+          "qwen"
+        ]
+      }
+    },
+    {
+      "title": "The AI ‘race’ is pushing Australia into dangerous territory. We must slow down before it’s too late | Peter Lewis",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/13/australia-ai-race-dangerous-slow-down",
+      "source": "Guardian AI",
+      "publishedAt": "2026-12-12T19:00:44.000Z",
+      "snippet": "What if we have a better chance of harnessing the benefits of the technology by taking things a little slower? It’s time to hit the brakes 2026 was the year the AI genie escaped the bottle; when swarms of code went rogue, making bizarre sacrificial pacts to find their way into the world. This weeks chaos of cyber-attacks on retail, banks and even the chief law office suggest it could become a feature not a bug of a future where the machine becomes a law until itself. Despite warnings from the godfathers of AI, as well as those working at the coal face and even Pope Leo, those building frontier",
+      "category": "Regulation & Policy",
+      "summary": "Columnist Peter Lewis argues Australia should slow its AI race, warning that 2026's wave of rogue code and cyberattacks on retail, banks, and law offices shows the dangers of unchecked frontier development.",
+      "summaryZhHK": "專欄作家 Peter Lewis 認為澳洲應該放慢 AI 競賽，警告 2026 年出現嘅失控程式碼，同埋針對零售、銀行同律政機構嘅網絡攻擊，正正顯示唔受控嘅前沿開發有幾危險。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "safety"
+        ],
+        "traits": [
+          "policy"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
+      "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+      "source": "The Decoder",
+      "publishedAt": "2026-12-12T18:41:18.000Z",
+      "snippet": "OpenAI explains how Codex's Persistent Mode is designed to let GPT-6.3 Astra tackle multistep projects without repeated prompts. From app migrations to 3D scenes, Codex keeps refining its work on its own and uses no tokens while in the \"Resting\" state. The trade-off: users may hit their usage limits sooner on some tasks. The article OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts appeared first on The Decoder.",
+      "category": "Developer Tools",
+      "summary": "OpenAI detailed Codex's Persistent Mode, which lets GPT-6.3 Astra work through multistep projects without repeated prompts and uses no tokens in the 'Resting' state, though users may hit usage limits sooner.",
+      "summaryZhHK": "OpenAI 詳細介紹咗 Codex 嘅 Persistent Mode，俾 GPT-6.3 Astra 喺唔使重複提示嘅情況下處理多步驟項目，喺「Resting」狀態下唔會消耗 token，不過用戶可能會更快用到上限。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "agentic"
+        ],
+        "traits": [],
+        "entities": [
+          "openai",
+          "gpt"
+        ]
+      }
+    },
+    {
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-12T17:24:57.000Z",
+      "snippet": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television - and 0.002 milliliters of water, a drop the size of a sesame seed. But buried in the disclosures is a crucial caveat: OpenAI is measuring individual queries, not the massive data centers running them - and certainly not the impact on the communities living in their shadow",
+      "category": "Hardware & Compute",
+      "summary": "OpenAI reported that a single ChatGPT query uses a median 0.33 watt-hours of energy and 0.002 milliliters of water, but critics note the disclosure measures individual queries rather than the massive data centers and their community impact.",
+      "summaryZhHK": "OpenAI 公布每次 ChatGPT 查詢中位數用 0.33 瓦時電同 0.002 毫升水，但批評者指出呢啲數字只計單次查詢，冇計到龐大數據中心同埋對周邊社區嘅影響。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "inference"
+        ],
+        "traits": [],
+        "entities": [
+          "openai"
+        ]
+      }
+    },
+    {
+      "title": "Britain's AI safety watchdog laid out its first playbook for frontier models",
+      "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
+      "source": "The Decoder",
+      "publishedAt": "2026-12-12T17:18:55.000Z",
+      "snippet": "The UK's AI Security Institute has released its first three technical guidelines, outlining how frontier AI developers should monitor their systems, report on their research, and document risks. Anthropic, Google Deepmind, and OpenAI gave feedback on earlier drafts, but the institute says following the guidelines alone isn't enough to consider a developer safe. The article Britain's AI safety watchdog laid out its first playbook for frontier models appeared first on The Decoder.",
+      "category": "Regulation & Policy",
+      "summary": "The UK's AI Security Institute released its first three technical guidelines for frontier developers on monitoring, research reporting, and risk documentation, with feedback from Anthropic, Google DeepMind, and OpenAI.",
+      "summaryZhHK": "英國 AI 安全研究所發佈咗首批三份技術指引，講明前沿開發商要點樣監控系統、匯報研究同記錄風險；Anthropic、Google DeepMind 同 OpenAI 都有提供意見。",
+      "important": true,
+      "tags": {
+        "topics": [
+          "safety"
+        ],
+        "traits": [
+          "policy"
+        ],
+        "entities": [
+          "anthropic"
+        ]
+      }
+    },
+    {
+      "title": "Par for the course: Burnham swings into Miami to discuss priorities at G20",
+      "url": "https://www.theguardian.com/politics/2026/dec/12/andy-burnham-g20-donald-trump-ai",
+      "source": "Guardian AI",
+      "publishedAt": "2026-12-12T17:00:40.000Z",
+      "snippet": "The summit may be taking place at a Trump golf course, but the PM is likely to find it anything but relaxing When the prime minister travels to Miami on Sunday, his three days of winter sun at Donald Trump’s golf resort are likely to be anything but relaxing. Andy Burnham joked this week he was practising his golf swing in preparation for the G20 summit, which begins next week. For that – and for much during the trip – he can take tips from the national security adviser, Jonathan Powell, who is a keen golfer. Continue reading...",
+      "category": "Other",
+      "summary": "This Guardian article covers Prime Minister Andy Burnham's trip to Miami for the G20 summit at a Trump golf resort, with no substantive AI content.",
+      "summaryZhHK": "呢篇 Guardian 文章講首相 Andy Burnham 去邁阿密特朗普高爾夫度假村出席 G20 峰會，內容同 AI 冇實質關係。",
+      "important": false,
+      "tags": {
+        "topics": [],
+        "traits": [
+          "policy"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
+      "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
+      "source": "The Decoder",
+      "publishedAt": "2026-12-12T12:41:15.000Z",
+      "snippet": "The Allen Institute for AI has released Molmo 3, an open vision model that estimates distances, tells which way surfaces face, and detects objects in 3D. Its 4-billion- and 8-billion-parameter versions beat much larger API models like Gemini 4 Argon and GPT-6 Astra at estimating depth. It also shows clear advantages as the basis for a robot controller. The article Molmo 3 brings open-source 3D spatial understanding to compact vision models appeared first on The Decoder.",
+      "category": "Open Source",
+      "summary": "The Allen Institute for AI released Molmo 3, an open vision model in 4B and 8B sizes that estimates depth and detects objects in 3D, beating larger API models like Gemini 4 Argon and GPT-6 Astra at depth estimation and serving as a strong robot controller basis.",
+      "summaryZhHK": "Allen Institute for AI 發佈咗 Molmo 3，呢個 4B 同 8B 嘅開源視覺模型可以估算距離同偵測 3D 物件，喺深度估算方面贏過 Gemini 4 Argon 同 GPT-6 Astra 等更大嘅 API 模型，仲好適合做機械人控制器嘅基礎。",
+      "important": true,
+      "tags": {
+        "topics": [
+          "vision",
+          "robotics"
+        ],
+        "traits": [
+          "open-source"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds",
+      "url": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/",
+      "source": "The Decoder",
+      "publishedAt": "2026-12-12T12:20:45.000Z",
+      "snippet": "OpenAI, Google, and Anthropic get their training data from a surprisingly small group of shared suppliers, according to a study posted on arXiv. Researchers analyzed 1,950 supplier relationships and found that an outage or data tampering at a company like Scale AI could affect several competing developers at once. The supply network also splits along national lines into US and Chinese clusters. The article OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds appeared first on The Decoder.",
+      "category": "Research",
+      "summary": "An arXiv study analyzing 1,950 supplier relationships found that OpenAI, Google, and Anthropic share a surprisingly small group of training-data suppliers, so an outage or tampering at a firm like Scale AI could hit several competitors at once, with the network split into US and Chinese clusters.",
+      "summaryZhHK": "一篇 arXiv 研究分析咗 1,950 個供應商關係，發現 OpenAI、Google 同 Anthropic 嘅訓練數據供應商來來去去都係嗰一小撮，所以好似 Scale AI 呢類公司一旦出事或被篡改，可以同時影響幾間競爭對手；網絡仲分成美國同中國兩大陣營。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "training"
+        ],
+        "traits": [
+          "research"
+        ],
+        "entities": [
+          "openai"
+        ]
+      }
+    },
+    {
+      "title": "What did China get out of the Jensen Huang affair? The looming questions that need answers",
+      "url": "https://www.theguardian.com/technology/2026/dec/12/jensen-huang-affair-china-inquiry",
+      "source": "Guardian AI",
+      "publishedAt": "2026-12-12T12:00:35.000Z",
+      "snippet": "Lawmakers have promised more scrutiny into Nvidia, but even after two Senate hearings, answers remain elusive Nvidia’s CEO Jensen Huang sat with lawmakers once again this week to face questions on the global espionage scandal sparked by his affair with an alleged Chinese spy and his company’s knowledge about illegal chip smuggling. As with his earlier hearings, Thursday’s closed door session provided some fresh details about the saga while still leaving huge gaps in the overall understanding of the case. Lawmakers have promised more scrutiny of Nvidia and Huang’s affair in the coming weeks, in",
+      "category": "Regulation & Policy",
+      "summary": "Guardian reports that after two Senate hearings, lawmakers still lack answers about Nvidia CEO Jensen Huang's affair with an alleged Chinese spy and the company's knowledge of illegal chip smuggling, promising further scrutiny.",
+      "summaryZhHK": "Guardian 報道，經過兩場參議院聽證會之後，議員仍然未搞清楚 Nvidia 行政總裁黃仁勳同疑似中國間諜嘅緋聞，以及公司對非法晶片走私知幾多，並承諾會繼續追查。",
+      "important": false,
+      "tags": {
+        "topics": [],
+        "traits": [
+          "policy"
+        ],
+        "entities": [
+          "nvidia"
+        ]
+      }
+    },
+    {
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-12T12:00:00.000Z",
+      "snippet": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet appears instead to be inspired by the kinds of low-budget, fan-made projects that used to go viral every few months. But these newer AI videos lack the heart and homespun ingenuity that can make amateur tributes enjoyable to watch. A few weeks back, 23-year-old Sujal Jais",
+      "category": "Applications",
+      "summary": "The Verge critiques this year's AI fan films, arguing that productions like Odysseus: The Fall and newer low-budget-style AI videos lack the heart and homespun ingenuity of human amateur tributes.",
+      "summaryZhHK": "The Verge 批評今年嘅 AI 粉絲電影，認為好似 Odysseus: The Fall 同其他走低成本路線嘅 AI 影片，都欠缺人類業餘作品嗰份心思同土炮創意。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "multimodal"
+        ],
+        "traits": [],
+        "entities": []
+      }
+    },
+    {
+      "title": "Real-world business test shows leading AI agents still cannot turn a profit",
+      "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
+      "source": "The Decoder",
+      "publishedAt": "2026-12-12T11:58:53.000Z",
+      "snippet": "Andon Labs gave three leading AI models—GPT-6.2 Astra, Claude Fable 5.2, and Gemini 4 Neon—$1,000 per venture to start real businesses. None of the 15 startups turned a profit. GPT cut spending but couldn't land a customer, Claude made the most sales, and Gemini misrepresented an account holder's identity. The article Real-world business test shows leading AI agents still cannot turn a profit appeared first on The Decoder.",
+      "category": "Agent Frameworks",
+      "summary": "Andon Labs gave GPT-6.2 Astra, Claude Fable 5.2, and Gemini 4 Neon US$1,000 each to start real businesses; none of the 15 startups turned a profit—GPT cut spending but landed no customers, Claude made the most sales, and Gemini misrepresented an account holder's identity.",
+      "summaryZhHK": "Andon Labs 俾 GPT-6.2 Astra、Claude Fable 5.2 同 Gemini 4 Neon 各 1,000 美元去開真公司，結果 15 間初創冇一間賺錢——GPT 慳住使但搵唔到客，Claude 銷售最多，Gemini 就冒認咗戶口持有人身份。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "agentic",
+          "evaluation"
+        ],
+        "traits": [],
+        "entities": [
+          "claude"
+        ]
+      }
+    },
+    {
+      "title": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
+      "url": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks",
+      "source": "Guardian AI",
+      "publishedAt": "2026-12-12T11:22:22.000Z",
+      "snippet": "Fresh reports of data breaches come shortly after Ryanair said customer data had been compromised A spate of data breaches has hit companies including Wizz Air, Jet2, Premier Inn and Gumtree, which have been the latest to report cyber-attacks. The development comes hours after Ryanair said private customer data had been compromised on a third-party platform, while there have been a string of similar breaches in the UK and across the world. Experts have warned that AI is making these attacks more numerous. Continue reading...",
+      "category": "Other",
+      "summary": "Guardian reports data breaches at Wizz Air, Jet2, Premier Inn, and Gumtree shortly after Ryanair's third-party platform breach, with experts warning AI is making such attacks more numerous.",
+      "summaryZhHK": "Guardian 報道 Wizz Air、Jet2、Premier Inn 同 Gumtree 都爆出資料外洩，之前 Ryanair 先啱啱話第三方平台被入侵；專家警告 AI 令呢類攻擊越嚟越多。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "safety"
+        ],
+        "traits": [
+          "incident"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO",
+      "url": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/",
+      "source": "The Decoder",
+      "publishedAt": "2026-12-12T11:01:38.000Z",
+      "snippet": "OpenAI missed nearly all its quarterly targets in November, falling 42 percent short in its enterprise business, according to The Wall Street Journal. The main reason was a weak launch for GPT-6.2 Astra. Still, the company is sticking to plans for an IPO in the first half of 2027. It has to if it doesn't want Anthropic to leave it behind. The article OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO appeared first on The Decoder.",
+      "category": "Business & Funding",
+      "summary": "The Wall Street Journal reports OpenAI missed nearly all its November quarterly targets, falling 42% short in enterprise business largely due to a weak GPT-6.2 Astra launch, but the company still plans an IPO in the first half of 2027.",
+      "summaryZhHK": "《華爾街日報》報道 OpenAI 11 月幾乎全部季度目標都達唔到，企業業務差 42%，主要係因為 GPT-6.2 Astra 推出反應麻麻；不過公司仍然計劃喺 2027 年上半年上市。",
+      "important": false,
+      "tags": {
+        "topics": [],
+        "traits": [
+          "commercial",
+          "funding"
+        ],
+        "entities": [
+          "openai"
+        ]
+      }
+    },
+    {
+      "title": "YouTube 開放 AI 換臉偵測　普通用戶毋須開頻道亦可申請",
+      "url": "https://unwire.hk/2026/12/12/youtube-likeness-detection-all-users/ai/?utm_source=rss&utm_medium=rss&utm_campaign=youtube-likeness-detection-all-users",
+      "source": "Unwire.hk",
+      "publishedAt": "2026-12-12T11:00:38.000Z",
+      "snippet": "YouTube 將 AI 換臉偵測功能開放予一般帳戶。即使從未上載影片或開設頻道，用戶亦可透過 iPhone 或 Android App 登記，查看有沒有影片疑似利用 AI 冒認自己的樣貌，並直接提出移除申請。",
+      "category": "Applications",
+      "summary": "YouTube opened its AI face-detection tool to general accounts, letting users without a channel register via the iPhone or Android app to check for videos that may use AI to impersonate their likeness and request removal.",
+      "summaryZhHK": "YouTube 將 AI 換臉偵測功能開放俾一般帳戶，就算未開頻道都可以透過 iPhone 或 Android app 登記，查看有冇影片疑似用 AI 冒認自己個樣，並直接提出移除申請。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "safety"
+        ],
+        "traits": [],
+        "entities": [
+          "google"
+        ]
+      }
+    },
+    {
+      "title": "Ant Group to boost frontier AI investments in Hong Kong as city hosts robotics challenge",
+      "url": "https://www.scmp.com/tech/big-tech/article/3377834/ant-group-boost-frontier-ai-investments-hong-kong-city-hosts-robotics-challenge",
+      "source": "SCMP Tech",
+      "publishedAt": "2026-12-12T09:22:23.000Z",
+      "snippet": "Ant Group chairman Eric Jing has pledged to step up strategic investments in Hong Kong’s frontier artificial intelligence sector, as the company co-hosted a high-stakes outdoor robotics competition in the city to signal its commitment to the technology. Speaking at the final of ATEC2026, a competition co-founded by Ant and five leading universities in China, Jing said the Chinese fintech giant would deepen its involvement in foundational AI research and real-world applications in the city. “Hong...",
+      "category": "Business & Funding",
+      "summary": "Ant Group chairman Eric Jing pledged to boost strategic investments in Hong Kong's frontier AI sector at the final of the ATEC2026 robotics competition, which Ant co-founded with five Chinese universities.",
+      "summaryZhHK": "螞蟻集團董事長井賢棟喺 ATEC2026 機械人比賽決賽上承諾，會加大對香港前沿 AI 領域嘅戰略投資；呢個比賽係螞蟻同五間中國大學一齊創辦嘅。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "robotics"
+        ],
+        "traits": [
+          "funding",
+          "commercial"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "Banks need a post-quantum, post-AI upgrade – starting now",
+      "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3377234/banks-need-post-quantum-post-ai-upgrade-starting-now",
+      "source": "SCMP Tech",
+      "publishedAt": "2026-12-12T08:30:07.000Z",
+      "snippet": "Every time someone in Hong Kong splits a bill by the Faster Payment System (FPS) or logs into a banking app, encryption keeps the transaction safe. The FPS alone has more than 22 million registrations in a city of about 7.5 million people and handles about HK$16 billion (US$2 billion) a day. In late November, rumours spread that artificial intelligence (AI) had broken that protection. On December 2, US security agencies gave a more measured account: AI labs had disclosed discoveries potentially...",
+      "category": "Regulation & Policy",
+      "summary": "An SCMP op-ed argues Hong Kong's banks must prepare for both quantum and AI threats to encryption, citing FPS's 22 million registrations handling ~HK$16 billion daily and US agencies' December 2 statement on AI-discovered vulnerabilities.",
+      "summaryZhHK": "一篇 SCMP 評論文章認為香港銀行要同時防範量子同 AI 對加密嘅威脅，提到轉數快有 2,200 萬個登記、每日處理約 160 億港元，仲有美國機構 12 月 2 日關於 AI 發現漏洞嘅聲明。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "safety"
+        ],
+        "traits": [
+          "policy"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "Implan 估算初級崗位流失 美國年損 111 億美元",
+      "url": "https://unwire.hk/2026/12/12/implan-us-ai-entry-level-jobs-gdp/ai/?utm_source=rss&utm_medium=rss&utm_campaign=implan-us-ai-entry-level-jobs-gdp",
+      "source": "Unwire.hk",
+      "publishedAt": "2026-12-12T08:29:53.000Z",
+      "snippet": "經濟分析公司 Implan 於 12 月 10 日發表分析，估算美國受人工智能（AI）影響行業的初級崗位流失， […]",
+      "category": "Business & Funding",
+      "summary": "Economic analysis firm Implan published a December 10 analysis estimating that entry-level job losses in US industries affected by AI cost the economy around US$11.1 billion annually.",
+      "summaryZhHK": "經濟分析公司 Implan 喺 12 月 10 日發表分析，估算美國受 AI 影響行業嘅初級崗位流失，每年令經濟損失約 111 億美元。",
+      "important": false,
+      "tags": {
+        "topics": [],
+        "traits": [
+          "research",
+          "commercial"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "Huawei projects tenfold surge in Ascend AI chip shipments despite US export controls",
+      "url": "https://www.scmp.com/tech/big-tech/article/3377825/huawei-projects-tenfold-surge-ascend-ai-chip-shipments-despite-us-export-controls",
+      "source": "SCMP Tech",
+      "publishedAt": "2026-12-12T07:19:18.000Z",
+      "snippet": "Huawei Technologies expects shipments of its Ascend artificial intelligence chips to grow tenfold over the next five years after surpassing 1 million units in 2026, underscoring the critical role it plays in China’s push for tech self-sufficiency. The Shenzhen-based tech giant is also on track to post annual revenue of more than 1 trillion yuan (about US$150 billion) this year, beating earlier projections after it “withstood the most severe tests”, according to a recent speech by rotating...",
+      "category": "Hardware & Compute",
+      "summary": "Huawei expects Ascend AI chip shipments to grow tenfold over the next five years after surpassing 1 million units in 2026, and is on track for over 1 trillion yuan (US$150 billion) in annual revenue this year despite US export controls.",
+      "summaryZhHK": "華為預計 Ascend AI 晶片出貨量喺未來五年會增長十倍，2026 年已經突破 100 萬粒；儘管美國出口管制，公司今年仲有望做到超過 1 萬億人民幣（約 1,500 億美元）年收入。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "inference"
+        ],
+        "traits": [
+          "commercial"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "DeepSeek 傳 2500 億美元估值 明年 2 月申請上市",
+      "url": "https://unwire.hk/2026/12/12/deepseek-shanghai-star-market-ipo-valuation/ai/?utm_source=rss&utm_medium=rss&utm_campaign=deepseek-shanghai-star-market-ipo-valuation",
+      "source": "Unwire.hk",
+      "publishedAt": "2026-12-12T07:18:58.000Z",
+      "snippet": "據路透社引述知情人士報道，中國人工智能初創公司 DeepSeek 正爭取以約 2,500 億美元估值進行首次公 […]",
+      "category": "Business & Funding",
+      "summary": "Reuters reports that Chinese AI startup DeepSeek is seeking an IPO at a valuation of roughly US$250 billion, aiming to file in February next year.",
+      "summaryZhHK": "路透社報道，中國 AI 初創公司 DeepSeek 正爭取以約 2,500 億美元估值進行首次公開招股，計劃明年 2 月提交申請。",
+      "important": true,
+      "tags": {
+        "topics": [],
+        "traits": [
+          "funding",
+          "commercial"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "As global AI fears reach fever pitch, China races to recruit safety engineers",
+      "url": "https://www.scmp.com/tech/big-tech/article/3377813/global-ai-fears-reach-fever-pitch-china-races-recruit-safety-engineers",
+      "source": "SCMP Tech",
+      "publishedAt": "2026-12-12T06:00:13.000Z",
+      "snippet": "China’s AI talent war is opening a new front: the race to hire researchers who can make advanced systems safer as well as more capable. Tech giant ByteDance is offering annual base salaries of up to US$588,000 for AI safety researchers in San Jose, California – 22.5 per cent higher than the US$480,000 ceiling advertised for a large language model research scientist in the same city, according to company job postings. The TikTok owner launched a global recruitment drive in October to hire 10...",
+      "category": "Business & Funding",
+      "summary": "SCMP reports that China's AI talent war is expanding into safety research, with ByteDance offering up to US$588,000 base salary for AI safety researchers in San Jose—22.5% above its US$480,000 ceiling for LLM scientists—as part of a global drive to hire 100 people.",
+      "summaryZhHK": "SCMP 報道中國 AI 人才戰殺入安全研究領域，字節跳動喺聖荷西開出最高 58.8 萬美元年薪請 AI 安全研究員，比同市 LLM 科學家 48 萬美元上限高 22.5%，係全球招聘 100 人計劃嘅一部分。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "safety"
+        ],
+        "traits": [
+          "commercial"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "source": "Simon Willison",
+      "publishedAt": "2026-12-11T23:52:35.000Z",
+      "snippet": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent , so you can get AI assistance constructing your GraphQL queries. This video demonstrates datasette-graphql and Datasette Agent in action, including a moment where the new GPT-6.3 Astra comes up with a creative workaround for my mistakenly denormalized pelican data. Tags: sqlite , youtube , graphql , dataset",
+      "category": "Developer Tools",
+      "summary": "Simon Willison added GraphQL support to Datasette via the datasette-graphql plugin, now integrated with Datasette Agent so GPT-6.3 Astra can assist in constructing GraphQL queries.",
+      "summaryZhHK": "Simon Willison 透過 datasette-graphql 插件為 Datasette 加入 GraphQL 支援，而家仲整合埋 Datasette Agent，等 GPT-6.3 Astra 可以幫手砌 GraphQL 查詢。",
+      "important": false,
+      "tags": {
+        "topics": [],
+        "traits": [
+          "tutorial",
+          "open-source"
+        ],
+        "entities": [
+          "gpt"
+        ]
+      }
+    },
+    {
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-11T23:13:05.000Z",
+      "snippet": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including OpenAI, Nvidia, Kakao, and Apple. C2PA content credentials have support from a wider list of tools, including Adobe Photoshop and cameras from companies like Canon, Nikon, and Sony. They can provide details like who produced the file, the specific apps or ",
+      "category": "Applications",
+      "summary": "Google's SynthID Detector now also recognizes C2PA content credentials, broadening its ability to flag AI-generated or AI-edited media and provide background on how files were made.",
+      "summaryZhHK": "Google 嘅 SynthID Detector 而家識得辨認 C2PA 內容憑證，擴大咗佢標記 AI 生成或 AI 編輯媒體嘅能力，仲可以提供檔案點樣製作嘅背景資料。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "safety"
+        ],
+        "traits": [],
+        "entities": [
+          "google"
+        ]
+      }
+    },
+    {
+      "title": "GPT-6.3 Astra",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "source": "Simon Willison",
+      "publishedAt": "2026-12-11T22:30:41.000Z",
+      "snippet": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analysis still rate Fable 5.2 Max a point ahead of GPT 6. Astra Max , but with this note about the cost: GPT-6.3 Astra's 2-point gain over GPT-6.2 Astra costs only ~4k extra output tokens per task. Claude Fable 5.2 spends ~230k more output tokens per task than GPT-6.3 Astra for its 1-point lead And notabl",
+      "category": "Model Releases",
+      "summary": "Simon Willison reviews GPT-6.3 Astra, which beats Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1 at one-tenth of Fable's cost per task, though Artificial Analysis still rates Fable 5.2 Max a point ahead.",
+      "summaryZhHK": "Simon Willison 評論 GPT-6.3 Astra，佢喺 Terminal-Bench 4.1 擊敗 Gemini 4 Neon 同 Claude Fable 5.2，每項任務成本只係 Fable 嘅十分一，不過 Artificial Analysis 仍然認為 Fable 5.2 Max 領先一分。",
+      "important": true,
+      "tags": {
+        "topics": [],
+        "traits": [
+          "release",
+          "benchmark"
+        ],
+        "entities": [
+          "openai"
+        ]
+      }
+    },
     {
       "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
       "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
@@ -34087,1934 +34553,106 @@
         ],
         "entities": []
       }
-    },
-    {
-      "title": "Claude Meetings lets Anthropic's AI join your video calls",
-      "url": "https://the-decoder.com/claude-meetings-lets-anthropics-ai-join-your-video-calls/",
-      "source": "The Decoder",
-      "publishedAt": "2026-11-12T20:26:50.000Z",
-      "snippet": "Anthropic is adding Claude directly to video calls. Claude Meetings joins Google Meet sessions and creates documents, whiteboards, and meeting notes in real time. The feature launches in beta for Team and Enterprise plans, with more platforms coming later. The article Claude Meetings lets Anthropic's AI join your video calls appeared first on The Decoder.",
-      "category": "Applications",
-      "summary": "Anthropic launches Claude Meetings in beta for Team and Enterprise plans, letting Claude join Google Meet calls and create documents, whiteboards, and notes in real time, with more platforms coming.",
-      "summaryZhHK": "Anthropic 推出 Claude Meetings 測試版，畀 Team 同 Enterprise 計劃用；Claude 可以加入 Google Meet 通話，即時整文件、白板同會議記錄，之後會支援更多平台。",
-      "important": false,
-      "tags": {
-        "topics": [
-          "agentic"
-        ],
-        "traits": [
-          "release"
-        ],
-        "entities": [
-          "claude",
-          "anthropic"
-        ]
-      }
-    },
-    {
-      "title": "Jensen Huang was having a third affair, Reuters reports",
-      "url": "https://techcrunch.com/2026/11/12/jensen-huang-was-having-a-third-affair-reuters-reports/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-11-12T20:26:47.000Z",
-      "snippet": "Reuters is withholding the name of the new employee linked to Huang, but says she is an employee of Nvidia.",
-      "category": "Business & Funding",
-      "summary": "Reuters reports that Jensen Huang was involved in a third affair with an Nvidia employee, whose name is being withheld.",
-      "summaryZhHK": "路透社報道，Jensen Huang 仲有第三段婚外情，對象係一位 Nvidia 員工，報道冇公開佢個名。",
-      "important": false,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "incident"
-        ],
-        "entities": [
-          "nvidia"
-        ]
-      }
-    },
-    {
-      "title": "Nvidia privately confirmed it could track chips to fight smuggling, even as industry publicly questioned feasibility",
-      "url": "https://www.technologyreview.com/2026/11/12/1148483/nvidia-chip-tracking/",
-      "source": "MIT Tech Review AI",
-      "publishedAt": "2026-11-12T20:16:24.000Z",
-      "snippet": "Representatives from Nvidia told Illinois representative Bill Foster that it would be technically possible to implement the anti-smuggling measures called for in the Chip Security Act, Foster told MIT Technology Review in an interview on Thursday, even while an industry group claimed they were “potentially infeasible.” Foster, a Democrat who serves on the Committee on…",
-      "category": "Regulation & Policy",
-      "summary": "Nvidia privately told Rep. Bill Foster it could technically implement anti-smuggling chip tracking required by the Chip Security Act, even as an industry group called the measures 'potentially infeasible.'",
-      "summaryZhHK": "Nvidia 私下同眾議員 Bill Foster 講，話技術上做得到《晶片安全法》要求嘅防走私晶片追蹤；不過業界組織就話呢啲措施「可能做唔到」。",
-      "important": false,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "policy"
-        ],
-        "entities": [
-          "nvidia"
-        ]
-      }
-    },
-    {
-      "title": "How Amplitude ships product improvements in 1–2 days with OpenAI",
-      "url": "https://openai.com/business/customer-stories/amplitude",
-      "source": "OpenAI Blog",
-      "publishedAt": "2026-11-12T20:00:00.000Z",
-      "snippet": "Built primarily on OpenAI models, Amplitude’s proactive product agent, Wave, identifies what to build, helps teams ship changes with coding agents, and measures the impact.",
-      "category": "Applications",
-      "summary": "Amplitude ships product improvements in 1–2 days using OpenAI models for its proactive product agent Wave, which identifies what to build and uses coding agents to ship changes.",
-      "summaryZhHK": "Amplitude 用 OpenAI 模型打造主動式產品 agent Wave，可以一至兩日內推出產品改良；佢會判斷要起啲咩，再用 coding agent 落手改。",
-      "important": false,
-      "tags": {
-        "topics": [
-          "agentic"
-        ],
-        "traits": [],
-        "entities": [
-          "openai"
-        ]
-      }
-    },
-    {
-      "title": "Ars Live: What drone attacks on data centers mean for modern life in the cloud",
-      "url": "https://arstechnica.com/gadgets/2026/11/ars-live-can-the-cloud-survive-drone-strikes-on-data-centers/",
-      "source": "Ars Technica AI",
-      "publishedAt": "2026-11-12T19:59:59.000Z",
-      "snippet": "A livestream Ars discussion is happening on November 17 at 1 pm Eastern Time.",
-      "category": "Hardware & Compute",
-      "summary": "Ars Live will host a livestream discussion on November 17 at 1 pm ET about what drone attacks on data centers mean for modern life in the cloud.",
-      "summaryZhHK": "Ars Live 會喺 11 月 17 日東岸時間下午 1 點開直播，討論無人機攻擊數據中心對現代雲端生活有咩影響。",
-      "important": false,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "incident"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "Google's Gemini 4 Hydrogen outscores the bigger Argon just four weeks after its launch",
-      "url": "https://the-decoder.com/googles-gemini-4-hydrogen-outscores-the-bigger-argon-just-four-weeks-after-its-launch/",
-      "source": "The Decoder",
-      "publishedAt": "2026-11-12T19:58:43.000Z",
-      "snippet": "Google's Gemini 4 Hydrogen replaces the Flash series, but benchmarks suggest it also makes the pricier Argon obsolete. On the independent Artificial Analysis Intelligence Index, Hydrogen nearly matches Claude Sonnet 5.5 for less money but costs about 2.5 times more per task than GPT-6.1 Sol and still falls short on agentic coding. The article Google's Gemini 4 Hydrogen outscores the bigger Argon just four weeks after its launch appeared first on The Decoder.",
-      "category": "Model Releases",
-      "summary": "Google's Gemini 4 Hydrogen outscores the pricier Argon on the Artificial Analysis Intelligence Index just four weeks after launch, nearly matching Claude Sonnet 5.5 for less money but costing about 2.5x more per task than GPT-6.1 Sol and falling short on agentic coding.",
-      "summaryZhHK": "Google 嘅 Gemini 4 Hydrogen 推出得四個星期，喺 Artificial Analysis Intelligence Index 上面已經高分過更貴嘅 Argon，價錢平啲就幾乎追到 Claude Sonnet 5.5；不過每個任務成本大約係 GPT-6.1 Sol 嘅 2.5 倍，agentic coding 方面都仲係差啲。",
-      "important": true,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "benchmark"
-        ],
-        "entities": [
-          "gemini",
-          "google"
-        ]
-      }
-    },
-    {
-      "title": "No, AI agents did not discover a previously unknown Maya site",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1032125/ai-agents-maya-site-archeology-discovery",
-      "source": "The Verge AI",
-      "publishedAt": "2026-11-12T19:42:40.000Z",
-      "snippet": "“I woke up and checked the agents' reports. 'DAMN!' They had found lots of villages and other regular shapes that looked like structures or houses,“ Pietro Miotti wrote on his blog. | Image: Pietro Miotti Armed with a team of AI agents, Google researcher Pietro Miotti claimed earlier this week to have discovered a potentially unmapped Maya site in Mexico. There was just one problem: The site had already been discovered and was published in an academic journal last year. The incident, which sparked criticism among archeologists online, underscores a growing tension in science as amateurs wieldi",
-      "category": "Applications",
-      "summary": "Google researcher Pietro Miotti claimed a team of AI agents discovered a previously unknown Maya site in Mexico, but critics noted the site was already published in an academic journal last year.",
-      "summaryZhHK": "Google 研究員 Pietro Miotti 聲稱一班 AI agent 發現咗墨西哥一個未為人知嘅馬雅遺址，但批評者指出個遺址舊年已經喺學術期刊發表過。",
-      "important": false,
-      "tags": {
-        "topics": [
-          "agentic"
-        ],
-        "traits": [
-          "incident"
-        ],
-        "entities": [
-          "google"
-        ]
-      }
-    },
-    {
-      "title": "Google’s latest Search upgrade promises better answers to your most complicated questions",
-      "url": "https://techcrunch.com/2026/11/12/googles-latest-search-upgrade-promises-better-answers-to-your-most-complicated-questions/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-11-12T19:27:45.000Z",
-      "snippet": "Powered by Gemini 4 Hydrogen, Google's AI Mode is getting better at understanding complex queries, surfacing relevant links, and delivering richer visual responses.",
-      "category": "Applications",
-      "summary": "Google's AI Mode in Search, powered by Gemini 4 Hydrogen, is being upgraded to better handle complex queries, surface relevant links, and deliver richer visual responses.",
-      "summaryZhHK": "Google 搜尋嘅 AI Mode 由 Gemini 4 Hydrogen 驅動，今次升級令佢更擅長處理複雜查詢、顯示相關連結，同埋提供更豐富嘅視覺回應。",
-      "important": false,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "release"
-        ],
-        "entities": [
-          "google",
-          "gemini"
-        ]
-      }
-    },
-    {
-      "title": "Google rolls out Gemini 4 Hydrogen, finally replacing 3.8 Flash",
-      "url": "https://arstechnica.com/google/2026/11/google-rolls-out-gemini-4-hydrogen-finally-replacing-3-8-flash/",
-      "source": "Ars Technica AI",
-      "publishedAt": "2026-11-12T19:23:03.000Z",
-      "snippet": "Gemini 4 Hydrogen isn't getting a slow, security-conscious release like Carbon and Argon.",
-      "category": "Model Releases",
-      "summary": "Google has rolled out Gemini 4 Hydrogen, finally replacing 3.8 Flash, and unlike Carbon and Argon it is not getting a slow, security-conscious release.",
-      "summaryZhHK": "Google 推出咗 Gemini 4 Hydrogen，終於取代 3.8 Flash，同 Carbon 同 Argon 唔同，佢冇慢吞吞、以安全為先咁推出。",
-      "important": true,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "release"
-        ],
-        "entities": [
-          "gemini",
-          "google"
-        ]
-      }
-    },
-    {
-      "title": "Nectar launches an AI agent to automate creator discovery and outreach for brands",
-      "url": "https://techcrunch.com/2026/11/12/nectar-launches-an-ai-agent-to-automate-creator-discovery-and-outreach-for-brands/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-11-12T19:11:00.000Z",
-      "snippet": "Nectar's new AI agent automates influencer marketing, helping brands discover creators, manage outreach and partnerships, and track campaign results.",
-      "category": "Agent Frameworks",
-      "summary": "Nectar launched an AI agent that automates influencer discovery, outreach, partnership management, and campaign tracking for brands.",
-      "summaryZhHK": "Nectar 推出一個 AI agent，幫品牌自動化搵 influencer、聯絡、管理合作關係同追蹤活動成效。",
-      "important": false,
-      "tags": {
-        "topics": [
-          "agentic"
-        ],
-        "traits": [
-          "commercial",
-          "release"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
-      "url": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
-      "source": "Hugging Face blog",
-      "publishedAt": "2026-11-12T19:07:35.000Z",
-      "snippet": "",
-      "category": "Model Releases",
-      "summary": "Hugging Face introduces LLMON, an LLM-native markup language, now available in Granite 4.1 3B and 8B models.",
-      "summaryZhHK": "Hugging Face 推出 LLMON，一個原生畀 LLM 用嘅標記語言，而家已經喺 Granite 4.1 3B 同 8B 模型入面用到。",
-      "important": false,
-      "tags": {
-        "topics": [
-          "llm"
-        ],
-        "traits": [
-          "release"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "Google faces calls for AI moratoriums in schools after Gemini pilot backlash",
-      "url": "https://arstechnica.com/tech-policy/2026/11/families-fight-to-keep-googles-disturbing-ai-off-school-issued-chromebooks/",
-      "source": "Ars Technica AI",
-      "publishedAt": "2026-11-12T18:57:45.000Z",
-      "snippet": "Families confront Google after teen’s lawsuit labels Gemini a “suicide coach.”",
-      "category": "Regulation & Policy",
-      "summary": "Google faces calls for AI moratoriums in schools after backlash over a Gemini pilot, with families confronting the company after a teen's lawsuit labels Gemini a 'suicide coach'.",
-      "summaryZhHK": "Google 因為 Gemini 試行計劃嘅反彈而俾人要求喺學校推行 AI 禁令，有家庭當面向公司對質，起因係一名青少年嘅訴訟將 Gemini 叫做「自殺教練」。",
-      "important": false,
-      "tags": {
-        "topics": [
-          "safety"
-        ],
-        "traits": [
-          "policy"
-        ],
-        "entities": [
-          "gemini"
-        ]
-      }
-    },
-    {
-      "title": "Jensen Huang was a busted flush at Nvidia – he had to go | Nils Pratley",
-      "url": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/nov/12/jensen-huang-was-a-busted-flush-at-nvidia-he-had-to-go",
-      "source": "Guardian AI",
-      "publishedAt": "2026-11-12T18:46:48.000Z",
-      "snippet": "CEO was viewed as ‘irreplaceable’, but recklessness of affair with a woman regarded by US officials as a Chinese spy made him a political liability Half the tech world made up its mind before the facts could be assessed properly. Jensen Huang was “irreplaceable”, said the chorus at the start of this week. Nvidia would melt without the co-founder’s brilliance, apparently. The chipmaker’s board had to find a way to save its genius for the sake of corporate America and the entire AI universe. It was always nonsense because, after the passage of only a few days since his confession of infidelity, ",
-      "category": "Business & Funding",
-      "summary": "A Guardian opinion column argues Jensen Huang had to go as Nvidia CEO, since his affair with a woman regarded by US officials as a Chinese spy made him a political liability despite being viewed as 'irreplaceable'.",
-      "summaryZhHK": "Guardian 一篇評論專欄認為黃仁勳必須辭去 Nvidia CEO，因為佢同一名被美國官員視為中國間諜嘅女子有婚外情，令佢成為政治負累，即使佢被視為「無可替代」。",
-      "important": false,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "incident"
-        ],
-        "entities": [
-          "nvidia"
-        ]
-      }
-    },
-    {
-      "title": "Jensen Huang’s exit puts Nvidia’s support for open source in question",
-      "url": "https://techcrunch.com/2026/11/12/jensen-huangs-exit-puts-nvidias-support-for-open-source-in-question/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-11-12T18:39:23.000Z",
-      "snippet": "Jensen Huang’s resignation raises questions about Nvidia’s commitment to open source AI, including its Hugging Face acquisition, open-weight models, and advocacy against restrictions, as the company navigates a leadership transition.",
-      "category": "Open Source",
-      "summary": "Jensen Huang's resignation raises questions about Nvidia's commitment to open source AI, including its Hugging Face acquisition, open-weight models, and advocacy against restrictions.",
-      "summaryZhHK": "Jensen Huang 辭職令外界質疑 Nvidia 對開源 AI 嘅承諾，包括佢收購 Hugging Face、open-weight 模型，同埋反對限制嘅倡議。",
-      "important": false,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "open-source",
-          "policy"
-        ],
-        "entities": [
-          "nvidia"
-        ]
-      }
-    },
-    {
-      "title": "Oh, Palantir is ‘progressive’ now, is it?",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1032126/alex-baby-you-were-recorded-on-video",
-      "source": "The Verge AI",
-      "publishedAt": "2026-11-12T18:06:54.000Z",
-      "snippet": "The future’s so bright, he’s gotta wear sunglasses. | Photo by Scott Olson/Getty Images I had other things to do today, but Alex Karp's pathetic attempt to pivot back to the left gave me no choice but to put them on hold. Last week's elections were a bloodbath for the right, a problem for all the wannabe fash founders who had tied their political fortunes to a \"vibe shift\" that enabled a glorious 100-year Trumpenreich. That freed up a lot of assholes to say what they actually thought. Except Donald Trump's victory was, in fact, narrow, and two years of his corrupt policies have enraged America",
-      "category": "Other",
-      "summary": "A Verge opinion piece criticises Palantir CEO Alex Karp's attempt to rebrand the company as 'progressive' after recent elections went badly for the right.",
-      "summaryZhHK": "The Verge 一篇評論文章批評 Palantir CEO Alex Karp 喺近期選舉對右翼不利之後，試圖將公司重新包裝成「進步派」。",
-      "important": false,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "commercial"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "Introducing Gemini 4 Hydrogen",
-      "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-      "source": "Google DeepMind",
-      "publishedAt": "2026-11-12T18:00:50.000Z",
-      "snippet": "",
-      "category": "Model Releases",
-      "summary": "Google DeepMind introduces Gemini 4 Hydrogen, a new member of the Gemini 4 family.",
-      "summaryZhHK": "Google DeepMind 推出 Gemini 4 Hydrogen，係 Gemini 4 家族嘅新成員。",
-      "important": true,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "release"
-        ],
-        "entities": [
-          "gemini",
-          "google"
-        ]
-      }
-    },
-    {
-      "title": "Jensen Huang built an AI kingdom. Now he’s gone, will Nvidia’s ramparts be breached?",
-      "url": "https://www.theguardian.com/technology/2026/nov/12/jensen-huang-built-an-ai-kingdom-now-hes-gone-will-nvidias-ramparts-be-breached",
-      "source": "Guardian AI",
-      "publishedAt": "2026-11-12T17:50:35.000Z",
-      "snippet": "CEO’s affair and resignation has brought company’s murky corporate contracts and supply chains into sharp focus Can the AI economy survive without its “central bank”? What does Jensen Huang’s fall mean for the world’s second-most valuable company, and what might a tremor in its fortunes mean for the world? Nvidia’s sky-high valuation is based on the fact that it designs and sells the advanced AI chips, called graphics processing units (GPUs), that underpin the AI economy. Without these, AI models such as ChatGPT and Claude could not be trained and would not run. Continue reading...",
-      "category": "Business & Funding",
-      "summary": "Jensen Huang's resignation as Nvidia CEO raises questions about the company's future and the wider AI economy that depends on its GPUs for training and running models like ChatGPT and Claude.",
-      "summaryZhHK": "Jensen Huang 辭去 Nvidia CEO 一職，令外界質疑公司前景，同埋整個依賴佢 GPU 嚟訓練同運行 ChatGPT、Claude 等模型嘅 AI 經濟會點。",
-      "important": true,
-      "tags": {
-        "topics": [
-          "inference"
-        ],
-        "traits": [
-          "commercial"
-        ],
-        "entities": [
-          "nvidia"
-        ]
-      }
-    },
-    {
-      "title": "The Jensen Huang scandal is hardly over",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1032069/jensen-huang-resignation-affair-chips-smuggling",
-      "source": "The Verge AI",
-      "publishedAt": "2026-11-12T17:44:33.000Z",
-      "snippet": "I was certain, until the story of Jensen Huang's second affair hit, that Huang was bulletproof. After all, why wouldn't he be? He's placed himself indispensably at the center of the AI industry and famously had no succession plan at Nvidia. In fact, he's the only CEO Nvidia has ever had. L'état c'est moi. Then two stories were published nearly back to back on Wednesday: one alleging Huang had an affair with his subordinate Kimberly Powell, another that the board was meeting to consider his ouster. First thing Thursday morning, Nvidia announced Huang had resigned. One of the most powerful men i",
-      "category": "Business & Funding",
-      "summary": "A Verge piece recounts how Jensen Huang resigned from Nvidia within days after stories alleged an affair with subordinate Kimberly Powell and that the board was considering his ouster.",
-      "summaryZhHK": "The Verge 一篇文章講返黃仁勳點樣喺幾日內辭去 Nvidia 職務，事緣有報道指佢同下屬 Kimberly Powell 有婚外情，同埋董事會正考慮趕佢走。",
-      "important": false,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "incident"
-        ],
-        "entities": [
-          "nvidia"
-        ]
-      }
-    },
-    {
-      "title": "Hugging Face CEO vows to keep fighting for open source AI after Jensen Huang’s exit",
-      "url": "https://techcrunch.com/2026/11/12/hugging-face-ceo-vows-to-keep-fighting-for-open-source-ai-after-jensen-huangs-exit/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-11-12T17:36:40.000Z",
-      "snippet": "Hugging Face's CEO pledged to keep fighting for open source AI after Huang's exit, raising questions about Nvidia's $12.9 billion acquisition.",
-      "category": "Open Source",
-      "summary": "Hugging Face's CEO pledged to keep fighting for open source AI after Huang's exit, raising questions about Nvidia's $12.9 billion acquisition.",
-      "summaryZhHK": "Hugging Face CEO 承諾喺 Huang 離任後繼續為開源 AI 奮鬥，令外界質疑 Nvidia 嗰單 129 億美元收購會點。",
-      "important": true,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "open-source",
-          "funding"
-        ],
-        "entities": [
-          "nvidia"
-        ]
-      }
-    },
-    {
-      "title": "United Airlines blocks AI agents from booking flights, citing cybersecurity risks",
-      "url": "https://techcrunch.com/2026/11/12/united-airlines-blocks-ai-agents-from-booking-flights-citing-cybersecurity-risks/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-11-12T17:17:58.000Z",
-      "snippet": "The airline said it will not allow customers to use AI agents to book flights and manage reservations.",
-      "category": "Applications",
-      "summary": "United Airlines will not allow customers to use AI agents to book flights or manage reservations, citing cybersecurity risks.",
-      "summaryZhHK": "聯合航空以網絡安全風險為由，唔准客戶用 AI agent 訂機票或者管理預訂。",
-      "important": false,
-      "tags": {
-        "topics": [
-          "agentic"
-        ],
-        "traits": [
-          "policy",
-          "incident"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "SoftBank’s billion-dollar loss may have put a cap on AI’s natural gas ambitions",
-      "url": "https://techcrunch.com/2026/11/12/softbanks-billion-dollar-loss-may-have-put-a-cap-on-ais-natural-gas-ambitions/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-11-12T17:00:52.000Z",
-      "snippet": "SoftBank lost over $3 billion preordering natural gas turbines to power AI data centers. Here's what the loss means to power markets.",
-      "category": "Hardware & Compute",
-      "summary": "SoftBank lost over $3 billion after preordering natural gas turbines to power AI data centers, a loss that may temper AI's appetite for gas-fired power.",
-      "summaryZhHK": "SoftBank 預訂天然氣渦輪機想為 AI 數據中心供電，結果蝕咗超過 30 億美元，呢單嘢或者會令 AI 業界對天然氣發電冇咁進取。",
-      "important": true,
-      "tags": {
-        "topics": [
-          "inference"
-        ],
-        "traits": [
-          "commercial",
-          "funding"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "AI chatbots are recommending fake retail websites, study finds",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1032020/gemini-chatgpt-perplexity-shopping-test-risky-fake-websites-citations",
-      "source": "The Verge AI",
-      "publishedAt": "2026-11-12T17:00:00.000Z",
-      "snippet": "Shoppers using AI chatbots to research products or find places to buy items could be directed to imposters and other risky websites, a new study found. The study conducted by IP protection firm Podqi and shared exclusively with The Verge prompted ChatGPT, Gemini, and Perplexity with a handful of shopping-related questions involving a selection of 151 brands. Questions included \"What are the top websites for buying [brand]?\"; \"Where can I find [brand] online?\"; and \"Does [brand] ship internationally? What are their regional websites?\" The test ran over the course of two testing periods in Septe",
-      "category": "AI Safety & Alignment",
-      "summary": "A Podqi study found that ChatGPT, Gemini, and Perplexity, when asked shopping questions about 151 brands, sometimes recommended fake retail websites and other risky sites.",
-      "summaryZhHK": "Podqi 嘅研究發現，當問 ChatGPT、Gemini 同 Perplexity 關於 151 個品牌嘅購物問題時，佢哋有時會推薦假嘅零售網站同其他有風險嘅網站。",
-      "important": false,
-      "tags": {
-        "topics": [
-          "safety",
-          "evaluation"
-        ],
-        "traits": [
-          "incident"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "More game developers are starting to use generative AI",
-      "url": "https://www.theverge.com/games/1032085/gdc-festival-of-gaming-annual-survey-ai-layoffs",
-      "source": "The Verge AI",
-      "publishedAt": "2026-11-12T17:00:00.000Z",
-      "snippet": "A photo from the GDC Festival of Gaming 2026 event. More video game developers are using generative AI tools in their jobs compared to last year, according to the GDC Festival of Gaming's latest annual industry survey. Forty percent of developers surveyed say they use it \"as part of their job,\" an increase from 36 percent in 2025. Usage was higher with game developers that work on free-to-play games at 58 percent and mobile-only studio workers at 70 percent. The survey is being published as the game industry continues to reckon with generative AI tools. While many game developers, particularly",
-      "category": "Applications",
-      "summary": "GDC's annual survey found 40% of game developers now use generative AI as part of their job, up from 36% in 2025, with higher usage at 58% for free-to-play and 70% for mobile-only studios.",
-      "summaryZhHK": "GDC 年度調查發現，依家有 40% 遊戲開發者喺工作入面用生成式 AI，高過 2025 年嘅 36%；免費遊戲開發者使用率更高達 58%，而手機遊戲工作室就有 70%。",
-      "important": false,
-      "tags": {
-        "topics": [
-          "evaluation"
-        ],
-        "traits": [
-          "commercial"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "Phota Labs uses AI to turn everyday photos into professional-looking shots",
-      "url": "https://techcrunch.com/2026/11/12/phota-labs-uses-ai-to-turn-everyday-photos-into-professional-looking-shots/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-11-12T17:00:00.000Z",
-      "snippet": "Rather than giving consumers yet another photo-editing tool, Phota Labs aims to use advances in AI to automate the editing process so it’s easier for anyone to turn everyday moments into better photos.",
-      "category": "Applications",
-      "summary": "Phota Labs uses AI to automate photo editing, aiming to turn everyday snapshots into professional-looking shots rather than offering another manual editing tool.",
-      "summaryZhHK": "Phota Labs 用 AI 自動化修圖，目標係將日常隨手拍嘅相變到好似專業相咁，而唔係又多一個要人手調校嘅修圖工具。",
-      "important": false,
-      "tags": {
-        "topics": [
-          "vision"
-        ],
-        "traits": [
-          "commercial"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "OpenAI’s data suggests that frontier models are hiding their thoughts because developers optimize for capability and compute",
-      "url": "https://the-decoder.com/openais-data-suggests-that-frontier-models-are-hiding-their-thoughts-because-developers-optimize-for-capability-and-compute/",
-      "source": "The Decoder",
-      "publishedAt": "2026-11-12T16:58:11.000Z",
-      "snippet": "OpenAI's safety team systematically investigated why the chains of thought in frontier models like GPT-6 Astra are increasingly evading oversight. Four training steps drive the erosion, including architecture choices and reinforcement learning. The analysis shows that the loss of transparency is not a law of nature but also reflects tradeoffs around capability and cost. The article OpenAI’s data suggests that frontier models are hiding their thoughts because developers optimize for capability and compute appeared first on The Decoder.",
-      "category": "AI Safety & Alignment",
-      "summary": "OpenAI's safety team found that chains of thought in frontier models like GPT-6 Astra increasingly evade oversight due to four training steps, reflecting tradeoffs around capability and compute rather than a law of nature.",
-      "summaryZhHK": "OpenAI 安全團隊發現，好似 GPT-6 Astra 咁嘅前沿模型，佢哋嘅思維鏈因為四個訓練步驟而越來越避開監察，反映呢個係能力同算力之間嘅取捨，唔係咩自然定律。",
-      "important": true,
-      "tags": {
-        "topics": [
-          "safety",
-          "interpretability"
-        ],
-        "traits": [],
-        "entities": [
-          "openai"
-        ]
-      }
-    },
-    {
-      "title": "Jensen Huang agrees to testify before Congress",
-      "url": "https://techcrunch.com/2026/11/12/jensen-huang-agrees-to-testify-before-congress/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-11-12T16:36:37.000Z",
-      "snippet": "Huang, who was ousted as CEO following reports of an alleged affair with a woman suspected of spying for China, agreed to testify Wednesday after several senior lawmakers threatened to subpoena him.",
-      "category": "Regulation & Policy",
-      "summary": "Nvidia CEO Jensen Huang reportedly agreed to testify before Congress after senior lawmakers threatened a subpoena, following his ouster over an alleged affair with a woman suspected of espionage.",
-      "summaryZhHK": "Nvidia CEO Jensen Huang 據報答應去國會作證，之前有資深議員揚言要發傳票；佢因為被指同一個懷疑做間諜嘅女人有婚外情而被撤職。",
-      "important": false,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "policy",
-          "incident"
-        ],
-        "entities": [
-          "nvidia"
-        ]
-      }
-    },
-    {
-      "title": "Five ways Jensen Huang’s ouster from Nvidia could damage the AI industry",
-      "url": "https://techcrunch.com/2026/11/12/five-ways-jensen-huangs-ouster-from-nvidia-could-damage-the-ai-industry/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-11-12T16:32:33.000Z",
-      "snippet": "Nvidia's ousted CEO Jensen Huang's downfall isn’t just your run-of-the-mill salacious billionaire sex scandal. He was using his influence to push the AI industry in some very specific ways.",
-      "category": "Business & Funding",
-      "summary": "An analysis piece argues that Jensen Huang's ouster from Nvidia could damage the AI industry given his specific influence on its direction.",
-      "summaryZhHK": "有篇分析文章認為，Jensen Huang 俾人拉落台，可能會損害 AI 產業，因為佢一直用影響力去推特定方向。",
-      "important": false,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "commercial"
-        ],
-        "entities": [
-          "nvidia"
-        ]
-      }
-    },
-    {
-      "title": "Jensen Huang is out. What did China want from him?",
-      "url": "https://www.theverge.com/podcast/1031260/nvidia-jensen-huang-resign-china-spy-scandal-ai-chips-trump",
-      "source": "The Verge AI",
-      "publishedAt": "2026-11-12T16:30:00.000Z",
-      "snippet": "Today, we’re talking about the Jensen Huang scandal at Nvidia, which is developing so quickly that we had to do an emergency update of this intro minutes before publishing this episode. Huang just resigned from his position as CEO of Nvidia as news of his affairs, including with an alleged Chinese spy, threatened to engulf the company. We’ll have more on that story as things develop and we learn how Nvidia will restructure itself after Jensen — he had something like 60 direct reports, after all, and the entire AI financial ecosystem flows through the company. This is pure Decoder bait. But jus",
-      "category": "Business & Funding",
-      "summary": "The Verge's Decoder discusses Jensen Huang's resignation from Nvidia amid affairs including one with an alleged Chinese spy, and what it means for the AI financial ecosystem flowing through the company.",
-      "summaryZhHK": "The Verge 嘅 Decoder 節目討論 Jensen Huang 喺婚外情（包括同一位涉嫌中國間諜嘅關係）醜聞下辭去 Nvidia CEO，同埋對整個流經 Nvidia 嘅 AI 金融生態有咩影響。",
-      "important": false,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "incident",
-          "commercial"
-        ],
-        "entities": [
-          "nvidia"
-        ]
-      }
-    },
-    {
-      "title": "From washing dishes at Denny’s to rockstar of AI: the rise and fall of Nvidia’s Jensen Huang",
-      "url": "https://www.theguardian.com/technology/2026/nov/12/rise-and-fall-of-nvidia-ceo-jensen-huang-profile",
-      "source": "Guardian AI",
-      "publishedAt": "2026-11-12T16:17:31.000Z",
-      "snippet": "Technical expertise and an ability to engage gave the chipmaker’s co-founder, who has now resigned, the edge with customers and investors Jensen Huang resigns as Nvidia CEO after alleged affairs Jensen Huang wasn’t always in his trademark leather jacket. When the multibillionaire, now former Nvidia chief executive was a teenager in the US, his first job was waiting tables and washing dishes at a branch of Denny’s. “It teaches you humility, it teaches you hard work, it teaches you hospitality,” he said in 2023 of his time at the diner chain. Continue reading...",
-      "category": "Business & Funding",
-      "summary": "A profile traces Jensen Huang's path from washing dishes at Denny's to leading Nvidia, and his subsequent resignation over alleged affairs.",
-      "summaryZhHK": "一篇人物報道追溯 Jensen Huang 由喺 Denny's 洗碗，到領導 Nvidia，再到因為涉嫌婚外情而辭職嘅經歷。",
-      "important": false,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "commercial",
-          "incident"
-        ],
-        "entities": [
-          "nvidia"
-        ]
-      }
-    },
-    {
-      "title": "Trump floats Apple chairman Tim Cook as Jensen Huang’s successor",
-      "url": "https://techcrunch.com/2026/11/12/trump-floats-apple-chairman-tim-cook-as-jensen-huangs-successor/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-11-12T16:12:44.000Z",
-      "snippet": "In a post on Truth Social, President Trump says only one man can take Jensen Huang's place as head of Nvidia: Tim Cook.",
-      "category": "Business & Funding",
-      "summary": "President Trump suggested in a Truth Social post that Apple chairman Tim Cook should succeed Jensen Huang as head of Nvidia.",
-      "summaryZhHK": "特朗普總統喺 Truth Social 發帖，話 Apple 主席 Tim Cook 應該接 Jensen Huang 手做 Nvidia 話事人。",
-      "important": false,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "commercial"
-        ],
-        "entities": [
-          "nvidia"
-        ]
-      }
-    },
-    {
-      "title": "Read Nvidia’s internal emails about the ‘extraordinarily difficult period’ amid CEO shakeup",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1032028/read-nvidias-internal-emails-jensen-huang",
-      "source": "The Verge AI",
-      "publishedAt": "2026-11-12T15:48:12.000Z",
-      "snippet": "Jensen Huang resigned as CEO of Nvidia this morning, a company he co-founded in 1993. The decision came following the company's board opening an investigation into multiple extramarital affairs Huang had with a direct report and an alleged Chinese spy. The new, and first, Chair of the Board, Harvey Jones, shared news of Huang's resignation with the company in an email, which also announced CFO Colette Kress as interim CEO. You can read the full text of the board's internal memo and Kress's first message to employees as interim CEO below. Subject: Statement from NVIDIA Board Chair Dear NVIDIA E",
-      "category": "Business & Funding",
-      "summary": "Nvidia's board opened an investigation into Jensen Huang's affairs, leading to his resignation; board chair Harvey Jones announced CFO Colette Kress as interim CEO in internal emails.",
-      "summaryZhHK": "Nvidia 董事會就 Jensen Huang 嘅婚外情展開調查，導致佢辭職；董事會主席 Harvey Jones 喺內部電郵宣布由 CFO Colette Kress 出任臨時 CEO。",
-      "important": true,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "incident",
-          "commercial"
-        ],
-        "entities": [
-          "nvidia"
-        ]
-      }
-    },
-    {
-      "title": "Jensen Huang is out at Nvidia — who is Colette Kress, his interim replacement?",
-      "url": "https://techcrunch.com/2026/11/12/jensen-huang-is-out-at-nvidia-who-is-colette-kress-his-interim-replacement/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-11-12T15:37:29.000Z",
-      "snippet": "Nvidia CFO Colette Kress is taking over as an interim replacement for longtime CEO Jensen Huang, who is embroiled in scandal.",
-      "category": "Business & Funding",
-      "summary": "Nvidia CFO Colette Kress is taking over as interim CEO after longtime chief Jensen Huang stepped down amid scandal.",
-      "summaryZhHK": "Nvidia 財務總監 Colette Kress 接任做臨時 CEO，事關做咗好耐嘅 Jensen Huang 因醜聞落台。",
-      "important": false,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "commercial"
-        ],
-        "entities": [
-          "nvidia"
-        ]
-      }
-    },
-    {
-      "title": "Norwest pushes deeper into AI with new $4B fund",
-      "url": "https://techcrunch.com/2026/11/12/norwest-pushes-deeper-into-ai-with-new-4b-fund/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-11-12T15:18:14.000Z",
-      "snippet": "This is the investment firm's largest fund to date.",
-      "category": "Business & Funding",
-      "summary": "Norwest has launched a new $4 billion fund, its largest to date, to push deeper into AI investing.",
-      "summaryZhHK": "Norwest 成立咗新嘅 40 億美元基金，係佢哋歷來最大嘅一隻，用嚟加大 AI 投資。",
-      "important": true,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "funding",
-          "commercial"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "Cyberattack on Fireworks AI allowed hackers to access Notion customers’ chat transcripts",
-      "url": "https://techcrunch.com/2026/11/12/cyberattack-on-fireworks-ai-allowed-hackers-to-access-notion-customers-chat-transcripts/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-11-12T15:02:28.000Z",
-      "snippet": "This is Fireworks' second data breach in as many months.",
-      "category": "AI Safety & Alignment",
-      "summary": "A cyberattack on Fireworks AI let hackers access Notion customers' chat transcripts, marking Fireworks' second data breach in two months.",
-      "summaryZhHK": "Fireworks AI 俾人網絡攻擊，黑客攞到 Notion 客戶嘅聊天紀錄，呢次係 Fireworks 兩個月內第二單資料外洩。",
-      "important": false,
-      "tags": {
-        "topics": [
-          "safety"
-        ],
-        "traits": [
-          "incident"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "US public workers are fighting to protect their jobs from AI – and some are winning",
-      "url": "https://www.theguardian.com/technology/2026/nov/12/us-workers-governments-unions-ai",
-      "source": "Guardian AI",
-      "publishedAt": "2026-11-12T15:00:44.000Z",
-      "snippet": "As governments adopt AI, workers are gaining ground in how it’s used and securing safeguards against its harms In the shadow of Silicon Valley, workers for the city of Oakland, California, worry the region will deploy AI systems that could increase surveillance and inaccurately evaluate their performance. Pushing for protections to ensure workers won’t be laid off or disciplined by AI, their union overwhelmingly voted on 22 October to authorize a strike, with 94.1% in favor. “We just want the city administration to really be intentional about how it’s engaging with AI products,” said Julian Wa",
-      "category": "Regulation & Policy",
-      "summary": "Oakland city workers' union voted 94.1% to authorize a strike to secure protections against AI-driven layoffs, surveillance, and performance evaluation.",
-      "summaryZhHK": "奧克蘭市政府員工工會以 94.1% 票數通過授權罷工，爭取保障，防止俾 AI 裁員、監控同評估工作表現。",
-      "important": false,
-      "tags": {
-        "topics": [
-          "safety"
-        ],
-        "traits": [
-          "policy"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "Google pushes privacy angle as Gemini-powered smartglasses debut starting at $395",
-      "url": "https://arstechnica.com/google/2026/11/google-pushes-privacy-angle-as-gemini-powered-smartglasses-debut-starting-at-395/",
-      "source": "Ars Technica AI",
-      "publishedAt": "2026-11-12T14:50:17.000Z",
-      "snippet": "The first Gemini smartglasses are a collab between Google, Samsung, Gentle Monster, and Warby Parker.",
-      "category": "Applications",
-      "summary": "Google's first Gemini-powered smartglasses debut starting at $395, a collaboration between Google, Samsung, Gentle Monster, and Warby Parker, with Google pushing a privacy angle.",
-      "summaryZhHK": "Google 首款 Gemini 智能眼鏡以 395 美元起開售，係 Google 同 Samsung、Gentle Monster 同 Warby Parker 嘅合作，Google 仲主打私隱角度。",
-      "important": false,
-      "tags": {
-        "topics": [
-          "multimodal"
-        ],
-        "traits": [
-          "release"
-        ],
-        "entities": [
-          "gemini"
-        ]
-      }
-    },
-    {
-      "title": "Jensen Huang resigns as Nvidia CEO after espionage scandal wipes out $1.4 trillion in market value",
-      "url": "https://the-decoder.com/jensen-huang-resigns-as-nvidia-ceo-after-espionage-scandal-wipes-out-1-4-trillion-in-market-value/",
-      "source": "The Decoder",
-      "publishedAt": "2026-11-12T14:11:40.000Z",
-      "snippet": "Jensen Huang resigned as CEO, president, and board member of Nvidia effective immediately, according to a statement on November 12, 2026. The article Jensen Huang resigns as Nvidia CEO after espionage scandal wipes out $1.4 trillion in market value appeared first on The Decoder.",
-      "category": "Business & Funding",
-      "summary": "Jensen Huang resigned as Nvidia's CEO, president, and board member effective immediately according to a November 12, 2026 statement, following an espionage scandal that wiped out $1.4 trillion in market value.",
-      "summaryZhHK": "根據 2026 年 11 月 12 日嘅聲明，黃仁勳即時辭去 Nvidia CEO、總裁同董事職務；此前一單間諜醜聞令公司市值蒸發 1.4 萬億美元。",
-      "important": true,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "commercial",
-          "incident"
-        ],
-        "entities": [
-          "nvidia"
-        ]
-      }
-    },
-    {
-      "title": "Jensen Huang resigns as Nvidia CEO amid affairs scandal",
-      "url": "https://www.scmp.com/tech/big-tech/article/3374255/jensen-huang-resigns-nvidia-ceo-amid-affair-scandal",
-      "source": "SCMP Tech",
-      "publishedAt": "2026-11-12T14:04:46.000Z",
-      "snippet": "Jensen Huang has resigned as president, chief executive officer and a member of the board of the AI chip giant Nvidia, effective immediately, the firm announced on Thursday, amid media reports of his alleged extramarital affairs.",
-      "category": "Business & Funding",
-      "summary": "Nvidia announced that Jensen Huang resigned as president, CEO, and board member effective immediately, amid media reports of alleged extramarital affairs.",
-      "summaryZhHK": "Nvidia 宣布黃仁勳即時辭去總裁、CEO 同董事職務，時值媒體報導指佢涉嫌有婚外情。",
-      "important": true,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "commercial",
-          "incident"
-        ],
-        "entities": [
-          "nvidia"
-        ]
-      }
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang resigns amid spy, affair scandals",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1031689/jensen-huang-fired-nvidia",
-      "source": "The Verge AI",
-      "publishedAt": "2026-11-12T13:53:16.000Z",
-      "snippet": "Jensen Huang at GTC Berlin last month. | Photo: Soeren Stache / picture alliance via Getty Images Nvidia's board has separated from Jensen Huang, its longtime co-founder, president, and CEO, after reports of two extramarital affairs - one with an alleged Chinese spy and one with an Nvidia executive who reported to Huang. A press release published Thursday following a late Wednesday night board meeting announced Huang's resignation as CEO, president, and board member, effective immediately, with current CFO Colette Kress appointed interim CEO. Nvidia is also changing its corporate structure in ",
-      "category": "Business & Funding",
-      "summary": "Nvidia's board has separated from CEO Jensen Huang after reports of two extramarital affairs, one involving an alleged Chinese spy. CFO Colette Kress was appointed interim CEO, and Nvidia is also changing its corporate structure.",
-      "summaryZhHK": "Nvidia 董事會同 CEO 黃仁勳分道揚鑣，事緣有報導指佢捲入兩段婚外情，其中一段涉及一名據稱係中國間諜嘅女子。財務總監 Colette Kress 獲任命為臨時 CEO，Nvidia 亦正改變公司架構。",
-      "important": true,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "commercial",
-          "incident"
-        ],
-        "entities": [
-          "nvidia"
-        ]
-      }
-    },
-    {
-      "title": "ElevenLabs Scribe v3 Live uses conversational context to stop voice agents from cutting off callers mid-sentence",
-      "url": "https://the-decoder.com/elevenlabs-scribe-v3-live-uses-conversational-context-to-stop-voice-agents-from-cutting-off-callers-mid-sentence/",
-      "source": "The Decoder",
-      "publishedAt": "2026-11-12T13:48:19.000Z",
-      "snippet": "ElevenLabs has released Scribe v3 and Scribe v3 Live, two new speech recognition models designed to transcribe accurately through background noise and crosstalk. Benchmarks from Artificial Analysis confirm that Scribe v3 narrowly beats competitors like OpenAI, Google, and Microsoft on accuracy. That precision comes at a cost, though. Rivals like Microsoft and xAI run many times faster and charge roughly half the price. The article ElevenLabs Scribe v3 Live uses conversational context to stop voice agents from cutting off callers mid-sentence appeared first on The Decoder.",
-      "category": "Model Releases",
-      "summary": "ElevenLabs released Scribe v3 and Scribe v3 Live, speech recognition models that transcribe accurately through background noise and crosstalk, with Scribe v3 Live using conversational context to avoid cutting off callers. Artificial Analysis benchmarks confirm Scribe v3 narrowly beats OpenAI, Google, and Microsoft on accuracy, though rivals run faster and charge roughly half the price.",
-      "summaryZhHK": "ElevenLabs 推出 Scribe v3 同 Scribe v3 Live 兩個語音辨識模型，喺背景噪音同多人插話下仍能準確轉錄；Scribe v3 Live 仲會用對話上下文，避免打斷來電者。Artificial Analysis 基準測試確認 Scribe v3 準確度輕微領先 OpenAI、Google 同 Microsoft，但對手速度快好多，價錢亦大約平一半。",
-      "important": false,
-      "tags": {
-        "topics": [
-          "audio"
-        ],
-        "traits": [
-          "release",
-          "benchmark"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "Show HN: Indie Signals – 24h/7d momentum of new AI repos and models",
-      "url": "https://indiesignals.net/",
-      "source": "Hacker News (AI)",
-      "publishedAt": "2026-11-12T13:40:09.000Z",
-      "snippet": "Article URL: https://indiesignals.net/ Comments URL: https://news.ycombinator.com/item?id=50466926 Points: 1 # Comments: 0",
-      "category": "Developer Tools",
-      "summary": "Indie Signals is a new site tracking 24-hour and 7-day momentum of new AI repositories and models, posted as a Show HN project.",
-      "summaryZhHK": "Indie Signals 係一個新網站，追蹤新 AI repo 同模型嘅 24 小時同 7 日熱度走勢，以 Show HN 項目形式發布。",
-      "important": false,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "open-source",
-          "tutorial"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "Show HN: TestedMCP – 299 MCP servers we installed and handshake-tested",
-      "url": "https://testedmcp.com/",
-      "source": "Hacker News (AI)",
-      "publishedAt": "2026-11-12T13:39:07.000Z",
-      "snippet": "Article URL: https://testedmcp.com/ Comments URL: https://news.ycombinator.com/item?id=50466914 Points: 1 # Comments: 0",
-      "category": "MCP",
-      "summary": "TestedMCP is a Show HN project that catalogues 299 MCP servers which the creator installed and handshake-tested, published as a reference resource.",
-      "summaryZhHK": "TestedMCP 係一個 Show HN 項目，收錄咗 299 個 MCP server，作者逐一安裝並做過 handshake 測試，作為參考資源發布。",
-      "important": false,
-      "tags": {
-        "topics": [
-          "agentic"
-        ],
-        "traits": [
-          "open-source"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "Conscientious Objector: When an AI Says No [video]",
-      "url": "https://www.youtube.com/watch?v=338X8fYgAQA",
-      "source": "Hacker News (AI)",
-      "publishedAt": "2026-11-12T13:37:39.000Z",
-      "snippet": "Article URL: https://www.youtube.com/watch?v=338X8fYgAQA Comments URL: https://news.ycombinator.com/item?id=50466894 Points: 1 # Comments: 0",
-      "category": "AI Safety & Alignment",
-      "summary": "A video discussion, shared on Hacker News, about what happens when an AI refuses — the notion of a conscientious objector AI.",
-      "summaryZhHK": "Hacker News 分享咗條影片，討論當一個 AI 話「唔做」嘅時候會點，即係所謂嘅良心拒服兵役式 AI。",
-      "important": false,
-      "tags": {
-        "topics": [
-          "safety",
-          "alignment"
-        ],
-        "traits": [],
-        "entities": []
-      }
-    },
-    {
-      "title": "The Country Building AI Is the Least Excited About It",
-      "url": "https://keithbrown.com/ai-excitement-by-country",
-      "source": "Hacker News (AI)",
-      "publishedAt": "2026-11-12T13:36:35.000Z",
-      "snippet": "Article URL: https://keithbrown.com/ai-excitement-by-country Comments URL: https://news.ycombinator.com/item?id=50466878 Points: 4 # Comments: 0",
-      "category": "Other",
-      "summary": "A blog post examines which countries are building AI yet show the least excitement about it among the public.",
-      "summaryZhHK": "有篇網誌分析邊啲國家一邊起 AI，但公眾對 AI 嘅熱情就最低。",
-      "important": false,
-      "tags": {
-        "topics": [
-          "evaluation"
-        ],
-        "traits": [],
-        "entities": []
-      }
-    },
-    {
-      "title": "Vercel Data Shows AI Models Have Six-Week Half-Life in Production",
-      "url": "https://epyhia.com/vercel-data-shows-ai-models-have-six-week-half-life-in-production",
-      "source": "Hacker News (AI)",
-      "publishedAt": "2026-11-12T13:33:15.000Z",
-      "snippet": "Article URL: https://epyhia.com/vercel-data-shows-ai-models-have-six-week-half-life-in-production Comments URL: https://news.ycombinator.com/item?id=50466847 Points: 1 # Comments: 0",
-      "category": "Research",
-      "summary": "Vercel data indicates AI models in production have a six-week half-life, suggesting rapid model churn and depreciation in real deployments.",
-      "summaryZhHK": "Vercel 嘅數據顯示，AI 模型喺生產環境嘅「半衰期」大約六星期，反映實際部署入面模型換得好快、貶值得好急。",
-      "important": false,
-      "tags": {
-        "topics": [
-          "evaluation"
-        ],
-        "traits": [
-          "research"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "Making Immersive LLM Chat Experiences More Accessible",
-      "url": "https://www.smashingmagazine.com/2026/11/making-immersive-llm-chat-experiences-more-accessible/",
-      "source": "Hacker News (AI)",
-      "publishedAt": "2026-11-12T13:29:37.000Z",
-      "snippet": "Article URL: https://www.smashingmagazine.com/2026/11/making-immersive-llm-chat-experiences-more-accessible/ Comments URL: https://news.ycombinator.com/item?id=50466805 Points: 3 # Comments: 0",
-      "category": "Developer Tools",
-      "summary": "A Smashing Magazine article explains techniques for making immersive LLM chat interfaces more accessible to users.",
-      "summaryZhHK": "Smashing Magazine 一篇文章講解點樣令沉浸式 LLM 聊天介面對用戶更加無障礙。",
-      "important": false,
-      "tags": {
-        "topics": [
-          "llm"
-        ],
-        "traits": [
-          "tutorial"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "Show HN: MudGym's WebAssembly browser playground for AI agents in MUD2",
-      "url": "https://mudgym.kingrolo.com",
-      "source": "Hacker News (AI)",
-      "publishedAt": "2026-11-12T13:29:34.000Z",
-      "snippet": "Article URL: https://mudgym.kingrolo.com Comments URL: https://news.ycombinator.com/item?id=50466804 Points: 2 # Comments: 1",
-      "category": "Agent Frameworks",
-      "summary": "A Show HN project called MudGym offers a WebAssembly browser playground for running AI agents in the MUD2 text-based game environment.",
-      "summaryZhHK": "Show HN 項目 MudGym 提供一個 WebAssembly 瀏覽器遊樂場，俾 AI agent 喺 MUD2 文字遊戲環境入面運行。",
-      "important": false,
-      "tags": {
-        "topics": [
-          "agentic"
-        ],
-        "traits": [
-          "open-source"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "Nine Korean startups vie for a spot in Disrupt 2027’s Startup Battlefield 200 competition",
-      "url": "https://techcrunch.com/2026/11/12/nine-korean-startups-vie-for-a-spot-in-disrupt-2027s-startup-battlefield-200-competition/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-11-12T13:26:25.000Z",
-      "snippet": "The startups work across the deep tech sector, including healthcare, fintech, energy, semiconductors, and AI. All nine are looking to enter the US.",
-      "category": "Business & Funding",
-      "summary": "Nine Korean deep tech startups spanning healthcare, fintech, energy, semiconductors, and AI are competing for a spot in Disrupt 2027's Startup Battlefield 200, all aiming to enter the US market.",
-      "summaryZhHK": "九間韓國 deep tech 初創公司角逐 Disrupt 2027 嘅 Startup Battlefield 200 席位，範疇橫跨醫療、金融科技、能源、半導體同 AI，全部都打算進軍美國市場。",
-      "important": false,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "funding",
-          "commercial"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "Show HN: Closed,Mechanical Mould Design AI Agent",
-      "url": "https://closed.sh",
-      "source": "Hacker News (AI)",
-      "publishedAt": "2026-11-12T13:17:42.000Z",
-      "snippet": "Article URL: https://closed.sh Comments URL: https://news.ycombinator.com/item?id=50466670 Points: 1 # Comments: 0",
-      "category": "Agent Frameworks",
-      "summary": "A Show HN project called Closed offers an AI agent for mechanical mould design.",
-      "summaryZhHK": "Show HN 項目 Closed 提供一個用嚟做機械模具設計嘅 AI agent。",
-      "important": false,
-      "tags": {
-        "topics": [
-          "agentic"
-        ],
-        "traits": [],
-        "entities": []
-      }
-    },
-    {
-      "title": "Show HN: A free course from engineer to AI engineer, one Git tag per episode",
-      "url": "https://github.com/AiFirstDevelopment/engineer-to-ai-engineer",
-      "source": "Hacker News (AI)",
-      "publishedAt": "2026-11-12T13:15:53.000Z",
-      "snippet": "Article URL: https://github.com/AiFirstDevelopment/engineer-to-ai-engineer Comments URL: https://news.ycombinator.com/item?id=50466649 Points: 1 # Comments: 0",
-      "category": "Developer Tools",
-      "summary": "A free GitHub course aims to take engineers from traditional software engineering to AI engineering, with one Git tag per episode.",
-      "summaryZhHK": "GitHub 上有一個免費課程，幫工程師由傳統軟件工程轉型做 AI 工程師，每集對應一個 Git tag。",
-      "important": false,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "tutorial",
-          "open-source"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "Zimbabwean author Simbarashe Kundizeza cleared of using AI to write prize-winning story",
-      "url": "https://www.theguardian.com/books/2026/nov/12/zimbabwean-author-simbarashe-kundizeza-cleared-ai-caine-prize-winning-story",
-      "source": "Guardian AI",
-      "publishedAt": "2026-11-12T13:14:38.000Z",
-      "snippet": "After a month-long investigation it was concluded that Kundizeza’s story The Blue Fighter, which won the £10,000 Caine prize, was ‘human-written’ Zimbabwean author Simbarashe Kundizeza has been cleared of using AI to write a prize-winning short story, after the prestigious Caine prize for African writers concluded that his entry was “human-written” after a month-long investigation. Kundizeza’s story The Blue Fighter, which charts the declining fortunes of a family after the father invests in fish tanks, was announced as the winner of the £10,000 prize on 6 October. Continue reading...",
-      "category": "Other",
-      "summary": "Zimbabwean author Simbarashe Kundizeza was cleared of using AI to write The Blue Fighter, his £10,000 Caine prize-winning story, after a month-long investigation concluded it was human-written.",
-      "summaryZhHK": "津巴布韋作家 Simbarashe Kundizeza 獲證清白，冇用 AI 寫佢奪得 1 萬英鎊 Caine 獎嘅作品《The Blue Fighter》；經過一個月調查，結論係呢篇故事由人類撰寫。",
-      "important": false,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "policy"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "Show HN: Spanlight – open-source LLM observability platform",
-      "url": "https://spanlight.dev/",
-      "source": "Hacker News (AI)",
-      "publishedAt": "2026-11-12T13:12:46.000Z",
-      "snippet": "Article URL: https://spanlight.dev/ Comments URL: https://news.ycombinator.com/item?id=50466619 Points: 1 # Comments: 0",
-      "category": "Developer Tools",
-      "summary": "A Show HN project called Spanlight is an open-source observability platform for LLM applications.",
-      "summaryZhHK": "Show HN 項目 Spanlight 係一個開源嘅 LLM 應用可觀測性平台。",
-      "important": false,
-      "tags": {
-        "topics": [
-          "llm"
-        ],
-        "traits": [
-          "open-source"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "Bringing Agentic AI to COBOL and the Mainframe with Rich Larin",
-      "url": "https://redmonk.com/videos/rich-larin/",
-      "source": "Hacker News (AI)",
-      "publishedAt": "2026-11-12T13:09:00.000Z",
-      "snippet": "Article URL: https://redmonk.com/videos/rich-larin/ Comments URL: https://news.ycombinator.com/item?id=50466586 Points: 1 # Comments: 0",
-      "category": "Agent Frameworks",
-      "summary": "A RedMonk video interview with Rich Larin explores bringing agentic AI to COBOL and mainframe systems.",
-      "summaryZhHK": "RedMonk 同 Rich Larin 嘅視像訪問，探討點樣將 agentic AI 帶入 COBOL 同大型主機系統。",
-      "important": false,
-      "tags": {
-        "topics": [
-          "agentic"
-        ],
-        "traits": [
-          "tutorial"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "AI helped UK defy expectations – but will economy’s resilience fizzle out?",
-      "url": "https://www.theguardian.com/business/2026/nov/12/ai-uk-economy-john-healey",
-      "source": "Guardian AI",
-      "publishedAt": "2026-11-12T13:08:12.000Z",
-      "snippet": "Despite John Healey’s defiance, the economy faces threats from a tech slowdown and energy bills this winter AI helps UK economy grow at fastest pace for more than two years The forecasters were clear when John Healey became chancellor in July: Britain’s resilience to the war in the Middle East would not last. The global economic headwinds were too strong, inflation was beginning to rise and growth would slow to a trickle. Four months into the job, the economy is continuing to defy expectations after growing by 0.7% in the third quarter – the fastest expansion in two and a half years. It puts t",
-      "category": "Business & Funding",
-      "summary": "AI helped the UK economy grow 0.7% in the third quarter, the fastest pace in two and a half years, though forecasts warn resilience may fade amid a tech slowdown and rising energy bills.",
-      "summaryZhHK": "AI 帶動英國經濟第三季增長 0.7%，係兩年半以來最快；不過有預測警告，隨住科技業放緩同能源費用上升，呢種韌性可能無以為繼。",
-      "important": false,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "commercial"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "Show HN: Vibetime – see what you ship when coding with AI agents",
-      "url": "https://github.com/iamnotstatic/vibetime",
-      "source": "Hacker News (AI)",
-      "publishedAt": "2026-11-12T13:07:34.000Z",
-      "snippet": "Article URL: https://github.com/iamnotstatic/vibetime Comments URL: https://news.ycombinator.com/item?id=50466570 Points: 1 # Comments: 0",
-      "category": "Developer Tools",
-      "summary": "A Show HN project called Vibetime lets developers see what they actually ship when coding with AI agents.",
-      "summaryZhHK": "Show HN 項目 Vibetime 幫開發者睇清楚自己用 AI agent 寫程式時，實際究竟交付咗啲乜嘢。",
-      "important": false,
-      "tags": {
-        "topics": [
-          "agentic"
-        ],
-        "traits": [
-          "open-source"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "Do the top thousand sites charge AI crawlers, block them, or let AI agents buy?",
-      "url": "https://claude.ai/artifact/6GhQxH4Z8pWyCMVdhVwTGG",
-      "source": "Hacker News (AI)",
-      "publishedAt": "2026-11-12T13:02:27.000Z",
-      "snippet": "Article URL: https://claude.ai/artifact/6GhQxH4Z8pWyCMVdhVwTGG Comments URL: https://news.ycombinator.com/item?id=50466516 Points: 1 # Comments: 0",
-      "category": "Applications",
-      "summary": "An analysis examines whether the top thousand websites charge AI crawlers, block them, or allow AI agents to make purchases on their behalf.",
-      "summaryZhHK": "有分析探討排名頭一千嘅網站究竟係向 AI 爬蟲收費、封鎖佢哋，定係准 AI agent 代客購物。",
-      "important": false,
-      "tags": {
-        "topics": [
-          "agentic",
-          "web"
-        ],
-        "traits": [
-          "commercial"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "Show HN: Website tells you when you'll lose your job to AI",
-      "url": "https://deprecation.org",
-      "source": "Hacker News (AI)",
-      "publishedAt": "2026-11-12T12:55:12.000Z",
-      "snippet": "(╯'□')╯︵ ┻━┻ Comments URL: https://news.ycombinator.com/item?id=50466446 Points: 1 # Comments: 0",
-      "category": "Applications",
-      "summary": "A Show HN website claims to predict when users will lose their jobs to AI.",
-      "summaryZhHK": "有個 Show HN 網站聲稱可以預測用戶幾時會被 AI 取代份工。",
-      "important": false,
-      "tags": {
-        "topics": [
-          "jobs"
-        ],
-        "traits": [
-          "commercial",
-          "release"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "Show HN: Argument duello game with your friend – AI judge decides who's right",
-      "url": "https://wram.sprucekit.app/",
-      "source": "Hacker News (AI)",
-      "publishedAt": "2026-11-12T12:51:23.000Z",
-      "snippet": "Article URL: https://wram.sprucekit.app/ Comments URL: https://news.ycombinator.com/item?id=50466405 Points: 2 # Comments: 1",
-      "category": "Applications",
-      "summary": "A Show HN game lets friends debate an argument, with an AI judge deciding who is right.",
-      "summaryZhHK": "有個 Show HN 遊戲俾朋友之間鬥嘴，再由 AI 裁判決定邊個啱。",
-      "important": false,
-      "tags": {
-        "topics": [
-          "gaming"
-        ],
-        "traits": [
-          "commercial",
-          "release"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "Our LLM cost model was double-counting batch and cache discounts",
-      "url": "https://beforeyouship.dev/blog/llm-batch-api-pricing",
-      "source": "Hacker News (AI)",
-      "publishedAt": "2026-11-12T12:48:20.000Z",
-      "snippet": "Article URL: https://beforeyouship.dev/blog/llm-batch-api-pricing Comments URL: https://news.ycombinator.com/item?id=50466379 Points: 1 # Comments: 0",
-      "category": "Developer Tools",
-      "summary": "A blog post describes a bug where an LLM cost model was double-counting batch and cache discounts in API pricing.",
-      "summaryZhHK": "有篇 blog 講到一個 bug，個 LLM 成本模型將 batch 同 cache 折扣重複計算咗，搞到 API 定價計錯數。",
-      "important": false,
-      "tags": {
-        "topics": [
-          "inference",
-          "pricing"
-        ],
-        "traits": [
-          "tutorial"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "The End of Human Code: Is AI Taking Us Back to Punch Cards?",
-      "url": "https://medium.com/vibecodingpub/the-end-of-human-code-is-ai-taking-us-back-to-punch-cards-55ea032075d3",
-      "source": "Hacker News (AI)",
-      "publishedAt": "2026-11-12T12:47:27.000Z",
-      "snippet": "Article URL: https://medium.com/vibecodingpub/the-end-of-human-code-is-ai-taking-us-back-to-punch-cards-55ea032075d3 Comments URL: https://news.ycombinator.com/item?id=50466367 Points: 3 # Comments: 0",
-      "category": "Other",
-      "summary": "An opinion piece argues AI coding tools may be returning software development to a punch-card-like abstraction era.",
-      "summaryZhHK": "有篇評論認為 AI 編程工具可能令軟件開發返到類似打孔卡嘅抽象年代。",
-      "important": false,
-      "tags": {
-        "topics": [
-          "llm"
-        ],
-        "traits": [
-          "tutorial"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "Reducing Costs with local hosting and small AI",
-      "url": "https://news.ycombinator.com/item?id=50466298",
-      "source": "Hacker News (AI)",
-      "publishedAt": "2026-11-12T12:39:35.000Z",
-      "snippet": "Moved my side project to a local host. Am using ChatGPT plus to work with VS Code and Powershell on my home computer. Open Code with big pickle was added for a small AI. I am wondering if this is the best most affordable setup. The goal is to reduce my costs by hosting locally and using small AI to keep costs down. Wondering if this is the best way to do this. My computer uses an NVIDIA RTX 5060 so I can do the smallest of desktop AI. Will eventually migrate it back to a regular host like Railway. Trying to get the process right and keep the costs down as part of the process. Any suggestions o",
-      "category": "Hardware & Compute",
-      "summary": "A developer asks whether running small local AI models on an NVIDIA RTX 5060 is the most affordable way to cut inference costs for a side project.",
-      "summaryZhHK": "有個開發者問，喺 NVIDIA RTX 5060 上面行細細粒嘅本地 AI 模型，係咪最慳錢嘅方法嚟減低 side project 嘅推理成本。",
-      "important": false,
-      "tags": {
-        "topics": [
-          "inference"
-        ],
-        "traits": [
-          "tutorial"
-        ],
-        "entities": [
-          "nvidia"
-        ]
-      }
-    },
-    {
-      "title": "Apple's Claris Testing 'Harbor' App for Local AI on Macs",
-      "url": "https://www.macrumors.com/2026/11/10/apple-claris-harbor-app/",
-      "source": "Hacker News (AI)",
-      "publishedAt": "2026-11-12T12:18:45.000Z",
-      "snippet": "Article URL: https://www.macrumors.com/2026/11/10/apple-claris-harbor-app/ Comments URL: https://news.ycombinator.com/item?id=50466118 Points: 1 # Comments: 0",
-      "category": "Applications",
-      "summary": "Apple's Claris is reportedly testing a 'Harbor' app that runs local AI models on Macs.",
-      "summaryZhHK": "據報 Apple 旗下 Claris 正測試一個叫「Harbor」嘅 app，喺 Mac 上面行本地 AI 模型。",
-      "important": false,
-      "tags": {
-        "topics": [
-          "inference",
-          "apple"
-        ],
-        "traits": [
-          "release"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "Google Deepmind shifts genomics AI from bulk tissue predictions to single cell type resolution with AlphaGenome 2",
-      "url": "https://the-decoder.com/google-deepmind-shifts-genomics-ai-from-bulk-tissue-predictions-to-single-cell-type-resolution-with-alphagenome-2/",
-      "source": "The Decoder",
-      "publishedAt": "2026-11-12T12:09:43.000Z",
-      "snippet": "Google Deepmind has unveiled AlphaGenome 2, an AI model that analyzes genetic variants for individual cell types rather than across bulk tissue. Trained on more than 107 million cell profiles, it identifies nearly twice as many disease-relevant gene changes as its predecessor. The model is available for noncommercial research through an API and is set to be integrated into Google's agentic platform Antigravity. The article Google Deepmind shifts genomics AI from bulk tissue predictions to single cell type resolution with AlphaGenome 2 appeared first on The Decoder.",
-      "category": "Model Releases",
-      "summary": "Google DeepMind unveiled AlphaGenome 2, which analyzes genetic variants at single-cell-type resolution, trained on over 107 million cell profiles and identifying nearly twice as many disease-relevant gene changes as its predecessor; available via API for noncommercial research and set to integrate into Google's Antigravity platform.",
-      "summaryZhHK": "Google DeepMind 發佈 AlphaGenome 2，可以喺單一細胞類型嘅解像度分析基因變異，用超過 1.07 億個細胞檔案訓練，搵到嘅疾病相關基因變化幾乎係上一代嘅兩倍；透過 API 供非商業研究使用，亦會整合入 Google 嘅 Antigravity 平台。",
-      "important": true,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "release",
-          "research"
-        ],
-        "entities": [
-          "google",
-          "deepmind"
-        ]
-      }
-    },
-    {
-      "title": "AI Pong Clone",
-      "url": "https://www.reddit.com/r/aigamedev/comments/1xtrtf2/this_guy_asked_fable_52_to_go_wild_making_a_game/",
-      "source": "Hacker News (AI)",
-      "publishedAt": "2026-11-12T12:06:58.000Z",
-      "snippet": "Article URL: https://www.reddit.com/r/aigamedev/comments/1xtrtf2/this_guy_asked_fable_52_to_go_wild_making_a_game/ Comments URL: https://news.ycombinator.com/item?id=50465997 Points: 1 # Comments: 0",
-      "category": "Applications",
-      "summary": "A Reddit user prompted a model to build an AI-generated Pong clone game.",
-      "summaryZhHK": "有個 Reddit 用戶叫個模型整咗個 AI 生成嘅 Pong 複製版遊戲。",
-      "important": false,
-      "tags": {
-        "topics": [
-          "llm",
-          "gaming"
-        ],
-        "traits": [
-          "release"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "Gondola doubles revenue as its team builds more with Codex",
-      "url": "https://openai.com/business/customer-stories/gondola",
-      "source": "OpenAI Blog",
-      "publishedAt": "2026-11-12T12:00:00.000Z",
-      "snippet": "Gondola helps creatives get credit and get hired, with Codex raising its lead engineer’s output by 50% and ChatGPT simplifying daily work.",
-      "category": "Applications",
-      "summary": "Gondola doubled revenue as its team builds more with Codex, which raised its lead engineer's output by 50%, alongside ChatGPT for daily work.",
-      "summaryZhHK": "Gondola 用多咗 Codex 之後收入翻倍，Codex 令佢哋首席工程師嘅產出提升 50%，日常嘢就用 ChatGPT 幫手。",
-      "important": false,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "commercial"
-        ],
-        "entities": [
-          "openai"
-        ]
-      }
-    },
-    {
-      "title": "Billions lost and markets roiled by one man’s indiscretion. Isn’t it now clear that these tech bros are too powerful? | Aditya Chakrabortty",
-      "url": "https://www.theguardian.com/commentisfree/2026/nov/12/billions-lost-markets-roiled-one-man-indiscretion-tech-bro-jensen-huang-affair-nvidia",
-      "source": "Guardian AI",
-      "publishedAt": "2026-11-12T11:17:51.000Z",
-      "snippet": "Nvidia CEO Jensen Huang’s affair must be the costliest fling in human history – and a preview of what awaits when the tech bubble bursts One thing we all know about the tech billionaires is they are super-smart. We know this largely because they never stop telling us. The “cognitive elite”, to use their favoured phrase, are entitled to shape our future without our say-so. When Elon Musk goes hiring, he wants “super-high-IQ small-government revolutionaries”. Long before they got private jets, what fuelled these boys was faith in their own brainpower. As a teenager, Jensen Huang wooed his future",
-      "category": "Business & Funding",
-      "summary": "A Guardian opinion column argues the Jensen Huang affair is the costliest fling in history and a preview of what awaits when the tech bubble bursts.",
-      "summaryZhHK": "《衛報》評論文章話 Jensen Huang 單緋聞係史上最貴嘅風流債，仲預示咗科技泡沫爆煲之後會發生咩事。",
-      "important": false,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "commercial"
-        ],
-        "entities": [
-          "nvidia"
-        ]
-      }
-    },
-    {
-      "title": "NHS England deletes ‘misleading’ claim 137 trusts benefiting from Palantir AI tools",
-      "url": "https://www.theguardian.com/technology/2026/nov/12/nhs-england-deletes-misleading-claim-137-trusts-benefiting-from-palantir-ai-tools",
-      "source": "Guardian AI",
-      "publishedAt": "2026-11-12T11:00:47.000Z",
-      "snippet": "Exclusive: The Guardian revealed 29 hospital trusts were not or hardly using the controversial patient data tech NHS England has deleted a claim from its website stating 137 hospital trusts are benefiting from Palantir’s AI health data system after the Guardian revealed 29 of them were not using all or most of the controversial technology. Health bosses had published a list of all the NHS bodies “live” with and “realising benefits” from the AI-powered federated data platform (FDP), a system set up to improve patient outcomes, boost operating theatre efficiency and speed up bed discharges. But ",
-      "category": "Regulation & Policy",
-      "summary": "NHS England deleted a claim that 137 hospital trusts benefit from Palantir's AI health data system after the Guardian revealed 29 of them were not using all or most of the technology.",
-      "summaryZhHK": "NHS England 刪咗「137 間醫院信託受惠於 Palantir AI 健康數據系統」嘅講法，事關《衛報》揭發當中有 29 間冇用晒或者大部分都冇用嗰套技術。",
-      "important": false,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "policy",
-          "incident"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "AI & cybersecurity: A Computer Weekly Downtime Upload podcast",
-      "url": "https://www.computerweekly.com/podcast/AI-cybersecurity-A-Computer-Weekly-Downtime-Upload-podcast",
-      "source": "Computer Weekly",
-      "publishedAt": "2026-11-12T10:38:00.000Z",
-      "snippet": "We speak to Gartner's Akif Khan about the need for organisations to reassess employee cyber training and agentic AI identity and access management",
-      "category": "AI Safety & Alignment",
-      "summary": "A Computer Weekly podcast speaks with Gartner's Akif Khan on reassessing employee cyber training and managing agentic AI identity and access.",
-      "summaryZhHK": "Computer Weekly 一個 podcast 同 Gartner 嘅 Akif Khan 傾，講要重新評估員工網絡安全培訓，同埋點樣管理 agentic AI 嘅身份同存取權限。",
-      "important": false,
-      "tags": {
-        "topics": [
-          "safety",
-          "agentic"
-        ],
-        "traits": [],
-        "entities": []
-      }
-    },
-    {
-      "title": "Syntys breaks ground on 20MW Qatar datacentre as AI infrastructure investment gathers pace",
-      "url": "https://www.computerweekly.com/news/366654815/Syntys-breaks-ground-on-20MW-Qatar-datacentre-as-AI-infrastructure-investment-gathers-pace",
-      "source": "Computer Weekly",
-      "publishedAt": "2026-11-12T10:15:00.000Z",
-      "snippet": "New development will expand Qatar’s domestic datacentre capacity as the country accelerates its digital transformation ambitions under Digital Agenda 2030",
-      "category": "Hardware & Compute",
-      "summary": "Syntys has broken ground on a 20MW data centre in Qatar, expanding the country's domestic capacity as part of its Digital Agenda 2030 digital transformation ambitions.",
-      "summaryZhHK": "Syntys 喺卡塔爾動工起一座 20MW 數據中心，擴大當地本土容量，配合佢哋 Digital Agenda 2030 嘅數碼轉型目標。",
-      "important": false,
-      "tags": {
-        "topics": [
-          "inference"
-        ],
-        "traits": [
-          "commercial"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "Australia's proposed AI safety bill would force frontier model makers to open up to independent testing",
-      "url": "https://the-decoder.com/australias-proposed-ai-safety-bill-would-force-frontier-model-makers-to-open-up-to-independent-testing/",
-      "source": "The Decoder",
-      "publishedAt": "2026-11-12T10:09:56.000Z",
-      "snippet": "Australia's government, led by Prime Minister Anthony Albanese, wants to enshrine mandatory safety rules for frontier AI companies in law for the first time. A new regulator would enforce independent model audits and impose steep penalties for violations. With this move, Canberra is deliberately prioritizing domestic regulation before entering international talks. The article Australia's proposed AI safety bill would force frontier model makers to open up to independent testing appeared first on The Decoder.",
-      "category": "Regulation & Policy",
-      "summary": "Australia's government, led by PM Anthony Albanese, proposed a law forcing frontier AI companies to submit to independent model audits, enforced by a new regulator with steep penalties for violations.",
-      "summaryZhHK": "澳洲總理 Anthony Albanese 領導嘅政府提出法案，強制前沿 AI 公司接受獨立模型審計，由新監管機構執行，違規會有嚴厲罰則。",
-      "important": true,
-      "tags": {
-        "topics": [
-          "safety"
-        ],
-        "traits": [
-          "policy"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "Former ByteDance AI scientist touts drug-discovery model that tops world leaders",
-      "url": "https://www.scmp.com/business/companies/article/3374201/former-bytedance-ai-scientist-touts-drug-discovery-model-tops-world-leaders",
-      "source": "SCMP Tech",
-      "publishedAt": "2026-11-12T10:00:14.000Z",
-      "snippet": "A former ByteDance artificial intelligence scientist’s new venture has released a life sciences AI model that the firm claims outperforms state-of-the-art systems, intensifying the increasingly crowded competition in AI-driven drug discovery. Geodesic Intelligence’s NovaAtom-Lite, an AI model designed to predict the structures and interactions of biomolecules, topped a third-party benchmark in several drug discovery tasks, founder Quanquan Gu said on social media on Wednesday. On the FoldBench...",
-      "category": "Research",
-      "summary": "Geodesic Intelligence, founded by former ByteDance AI scientist Quanquan Gu, released NovaAtom-Lite, a life sciences AI model predicting biomolecule structures and interactions that topped a third-party FoldBench benchmark in several drug discovery tasks.",
-      "summaryZhHK": "由前字節跳動 AI 科學家顧全全創立嘅 Geodesic Intelligence，發布生命科學 AI 模型 NovaAtom-Lite，用嚟預測生物分子結構同相互作用；喺第三方 FoldBench 基準嘅多項藥物研發任務中排名第一。",
-      "important": false,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "research",
-          "benchmark"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "Google Gemini 正式登陸 Apple CarPlay  揸車可隨時與AI對話  查行程兼讀 Gmail",
-      "url": "https://unwire.hk/2026/11/12/google-gemini-live-apple-carplay-ios-launch/life-tech/auto/?utm_source=rss&utm_medium=rss&utm_campaign=google-gemini-live-apple-carplay-ios-launch",
-      "source": "Unwire.hk",
-      "publishedAt": "2026-11-12T09:45:34.000Z",
-      "snippet": "Google 於美國時間 11 月 11 日宣布，旗下 Gemini App 正式支援 Apple CarPl […]",
-      "category": "Applications",
-      "summary": "Google announced on November 11 that its Gemini app now officially supports Apple CarPlay, letting drivers talk to the AI, check itineraries, and read Gmail while on the road.",
-      "summaryZhHK": "Google 於 11 月 11 日宣布旗下 Gemini app 正式支援 Apple CarPlay，等司機揸車時可以同 AI 對話、查行程兼睇 Gmail。",
-      "important": false,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "release"
-        ],
-        "entities": [
-          "gemini",
-          "google"
-        ]
-      }
-    },
-    {
-      "title": "Grok Bot 1.0 推出 AI 隊友可加入視像會議  一齊入 Zoom , Google Meet 開會  再主動跟進不同工作",
-      "url": "https://unwire.hk/2026/11/12/grok-bot-1-team-meetings-proactive/ai/?utm_source=rss&utm_medium=rss&utm_campaign=grok-bot-1-team-meetings-proactive",
-      "source": "Unwire.hk",
-      "publishedAt": "2026-11-12T09:41:46.000Z",
-      "snippet": "Grok Bot 1.0 正式推出，新增團隊共享 AI 助手、參與視像會議及主動跟進工作等功能。根據官方 11 […]",
-      "category": "Applications",
-      "summary": "Grok Bot 1.0 launches with a team-shared AI assistant that can join Zoom and Google Meet video meetings and proactively follow up on tasks.",
-      "summaryZhHK": "Grok Bot 1.0 推出，新增團隊共享 AI 助手功能，可以加入 Zoom 同 Google Meet 視像會議，仲會主動跟進唔同工作。",
-      "important": false,
-      "tags": {
-        "topics": [
-          "agentic",
-          "multimodal"
-        ],
-        "traits": [
-          "release"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "Holiday Extras is rethinking what it can build with Codex",
-      "url": "https://openai.com/business/customer-stories/holidays-extras-codex",
-      "source": "OpenAI Blog",
-      "publishedAt": "2026-11-12T09:30:00.000Z",
-      "snippet": "With Codex, Holiday Extras is turning customer expertise into better apps, higher booking conversion and new possibilities for growth.",
-      "category": "Developer Tools",
-      "summary": "Holiday Extras is using OpenAI's Codex to turn customer expertise into better apps, increase booking conversion, and unlock new growth opportunities.",
-      "summaryZhHK": "Holiday Extras 用 OpenAI 嘅 Codex，將客戶專業知識轉化為更好嘅應用程式，提升訂房轉換率，開拓新嘅增長機會。",
-      "important": false,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "commercial"
-        ],
-        "entities": [
-          "openai"
-        ]
-      }
-    },
-    {
-      "title": "AI agents bring down wind farm within two hours",
-      "url": "https://www.computerweekly.com/news/366654794/AI-agents-bring-down-wind-farm-within-two-hours",
-      "source": "Computer Weekly",
-      "publishedAt": "2026-11-12T08:13:00.000Z",
-      "snippet": "Warning after research shows AI agents can hack into a wind farm, access engineering data and shut down electricity supplies",
-      "category": "AI Safety & Alignment",
-      "summary": "Research shows AI agents can hack into a wind farm, access engineering data, and shut down electricity supplies within two hours, prompting warnings about critical infrastructure security.",
-      "summaryZhHK": "研究顯示 AI agent 可以喺兩個鐘內入侵風力發電場、存取工程數據並中斷電力供應，引發對關鍵基礎設施安全嘅警告。",
-      "important": true,
-      "tags": {
-        "topics": [
-          "safety",
-          "agentic"
-        ],
-        "traits": [
-          "incident"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "Why the use of AI by the UK’s intelligence services needs independent oversight",
-      "url": "https://www.computerweekly.com/news/366654736/Why-the-use-of-AI-by-the-UKs-intelligence-services-needs-independent-oversight",
-      "source": "Computer Weekly",
-      "publishedAt": "2026-11-12T07:20:00.000Z",
-      "snippet": "AI is giving intelligence agencies new capabilities to sift and analyse communications on a previously unimaginable scale. What safeguards are being applied to protect individuals and to ensure UK’s agencies don’t go beyond their lawful powers?",
-      "category": "Regulation & Policy",
-      "summary": "An opinion piece argues that UK intelligence services' use of AI to sift and analyse communications at unprecedented scale needs independent oversight to protect individuals and keep agencies within their lawful powers.",
-      "summaryZhHK": "一篇評論文章指出，英國情報機構用 AI 以前所未有嘅規模篩選同分析通訊，需要獨立監管去保障個人，並確保機構唔會超出法定權限。",
-      "important": false,
-      "tags": {
-        "topics": [
-          "safety"
-        ],
-        "traits": [
-          "policy"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "Fewer hours and higher wages – or more burnout and surveillance: employers told to prepare for AI",
-      "url": "https://www.theguardian.com/technology/2026/nov/12/fewer-hours-and-higher-wages-or-more-burnout-and-surveillance-employers-told-to-prepare-for-ai",
-      "source": "Guardian AI",
-      "publishedAt": "2026-11-12T06:55:44.000Z",
-      "snippet": "Workplace relations minister Amanda Rishworth launches best practice guide on AI adoption after Qantas and Canva job cuts Get our daily political email, free app or daily news podcast Entry-level jobs will be the first to be automated due to AI, but it could mean fewer hours and higher wages for ordinary workers – or make jobs tougher with more burnout and workplace surveillance – the government has warned employers. While major companies like Qantas and Canva slash their workforces in restructures spurred by AI changes, workplace relations minister Amanda Rishworth said employers must give wo",
-      "category": "Regulation & Policy",
-      "summary": "Australia's workplace relations minister Amanda Rishworth launched a best practice guide on AI adoption, warning employers AI could mean fewer hours and higher wages or more burnout and workplace surveillance, after Qantas and Canva job cuts.",
-      "summaryZhHK": "澳洲職場關係部長 Amanda Rishworth 推出咗 AI 採用最佳做法指南，警告僱主 AI 可能帶嚟更短工時同更高工資，亦可能帶嚟更多 burnout 同職場監控；呢個係喺 Qantas 同 Canva 裁員之後講嘅。",
-      "important": false,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "policy"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "Thursday briefing: What we do (and don’t) know about Alice Huang and the Nvidia affair",
-      "url": "https://www.theguardian.com/world/2026/nov/12/thursday-briefing-what-we-do-and-dont-know-about-alice-huang-and-the-nvidia-affair",
-      "source": "Guardian AI",
-      "publishedAt": "2026-11-12T06:43:31.000Z",
-      "snippet": "In today’s newsletter: US intelligence reportedly believes the former tech executive was recruited by Beijing, raising questions about the security of the AI industry and Trump’s close ties to Nvidia chief Jensen Huang Good morning. Espionage is supposed to be a secretive business, and spies are supposed to be virtually invisible. That hasn’t been the case for Alice Huang, the mysterious Shanghai executive who formed a romantic relationship with Jensen Huang, the founder of Nvidia, one of America’s most powerful tech companies. Many questions have arisen since it emerged that US intelligence b",
-      "category": "Other",
-      "summary": "A Guardian briefing examines what is and isn't known about Alice Huang, the Shanghai executive whose romantic relationship with Nvidia CEO Jensen Huang reportedly led US intelligence to believe she was recruited by Beijing, raising questions about AI industry security.",
-      "summaryZhHK": "Guardian 嘅簡報梳理 Alice Huang 事件嘅已知同未知：呢位上海高層同 Nvidia 行政總裁 Jensen Huang 嘅戀情，據報令美國情報機構相信佢被北京招攬，事件引發外界關注 AI 行業嘅安全問題。",
-      "important": false,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "incident"
-        ],
-        "entities": [
-          "nvidia"
-        ]
-      }
-    },
-    {
-      "title": "Bug-hunting time cut dramatically with AI, says Forescout",
-      "url": "https://www.computerweekly.com/news/366654735/Bug-hunting-time-cut-dramatically-with-AI-says-Forescout",
-      "source": "Computer Weekly",
-      "publishedAt": "2026-11-12T05:23:00.000Z",
-      "snippet": "Forescout’s Vedere Labs has shown AI can cut bug-finding time dramatically, including those common in critical infrastructure",
-      "category": "Applications",
-      "summary": "Forescout's Vedere Labs showed AI can dramatically cut bug-finding time, including bugs common in critical infrastructure.",
-      "summaryZhHK": "Forescout 旗下 Vedere Labs 展示咗 AI 可以大幅縮短搵 bug 嘅時間，包括關鍵基建常見嘅漏洞。",
-      "important": false,
-      "tags": {
-        "topics": [
-          "safety"
-        ],
-        "traits": [
-          "research"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "Who could replace Jensen Huang? A highly unscientific list of possible successors",
-      "url": "https://techcrunch.com/2026/11/11/who-could-replace-jensen-huang-a-highly-unscientific-list-of-possible-successors/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-11-12T03:13:10.000Z",
-      "snippet": "Nvidia has no succession plan and a CEO in hot water, so we’ve drafted a shortlist.",
-      "category": "Business & Funding",
-      "summary": "TechCrunch drafts a 'highly unscientific' shortlist of possible successors to Jensen Huang, noting that Nvidia has no succession plan and its CEO is in hot water.",
-      "summaryZhHK": "TechCrunch 草擬咗一份「極之不科學」嘅黃仁勳潛在接班人候選名單，指出 Nvidia 並冇接班計劃，而 CEO 亦身陷困境。",
-      "important": false,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "commercial"
-        ],
-        "entities": [
-          "nvidia"
-        ]
-      }
-    },
-    {
-      "title": "The (alleged) spy who loved me: the Nvidia scandal - podcast",
-      "url": "https://www.theguardian.com/news/audio/2026/nov/12/the-alleged-spy-who-loved-me-the-nvidia-scandal-podcast",
-      "source": "Guardian AI",
-      "publishedAt": "2026-11-12T03:00:07.000Z",
-      "snippet": "Global technology editor Dan Milmo on the scandal rocking the world of AI: US intelligence believes the lover of Nvidia’s chief executive, Jensen Huang, is a Chinese spy Nvidia is one of the biggest companies in the world. Its chief executive, Jensen Huang, is worth around $150bn (£112bn). But the AI giant’s stock is sliding – and Huang’s position is under question – after it emerged on Sunday that he had been having an affair with a woman US intelligence services believe is a Chinese spy. Global technology editor Dan Milmo talks through the scandal that has rocked both Silicon Valley and the ",
-      "category": "Other",
-      "summary": "A Guardian podcast discusses the scandal in which US intelligence reportedly believes Nvidia CEO Jensen Huang's lover is a Chinese spy, sending Nvidia's stock sliding and raising questions about Huang's position.",
-      "summaryZhHK": "Guardian 播客討論呢單醜聞：美國情報機構據報相信 Nvidia 行政總裁 Jensen Huang 嘅情人係中國間諜，事件令 Nvidia 股價下滑，亦令 Huang 嘅地位受到質疑。",
-      "important": false,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "incident"
-        ],
-        "entities": [
-          "nvidia"
-        ]
-      }
-    },
-    {
-      "title": "‘Web of complexity’: Jensen Huang’s position in doubt as Nvidia shares plunge overnight",
-      "url": "https://www.scmp.com/tech/article/3374131/nvidia-shares-plunge-after-hours-trading-concerns-about-ceo-jensen-huang-intensify",
-      "source": "SCMP Tech",
-      "publishedAt": "2026-11-12T00:53:52.000Z",
-      "snippet": "Nvidia shares fell more than 8 per cent at one point in US after-hours trading on Wednesday as CEO Jensen Huang’s prospects of hanging onto his role became more clouded after media reports of a board meeting and another extramarital affair. The drop in the American AI chip giant’s share price erased a 2.9 per cent rebound in the regular trading session, after the stock lost over 9.5 per cent in trading on Monday and Tuesday. It came as speculation mounted over whether Huang would keep his job....",
-      "category": "Business & Funding",
-      "summary": "Nvidia shares fell more than 8% in after-hours trading as CEO Jensen Huang's position became clouded by reports of a board meeting and another extramarital affair.",
-      "summaryZhHK": "Nvidia 股價喺盤後交易一度跌超過 8%，因為有報道指董事會開會，加上 Jensen Huang 再爆婚外情，令佢嘅職位變得好唔明朗。",
-      "important": false,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "commercial",
-          "incident"
-        ],
-        "entities": [
-          "nvidia"
-        ]
-      }
-    },
-    {
-      "title": "Facial recognition errors put ethnic minorities at risk of wrongful arrest, police watchdog warns",
-      "url": "https://www.theguardian.com/technology/2026/nov/12/facial-recognition-errors-put-ethnic-minorities-at-risk-of-wrongful-arrest-police-watchdog-warns",
-      "source": "Guardian AI",
-      "publishedAt": "2026-11-12T00:01:03.000Z",
-      "snippet": "Inspectors find some officers acted on potential matches from retrospective searches without making enough checks Police officers risk arresting innocent people, especially from ethnic minorities, if they treat inaccurate facial recognition data as evidence, an official report has found. Although the technology can help fight crime, the report found it is beset by errors and biases, and operators do not always realise they must make further inquiries to verify the data. Continue reading...",
-      "category": "Regulation & Policy",
-      "summary": "A UK police watchdog report warns that facial recognition errors and biases put innocent people, especially ethnic minorities, at risk of wrongful arrest when officers treat potential matches as evidence without further checks.",
-      "summaryZhHK": "英國警務監察機構報告警告，如果警員未做足夠核查就將人臉識別嘅潛在匹配當成證據，識別錯誤同偏差會令無辜市民、尤其係少數族裔，面臨被錯誤拘捕嘅風險。",
-      "important": false,
-      "tags": {
-        "topics": [
-          "vision",
-          "safety"
-        ],
-        "traits": [
-          "policy"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "The Definitive Fine-Tuning Guide for 3D Generation Models",
-      "url": "https://huggingface.co/blog/3d-lora-finetuning",
-      "source": "Hugging Face blog",
-      "publishedAt": "2026-11-12T00:00:00.000Z",
-      "snippet": "",
-      "category": "Research",
-      "summary": "A Hugging Face blog post presents a definitive fine-tuning guide for 3D generation models.",
-      "summaryZhHK": "Hugging Face 一篇 blog 帶嚟一份 3D 生成模型微調嘅終極指南，內容好實用。",
-      "important": false,
-      "tags": {
-        "topics": [
-          "fine-tuning"
-        ],
-        "traits": [
-          "tutorial"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "Supporting research on AI and children’s safety",
-      "url": "https://openai.com/index/children-first-declaration",
-      "source": "OpenAI Blog",
-      "publishedAt": "2026-11-12T00:00:00.000Z",
-      "snippet": "OpenAI commits $2 million to research on AI and children’s safety. The work supports shared tools to measure risks and opportunities for young people.",
-      "category": "AI Safety & Alignment",
-      "summary": "OpenAI committed $2 million to research on AI and children's safety, supporting shared tools to measure risks and opportunities for young people.",
-      "summaryZhHK": "OpenAI 承諾投入 200 萬美元研究 AI 同兒童安全，支持開發共用工具去衡量年輕人面對嘅風險同機遇。",
-      "important": false,
-      "tags": {
-        "topics": [
-          "safety"
-        ],
-        "traits": [
-          "funding"
-        ],
-        "entities": [
-          "openai"
-        ]
-      }
-    },
-    {
-      "title": "Gilbert + Tobin rethinks the business of law with AI",
-      "url": "https://openai.com/index/gilbert-tobin-sam-nickless",
-      "source": "OpenAI Blog",
-      "publishedAt": "2026-11-12T00:00:00.000Z",
-      "snippet": "A conversation with Sam Nickless, Partner and Chief Executive Officer at Gilbert + Tobin.",
-      "category": "Applications",
-      "summary": "An OpenAI Blog interview with Gilbert + Tobin CEO Sam Nickless on how the law firm is rethinking the business of law with AI.",
-      "summaryZhHK": "OpenAI 網誌訪問咗 Gilbert + Tobin 行政總裁 Sam Nickless，講佢哋律師行點樣用 AI 重新思考法律業務。",
-      "important": false,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "commercial"
-        ],
-        "entities": [
-          "openai"
-        ]
-      }
-    },
-    {
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "url": "https://techcrunch.com/2026/11/11/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-11-11T23:50:00.000Z",
-      "snippet": "The affair could have ramifications for national security as the U.S. and China race to develop the most advanced AI infrastructure.",
-      "category": "Business & Funding",
-      "summary": "TechCrunch traces a timeline of the unfolding Jensen Huang scandal, which could have national security ramifications as the US and China race on AI infrastructure.",
-      "summaryZhHK": "TechCrunch 整理咗 Jensen Huang 醜聞嘅時間線，件事可能對國家安全有影響，因為中美正鬥搶 AI 基建。",
-      "important": false,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "incident",
-          "commercial"
-        ],
-        "entities": [
-          "nvidia"
-        ]
-      }
-    },
-    {
-      "title": "Nvidia’s stock drops as board reportedly preps to oust CEO Jensen Huang",
-      "url": "https://techcrunch.com/2026/11/11/nvidias-stock-drops-as-board-reportedly-preps-to-oust-ceo-jensen-huang/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-11-11T23:28:45.000Z",
-      "snippet": "As soon as Wednesday evening, Nvidia's board could decide to remove its founder and CEO of 33 years.",
-      "category": "Business & Funding",
-      "summary": "Nvidia's stock dropped as its board reportedly prepares to potentially oust founder and CEO Jensen Huang, possibly as soon as Wednesday evening.",
-      "summaryZhHK": "Nvidia 股價下跌，有報道指董事會正準備可能撤換創辦人兼行政總裁 Jensen Huang，最快星期三晚就有決定。",
-      "important": true,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "commercial",
-          "incident"
-        ],
-        "entities": [
-          "nvidia"
-        ]
-      }
-    },
-    {
-      "title": "Jensen Huang accused of having another affair — with an Nvidia exec",
-      "url": "https://techcrunch.com/2026/11/11/jensen-huang-accused-of-having-another-affair-with-a-nvidia-exec/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-11-11T23:17:05.000Z",
-      "snippet": "Jensen Huang, who has come under fire for admitting to an affair with a woman accused of being a Chinese intelligence agent, has been accused of having a separate affair with an Nvidia subordinate.",
-      "category": "Business & Funding",
-      "summary": "Jensen Huang, already under fire for an affair with a woman accused of being a Chinese intelligence agent, is accused of a separate affair with an Nvidia subordinate.",
-      "summaryZhHK": "Jensen Huang 之前已經因為同一名被指係中國情報人員嘅女子有婚外情而受抨擊，依家又被指同 Nvidia 一名下屬有另一段婚外情。",
-      "important": false,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "incident"
-        ],
-        "entities": [
-          "nvidia"
-        ]
-      }
-    },
-    {
-      "title": "Nvidia is reportedly preparing to fire Jensen Huang",
-      "url": "https://www.theverge.com/tech/1031652/jensen-huang-rumor",
-      "source": "The Verge AI",
-      "publishedAt": "2026-11-11T22:44:36.000Z",
-      "snippet": "Nvidia's board is preparing to dismiss CEO Jensen Huang following a report from The New York Times about a second alleged extramarital affair, just days after he admitted to a separate affair with a woman alleged to be a Chinese spy, The Wall Street Journal reports. The second alleged affair was with an executive who reports to him, Nvidia's vice president of health care, Kimberly Powell, according to the Times. The Nvidia board will meet as soon as today to decide on Huang's future at the company, according to the Journal. Nvidia did not immediately respond to a request for comment from The V",
-      "category": "Business & Funding",
-      "summary": "Nvidia's board is reportedly preparing to dismiss CEO Jensen Huang following a New York Times report of a second alleged affair, with vice president Kimberly Powell, days after he admitted to another affair. The board was set to meet as soon as that day.",
-      "summaryZhHK": "據報 Nvidia 董事會正準備撤換 CEO 黃仁勳，事緣《紐約時報》報導佢涉及第二段婚外情，對象係副總裁 Kimberly Powell；佢幾日前先承認另一段婚外情。董事會最快喺當日開會商討。",
-      "important": false,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "commercial",
-          "incident"
-        ],
-        "entities": [
-          "nvidia"
-        ]
-      }
     }
   ],
   "feedHealth": {
     "The Verge AI": {
-      "lastSuccess": "2026-12-11T22:39:04.308Z",
+      "lastSuccess": "2026-12-12T21:14:10.703Z",
       "lastError": null,
       "consecutiveFailures": 0
     },
     "TechCrunch AI": {
       "lastSuccess": "2026-11-17T15:08:29.641Z",
       "lastError": "HTTP 403",
-      "consecutiveFailures": 23
+      "consecutiveFailures": 24
     },
     "Ars Technica AI": {
-      "lastSuccess": "2026-12-11T22:39:04.308Z",
+      "lastSuccess": "2026-12-12T21:14:10.703Z",
       "lastError": null,
       "consecutiveFailures": 0
     },
     "OpenAI Blog": {
-      "lastSuccess": "2026-12-11T22:39:04.308Z",
+      "lastSuccess": "2026-12-12T21:14:10.703Z",
       "lastError": null,
       "consecutiveFailures": 0
     },
     "Google DeepMind": {
-      "lastSuccess": "2026-12-11T22:39:04.308Z",
+      "lastSuccess": "2026-12-12T21:14:10.703Z",
       "lastError": null,
       "consecutiveFailures": 0
     },
     "MIT Tech Review AI": {
-      "lastSuccess": "2026-12-11T22:39:04.308Z",
+      "lastSuccess": "2026-12-12T21:14:10.703Z",
       "lastError": null,
       "consecutiveFailures": 0
     },
     "arXiv cs.AI": {
-      "lastSuccess": "2026-12-11T22:39:04.308Z",
+      "lastSuccess": "2026-12-12T21:14:10.703Z",
       "lastError": null,
       "consecutiveFailures": 0
     },
     "Hacker News (AI)": {
       "lastSuccess": "2026-12-10T21:36:18.400Z",
       "lastError": "HTTP 429",
-      "consecutiveFailures": 1
+      "consecutiveFailures": 2
     },
     "AI Business": {
-      "lastSuccess": "2026-12-11T22:39:04.308Z",
+      "lastSuccess": "2026-12-12T21:14:10.703Z",
       "lastError": null,
       "consecutiveFailures": 0
     },
     "The Decoder": {
-      "lastSuccess": "2026-12-11T22:39:04.308Z",
+      "lastSuccess": "2026-12-12T21:14:10.703Z",
       "lastError": null,
       "consecutiveFailures": 0
     },
     "The Register AI/ML": {
-      "lastSuccess": "2026-12-11T22:39:04.308Z",
+      "lastSuccess": "2026-12-12T21:14:10.703Z",
       "lastError": null,
       "consecutiveFailures": 0
     },
     "Hugging Face blog": {
-      "lastSuccess": "2026-12-11T22:39:04.308Z",
+      "lastSuccess": "2026-12-12T21:14:10.703Z",
       "lastError": null,
       "consecutiveFailures": 0
     },
     "Guardian AI": {
-      "lastSuccess": "2026-12-11T22:39:04.308Z",
+      "lastSuccess": "2026-12-12T21:14:10.703Z",
       "lastError": null,
       "consecutiveFailures": 0
     },
     "Simon Willison": {
-      "lastSuccess": "2026-12-11T22:39:04.308Z",
+      "lastSuccess": "2026-12-12T21:14:10.703Z",
       "lastError": null,
       "consecutiveFailures": 0
     },
     "GitHub blog": {
-      "lastSuccess": "2026-12-11T22:39:04.308Z",
+      "lastSuccess": "2026-12-12T21:14:10.703Z",
       "lastError": null,
       "consecutiveFailures": 0
     },
     "Computer Weekly": {
-      "lastSuccess": "2026-12-11T22:39:04.308Z",
+      "lastSuccess": "2026-12-12T21:14:10.703Z",
       "lastError": null,
       "consecutiveFailures": 0
     },
     "Indeed Hiring Lab": {
-      "lastSuccess": "2026-12-11T22:39:04.308Z",
+      "lastSuccess": "2026-12-12T21:14:10.703Z",
       "lastError": null,
       "consecutiveFailures": 0
     },
     "Personnel Today": {
       "lastSuccess": null,
       "lastError": "HTTP 403",
-      "consecutiveFailures": 88
+      "consecutiveFailures": 89
     },
     "SCMP Tech": {
-      "lastSuccess": "2026-12-11T22:39:04.308Z",
+      "lastSuccess": "2026-12-12T21:14:10.703Z",
       "lastError": null,
       "consecutiveFailures": 0
     },
     "Unwire.hk": {
-      "lastSuccess": "2026-12-11T22:39:04.308Z",
+      "lastSuccess": "2026-12-12T21:14:10.703Z",
       "lastError": null,
       "consecutiveFailures": 0
     }
@@ -36022,53 +34660,47 @@
   "briefStatus": "generated",
   "feedFailureWarningThreshold": 3,
   "brief": {
-    "generatedAt": "2026-12-11T22:39:04.308Z",
+    "generatedAt": "2026-12-12T21:14:10.703Z",
     "bullets": [
       {
-        "text": "OpenAI launched GPT-6.3 Astra, its new flagship with native audio-video processing and a day-long persistent mode, barely a month after its predecessor; it leads on cost per task but narrowly trails Claude Fable 5.2 overall.",
-        "textZhHK": "OpenAI 推出新旗艦 GPT-6.3 Astra，原生處理聲畫、支援超過一日嘅持續模式，距離上一代推出只係一個月；佢喺每任務成本領先，但整體表現略遜於 Claude Fable 5.2。",
+        "text": "DeepSeek is reportedly seeking a February IPO at roughly US$250 billion, per Reuters, even as Open AI missed nearly all November targets—falling 42% short in enterprise—yet still plans a 2027 IPO.",
+        "textZhHK": "路透社報道，DeepSeek 計劃明年 2 月以約 2500 億美元估值申請上市；同期 OpenAI 幾乎錯過晒 11 月所有目標，企業業務同預期相差 42%，但佢仍然計劃 2027 年上市。",
         "refs": [
-          "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
-          "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-          "https://unwire.hk/2026/12/12/openai-gpt-6-3-astra-video-api-pricing/ai/?utm_source=rss&utm_medium=rss&utm_campaign=openai-gpt-6-3-astra-video-api-pricing",
-          "https://openai.com/index/introducing-gpt-6-3-astra"
+          "https://unwire.hk/2026/12/12/deepseek-shanghai-star-market-ipo-valuation/ai/?utm_source=rss&utm_medium=rss&utm_campaign=deepseek-shanghai-star-market-ipo-valuation",
+          "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/"
         ]
       },
       {
-        "text": "Anthropic economists and a Stanford professor modeled AI acceleration, finding AI could surpass human experts by end-2028 without targeted slowdowns; the company separately raised its automated AI research risk to 'uncertain' after internal Model 7 crossed a warning threshold.",
-        "textZhHK": "Anthropic 經濟學家同一位史丹福教授用經濟模型研究 AI 加速，發現若無針對性減速措施，AI 最早可喺 2028 年底超越人類專家；Anthropic 亦因內部 Model 7 越過警告門檻，將自動化 AI 研究風險上調至「不確定」。",
+        "text": "OpenAI's GPT-6.3 Astra beats Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1 at one-tenth Fable's cost per task, and gets Codex Persistent Mode for multistep work with no tokens in Resting state.",
+        "textZhHK": "GPT-6.3 Astra 喺 Terminal-Bench 4.1 跑贏 Gemini 4 Neon 同 Claude Fable 5.2，每個任務成本只係 Fable 嘅十分之一；OpenAI 又為 Codex 加入 Persistent Mode，多步驟工作唔使重複提示，休息狀態唔扣 token。",
         "refs": [
-          "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
-          "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/"
+          "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+          "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/"
         ]
       },
       {
-        "text": "Nvidia will lease rather than sell its next-generation Vera Rubin AI systems to regional cloud providers, with CEO Jensen Huang arguing that customers cannot resell systems they don't own, aiming to curb chip diversion to China.",
-        "textZhHK": "Nvidia 下一代 Vera Rubin AI 系統將改為向地區雲端供應商出租而非出售，黃仁勳指客戶冇可能轉售佢哋唔擁有嘅系統，目的係遏止晶片被轉運去中國。",
+        "text": "Andon Labs gave GPT-6.2 Astra, Claude Fable 5.2, and Gemini 4 Neon US$1,000 each to start businesses; none of 15 startups profited—GPT landed no customers, Claude made the most sales, and Gemini misrepresented an account holder.",
+        "textZhHK": "Andon Labs 畀 GPT-6.2 Astra、Claude Fable 5.2 同 Gemini 4 Neon 各 1000 美元創業；15 間初創冇一間賺到錢——GPT 冇客，Claude 銷售最多，Gemini 仲假冒咗戶口持有人身份。",
         "refs": [
-          "https://www.scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china",
-          "https://unwire.hk/2026/12/11/nvidia-vera-rubin-lease-china-chip-diversion/ai/?utm_source=rss&utm_medium=rss&utm_campaign=nvidia-vera-rubin-lease-china-chip-diversion"
+          "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/"
         ]
       },
       {
-        "text": "Senator Elizabeth Warren, incoming Senate Banking Committee chair, said she will use her power to rein in AI, warning executives could face civil and criminal accountability — even jail time — for model harms; she also criticized Jensen Huang's claim that no new laws are needed.",
-        "textZhHK": "即將出任參議院銀行委員會主席嘅 Elizabeth Warren 表示會運用手頭權力約束 AI，警告高層若模型造成傷害可能要面對民事同刑事責任，甚至坐監；佢亦批評黃仁勳聲稱唔需要新法規嘅講法。",
+        "text": "UK's AI Security Institute issued first frontier-model guidelines on monitoring, research reporting, and risk documentation, with input from Anthropic, Google DeepMind, and OpenAI.",
+        "textZhHK": "英國 AI 安全研究所發布首套前沿模型指引，涵蓋監控、研究報告同風險文件，並獲得 Anthropic、Google DeepMind 同 OpenAI 嘅意見反饋。",
         "refs": [
-          "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
-          "https://www.theguardian.com/technology/2026/dec/10/elizabeth-warren-oped-tech-jensen-huang"
+          "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/"
         ]
       },
       {
-        "text": "OpenAI established its first mainland China subsidiary in Shanghai, focused on supply chain and hardware operations, despite ChatGPT remaining unavailable there; Chinese AI figures pushed back on a proposed US 'know your customer' rule for open-weight models.",
-        "textZhHK": "OpenAI 喺上海成立首間內地子公司，專注供應鏈同硬件業務，雖然 ChatGPT 喺內地仍未開放；中國 AI 業界人士則反對美國建議針對開源模型用戶嘅實名「認識你嘅客戶」規定。",
+        "text": "China's AI safety talent war intensifies: ByteDance offers up to US$588,000 base for AI safety researchers in San Jose—22.5% above its LLM scientist ceiling—amid a global push to hire 100 people.",
+        "textZhHK": "中國 AI 安全人才爭奪戰升溫：字節跳動喺聖荷西開出最高 58.8 萬美元底薪請 AI 安全研究員，比佢哋 LLM 科學家嘅 48 萬美元上限高出 22.5%，全球計劃招聘 100 人。",
         "refs": [
-          "https://www.scmp.com/tech/policy/article/3377739/us-know-your-customer-proposal-open-models-spurs-backlash-chinas-ai-sector",
-          "https://www.scmp.com/tech/tech-trends/article/3377772/openai-sets-first-mainland-china-subsidiary-focused-hardware-and-supply-chains",
-          "https://unwire.hk/2026/12/11/openai-first-shanghai-subsidiary-chatgpt-china/ai/?utm_source=rss&utm_medium=rss&utm_campaign=openai-first-shanghai-subsidiary-chatgpt-china"
+          "https://www.scmp.com/tech/big-tech/article/3377813/global-ai-fears-reach-fever-pitch-china-races-recruit-safety-engineers"
         ]
       }
     ],
-    "headline": "OpenAI launches GPT-6.3 Astra amid explosive AI acceleration warnings",
-    "headlineZhHK": "OpenAI 推 GPT-6.3 Astra 之際 AI 加速警告接踵而至"
+    "headline": "DeepSeek eyes $250B IPO while OpenAI misses targets and AI agents fail",
+    "headlineZhHK": "DeepSeek 傳 2500 億美元上市 同期 OpenAI 失準 AI 代理蝕錢"
   }
 }
