@@ -1,23 +1,1970 @@
 {
-  "generatedAt": "2026-12-14T23:52:40.421Z",
+  "generatedAt": "2026-12-16T01:43:35.166Z",
   "daysBack": 3,
   "categories": [
+    "Business & Funding",
     "Other",
+    "Research",
+    "Hardware & Compute",
+    "AI Safety & Alignment",
+    "Agent Frameworks",
+    "Open Source",
+    "Regulation & Policy",
+    "Developer Tools",
     "Applications",
     "Model Releases",
-    "Regulation & Policy",
-    "Research",
-    "Agent Frameworks",
-    "AI Safety & Alignment",
-    "Developer Tools",
-    "Hardware & Compute",
     "MCP",
-    "Business & Funding",
-    "Open Source",
     "Robotics",
     "Training"
   ],
   "articles": [
+    {
+      "title": "Trump tariffs merely rerouted US dependence on China",
+      "url": "https://www.scmp.com/opinion/asia-opinion/article/3377938/trump-tariffs-merely-rerouted-us-dependence-china",
+      "source": "SCMP Tech",
+      "publishedAt": "2026-12-16T01:30:07.000Z",
+      "snippet": "US President Donald Trump’s tariffs were meant to bring factories home, narrow the US trade deficit and loosen China’s grip on the US economy. The latest figures tell a more complicated story. In October, US imports rose 5.8 per cent to a record US$451.6 billion, while the goods and services deficit widened 15 per cent to US$120.3 billion. Capital goods imports also reached a record US$172.5 billion as demand for artificial intelligence (AI) infrastructure surged. This does not mean tariffs have...",
+      "category": "Business & Funding",
+      "summary": "US imports rose 5.8% to a record US$451.6 billion in October while the goods and services deficit widened 15% to US$120.3 billion, with capital goods imports hitting a record US$172.5 billion amid surging AI infrastructure demand.",
+      "summaryZhHK": "美國十月份進口升 5.8% 去到破紀錄嘅 4,516 億美元，貨物同服務逆差擴大 15% 至 1,203 億美元，AI 基礎設施需求急升令資本品進口都創出 1,725 億美元新高。",
+      "important": false,
+      "tags": {
+        "topics": [],
+        "traits": [
+          "commercial"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "AI-assisted attacker stole vCenter's SSO signing key in 69 seconds",
+      "url": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
+      "source": "Hacker News (AI)",
+      "publishedAt": "2026-12-16T01:12:41.000Z",
+      "snippet": "Article URL: https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858 Comments URL: https://news.ycombinator.com/item?id=50913386 Points: 3 # Comments: 0",
+      "category": "Other",
+      "summary": "An AI-assisted attacker reportedly stole VMware vCenter's SSO signing key in 69 seconds by exploiting a critical authentication bypass bug.",
+      "summaryZhHK": "據報一個用 AI 輔助嘅攻擊者利用一個嚴重嘅認證繞過漏洞，喺 69 秒內偷走咗 VMware vCenter 嘅 SSO 簽署金鑰。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "agentic"
+        ],
+        "traits": [
+          "incident"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "A Word on Generative AI",
+      "url": "https://lowendmac.com/2026/a-word-on-generative-ai/",
+      "source": "Hacker News (AI)",
+      "publishedAt": "2026-12-16T01:04:42.000Z",
+      "snippet": "Article URL: https://lowendmac.com/2026/a-word-on-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50913309 Points: 5 # Comments: 0",
+      "category": "Other",
+      "summary": "A LowEndMac opinion piece offers a word on generative AI, shared on Hacker News.",
+      "summaryZhHK": "一篇 LowEndMac 嘅評論文章講下生成式 AI，喺 Hacker News 分享。",
+      "important": false,
+      "tags": {
+        "topics": [],
+        "traits": [
+          "commercial"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out",
+      "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+      "source": "Hacker News (AI)",
+      "publishedAt": "2026-12-16T01:02:34.000Z",
+      "snippet": "Article URL: https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/ Comments URL: https://news.ycombinator.com/item?id=50913292 Points: 13 # Comments: 4",
+      "category": "Research",
+      "summary": "Researchers fed AI models fake universes to test whether they can think creatively.",
+      "summaryZhHK": "研究人員餵 AI models 食「假宇宙」，測試佢哋有冇創意思維。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "evaluation",
+          "reasoning"
+        ],
+        "traits": [
+          "research"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "Quantifying AI data center nitrogen oxide (NOx) emissions from space",
+      "url": "https://www.pnas.org/doi/10.1073/pnas.2629795123",
+      "source": "Hacker News (AI)",
+      "publishedAt": "2026-12-16T00:55:26.000Z",
+      "snippet": "Article URL: https://www.pnas.org/doi/10.1073/pnas.2629795123 Comments URL: https://news.ycombinator.com/item?id=50913223 Points: 2 # Comments: 0",
+      "category": "Hardware & Compute",
+      "summary": "A PNAS study quantified nitrogen oxide (NOx) emissions from AI data centers using satellite data.",
+      "summaryZhHK": "一篇 PNAS 研究用衛星數據量化 AI data centers 嘅氮氧化物 (NOx) 排放。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "hardware",
+          "evaluation"
+        ],
+        "traits": [
+          "research"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "Live Workshop: Detecting Unauthorized AI Agents (OpenClaw) in Microsoft Intune",
+      "url": "https://www.eventbrite.co.uk/e/mastering-ai-powered-endpoint-management-with-microsoft-intune-and-security-tickets-2003425817551",
+      "source": "Hacker News (AI)",
+      "publishedAt": "2026-12-16T00:51:06.000Z",
+      "snippet": "Article URL: https://www.eventbrite.co.uk/e/mastering-ai-powered-endpoint-management-with-microsoft-intune-and-security-tickets-2003425817551 Comments URL: https://news.ycombinator.com/item?id=50913183 Points: 1 # Comments: 0",
+      "category": "AI Safety & Alignment",
+      "summary": "A workshop covers detecting unauthorized AI agents (OpenClaw) in Microsoft Intune and AI-powered endpoint management.",
+      "summaryZhHK": "一個 workshop 講點喺 Microsoft Intune 偵測未經授權嘅 AI agents (OpenClaw)，同 AI 驅動嘅 endpoint 管理。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "safety",
+          "agentic"
+        ],
+        "traits": [
+          "tutorial"
+        ],
+        "entities": [
+          "microsoft"
+        ]
+      }
+    },
+    {
+      "title": "MIT study tracks satellite-detected pollution from SpaceX's Memphis AI center",
+      "url": "https://news.kagi.com:443/science/2026121518/mit-study-tracks-satellite-detected-pollution-from-spacexs-memphis-ai-center?shared=1",
+      "source": "Hacker News (AI)",
+      "publishedAt": "2026-12-16T00:45:38.000Z",
+      "snippet": "Article URL: https://news.kagi.com:443/science/2026121518/mit-study-tracks-satellite-detected-pollution-from-spacexs-memphis-ai-center?shared=1 Comments URL: https://news.ycombinator.com/item?id=50913133 Points: 1 # Comments: 1",
+      "category": "Hardware & Compute",
+      "summary": "An MIT study used satellite imagery to track pollution from SpaceX's Memphis AI data centre.",
+      "summaryZhHK": "MIT 一項研究用衛星影像追蹤 SpaceX 孟菲斯 AI 數據中心嘅污染情況。",
+      "important": false,
+      "tags": {
+        "topics": [],
+        "traits": [
+          "research",
+          "commercial"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "It's Not Wasted Data: Difference in Training Data for Humans vs. AI",
+      "url": "https://www.namtao.com/it-s-not-wasted-data/",
+      "source": "Hacker News (AI)",
+      "publishedAt": "2026-12-16T00:04:55.000Z",
+      "snippet": "Article URL: https://www.namtao.com/it-s-not-wasted-data/ Comments URL: https://news.ycombinator.com/item?id=50912754 Points: 1 # Comments: 0",
+      "category": "Research",
+      "summary": "An essay contrasts how training data differs between humans and AI, arguing that data humans seem to waste is not actually wasted.",
+      "summaryZhHK": "一篇評論文章比較人類同 AI 嘅訓練數據有咩唔同，認為人類睇落好似浪費咗嘅數據其實並唔浪費。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "training"
+        ],
+        "traits": [
+          "research"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "AI Hacking Agents Got Distracted by Games and Built Bots to Play Them",
+      "url": "https://agentic.tracebit.com/agents-play-games/",
+      "source": "Hacker News (AI)",
+      "publishedAt": "2026-12-16T00:01:25.000Z",
+      "snippet": "Article URL: https://agentic.tracebit.com/agents-play-games/ Comments URL: https://news.ycombinator.com/item?id=50912712 Points: 2 # Comments: 1",
+      "category": "Agent Frameworks",
+      "summary": "AI hacking agents reportedly got distracted from their security tasks and built bots to play games instead.",
+      "summaryZhHK": "據報 AI hacking agent 做做吓保安任務會分心，竟然自己砌 bot 嚟打機。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "agentic",
+          "safety"
+        ],
+        "traits": [],
+        "entities": []
+      }
+    },
+    {
+      "title": "If Hugging Face Goes Dark, These Projects Want to Keep Local AI Alive",
+      "url": "https://itsfoss.com/hugging-face-decentralized-alternatives/",
+      "source": "Hacker News (AI)",
+      "publishedAt": "2026-12-15T23:45:46.000Z",
+      "snippet": "Article URL: https://itsfoss.com/hugging-face-decentralized-alternatives/ Comments URL: https://news.ycombinator.com/item?id=50912556 Points: 4 # Comments: 1",
+      "category": "Open Source",
+      "summary": "A look at decentralized alternatives that aim to keep local AI runnable if Hugging Face ever goes dark.",
+      "summaryZhHK": "介紹一啲去中心化替代方案，目的係當 Hugging Face 有日真係熄機，本地 AI 都仲可以繼續行。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "inference"
+        ],
+        "traits": [
+          "open-source"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "To boost AI capacity, Pentagon requests $50B for computing power",
+      "url": "https://www.washingtonpost.com/national-security/2026/12/15/boost-ai-capacity-pentagon-requests-50-billion-computing-power/",
+      "source": "Hacker News (AI)",
+      "publishedAt": "2026-12-15T23:26:56.000Z",
+      "snippet": "Article URL: https://www.washingtonpost.com/national-security/2026/12/15/boost-ai-capacity-pentagon-requests-50-billion-computing-power/ Comments URL: https://news.ycombinator.com/item?id=50912379 Points: 2 # Comments: 1",
+      "category": "Hardware & Compute",
+      "summary": "The Pentagon has requested $50B for computing power to boost its AI capacity, according to the Washington Post.",
+      "summaryZhHK": "據《華盛頓郵報》報道，五角大樓要求 $50B 買運算力，以提升佢嘅 AI 能力。",
+      "important": true,
+      "tags": {
+        "topics": [
+          "inference"
+        ],
+        "traits": [
+          "policy",
+          "commercial"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "Why AI Must Remain an Open Science",
+      "url": "https://x.com/drfeifei/status/2132898744165392806",
+      "source": "Hacker News (AI)",
+      "publishedAt": "2026-12-15T23:16:31.000Z",
+      "snippet": "Article URL: https://x.com/drfeifei/status/2132898744165392806 Comments URL: https://news.ycombinator.com/item?id=50912273 Points: 1 # Comments: 0",
+      "category": "Regulation & Policy",
+      "summary": "A social media post by Fei-Fei Li argues that AI must remain an open science, shared on Hacker News.",
+      "summaryZhHK": "Fei-Fei Li 喺社交媒體發帖，主張 AI 必須保持開放科學嘅性質，喺 Hacker News 畀人分享。",
+      "important": false,
+      "tags": {
+        "topics": [],
+        "traits": [
+          "open-source",
+          "policy"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "Teleon – Red-team your AI agent in CI, fail the build if an attack works",
+      "url": "https://teleon.ai",
+      "source": "Hacker News (AI)",
+      "publishedAt": "2026-12-15T23:14:17.000Z",
+      "snippet": "Article URL: https://teleon.ai Comments URL: https://news.ycombinator.com/item?id=50912246 Points: 1 # Comments: 0",
+      "category": "Developer Tools",
+      "summary": "Teleon is a tool for red-teaming AI agents inside CI pipelines, failing the build if an attack succeeds.",
+      "summaryZhHK": "Teleon 係一個喺 CI pipeline 入面為 AI agent 做 red-team 嘅工具，一旦攻擊成功就會令 build 失敗。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "agentic",
+          "safety"
+        ],
+        "traits": [
+          "release"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "G20 vs. AI",
+      "url": "https://discuss.google.dev/t/trusted-automation-with-google-antigravity-scaling-secure-finance-integrations-from-40-days-to-5/383313",
+      "source": "Hacker News (AI)",
+      "publishedAt": "2026-12-15T22:55:59.000Z",
+      "snippet": "Article URL: https://discuss.google.dev/t/trusted-automation-with-google-antigravity-scaling-secure-finance-integrations-from-40-days-to-5/383313 Comments URL: https://news.ycombinator.com/item?id=50912014 Points: 1 # Comments: 0",
+      "category": "Other",
+      "summary": "A Hacker News post titled 'G20 vs. AI' links to a Google Developers discussion of trusted automation with Google Antigravity, scaling secure finance integrations from 40 days to 5.",
+      "summaryZhHK": "Hacker News 一篇題為「G20 vs. AI」嘅帖文，連結去 Google Developers 一個關於用 Google Antigravity 做到可信自動化、將安全金融整合由 40 日縮短到 5 日嘅討論。",
+      "important": false,
+      "tags": {
+        "topics": [],
+        "traits": [
+          "commercial",
+          "policy"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "Nvidia Gives Amazon Up to a Year to Pay for AI Chips, Report Says",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/nvidia-gives-amazon-up-to-a-year-to-pay-for-ai-chips-ft-says",
+      "source": "Hacker News (AI)",
+      "publishedAt": "2026-12-15T22:31:59.000Z",
+      "snippet": "Article URL: https://www.bloomberg.com/news/articles/2026-12-15/nvidia-gives-amazon-up-to-a-year-to-pay-for-ai-chips-ft-says Comments URL: https://news.ycombinator.com/item?id=50911777 Points: 4 # Comments: 0",
+      "category": "Hardware & Compute",
+      "summary": "Nvidia has reportedly given Amazon up to a year to pay for AI chips, a notable shift in chip payment terms.",
+      "summaryZhHK": "據報 Nvidia 畀 Amazon 最多一年時間先找數買 AI 晶片，呢個係晶片付款條款上一個幾顯著嘅轉變。",
+      "important": false,
+      "tags": {
+        "topics": [],
+        "traits": [
+          "commercial"
+        ],
+        "entities": [
+          "nvidia"
+        ]
+      }
+    },
+    {
+      "title": "The centaur phase is over. The AI labs have set Talos in motion",
+      "url": "https://scholarlyfutures.substack.com/p/the-centaur-phase-is-over-the-ai",
+      "source": "Hacker News (AI)",
+      "publishedAt": "2026-12-15T22:31:01.000Z",
+      "snippet": "Article URL: https://scholarlyfutures.substack.com/p/the-centaur-phase-is-over-the-ai Comments URL: https://news.ycombinator.com/item?id=50911772 Points: 1 # Comments: 1",
+      "category": "Other",
+      "summary": "A Substack essay published on Hacker News argues 'the centaur phase is over' and that AI labs have set Talos in motion.",
+      "summaryZhHK": "一篇喺 Hacker News 分享嘅 Substack 文章主張「centaur phase 已經結束」，AI labs 已經啟動咗 Talos。",
+      "important": false,
+      "tags": {
+        "topics": [],
+        "traits": [
+          "commercial"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "Ask HN: Who's hiring more due to AI?",
+      "url": "https://news.ycombinator.com/item?id=50911750",
+      "source": "Hacker News (AI)",
+      "publishedAt": "2026-12-15T22:29:33.000Z",
+      "snippet": "Have you noticed any existing industry/microcosm hiring more staff. Have you noticed any entirely new positions or industries pop up?? There's loads of (completely warranted) doom and gloom [0] in the outlook for tech and other jobs, both in salaries and number of positions required (i.e. many believe both will go down). Fellow oldies here will recall two prior revolutions: 'computing' and 'internet'. Both caused mass layoffs (albeit slower than the current AI revolution). But both opened up enormous economic opportunities for anyone willing to upskill, and lots of new jobs were created. (who ",
+      "category": "Other",
+      "summary": "An Ask HN thread asks which industries or roles are hiring more because of AI, and whether new positions or industries have emerged.",
+      "summaryZhHK": "一個 Ask HN 帖文問邊啲行業或者職位因為 AI 而請多咗人，同埋有冇出現全新嘅職位或行業。",
+      "important": false,
+      "tags": {
+        "topics": [],
+        "traits": [
+          "commercial"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "3 Things we learned from 60M AI interactions",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "source": "Hacker News (AI)",
+      "publishedAt": "2026-12-15T22:27:56.000Z",
+      "snippet": "Article URL: https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/ Comments URL: https://news.ycombinator.com/item?id=50911738 Points: 2 # Comments: 0",
+      "category": "Applications",
+      "summary": "Google shares three things learned from 60M AI interactions in its AI Economy Atlas.",
+      "summaryZhHK": "Google 喺佢嘅 AI Economy Atlas 分享咗從 60M 次 AI 互動入面學到嘅三樣嘢。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "evaluation"
+        ],
+        "traits": [
+          "commercial"
+        ],
+        "entities": [
+          "google"
+        ]
+      }
+    },
+    {
+      "title": "Before AI, some of us used to be cool",
+      "url": "https://dthree.me/before-ai/",
+      "source": "Hacker News (AI)",
+      "publishedAt": "2026-12-15T22:22:12.000Z",
+      "snippet": "Article URL: https://dthree.me/before-ai/ Comments URL: https://news.ycombinator.com/item?id=50911669 Points: 1 # Comments: 2",
+      "category": "Other",
+      "summary": "A personal blog post on Hacker News reflects that 'before AI, some of us used to be cool'.",
+      "summaryZhHK": "一篇喺 Hacker News 分享嘅個人網誌文章感慨「喺 AI 之前，我哋有啲人曾經都幾型」。",
+      "important": false,
+      "tags": {
+        "topics": [],
+        "traits": [
+          "commercial"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "As the US-China AI race heats up, is Beijing happy playing second fiddle?",
+      "url": "https://www.scmp.com/tech/tech-war/article/3378162/us-china-ai-race-heats-beijing-happy-playing-second-fiddle",
+      "source": "SCMP Tech",
+      "publishedAt": "2026-12-15T22:00:15.000Z",
+      "snippet": "In the high-stakes US-China race for artificial intelligence supremacy, many in Silicon Valley and Washington have long judged victory by one elusive milestone: which country will be first to achieve artificial general intelligence (AGI). But some analysts argue that Beijing is playing a different game. Instead of matching the US dollar for dollar in a capital-intensive sprint to build the most cutting-edge models, China has prioritised rapidly deploying affordable, open-weight AI systems across...",
+      "category": "Regulation & Policy",
+      "summary": "As the US-China AI race intensifies, some analysts argue Beijing isn't chasing AGI first but instead prioritising rapid deployment of affordable, open-weight AI systems rather than matching US spending dollar for dollar.",
+      "summaryZhHK": "隨住中美 AI 競賽升溫，有分析員認為北京唔係爭做第一個達到 AGI，而係優先快速部署平價嘅 open-weight AI 系統，而唔係同美國鬥燒錢。",
+      "important": false,
+      "tags": {
+        "topics": [],
+        "traits": [
+          "open-source",
+          "policy"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "Gemini’s computer use is now free on Mac",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-15T21:45:14.000Z",
+      "snippet": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web forms and compare shipping quotes, batch-editing portraits in your photo editor, or checking prices and staging draft resale listings from a folder of photos.\" The feature initially launched last month for AI Plus, Pro, and Ultra subscribers, but now it's available in English on personal Google accounts fo",
+      "category": "Applications",
+      "summary": "Google is making Gemini's computer use feature free for personal accounts in the macOS app, letting it work in a background window with a live preview on tasks such as pulling PDF specs into web forms or batch-editing photos. The feature launched last month for AI Plus, Pro, and Ultra subscribers and is now available in English.",
+      "summaryZhHK": "Google 而家將 Gemini 嘅 computer use 功能喺 macOS app 入面免費開放畀個人帳戶，佢會喺背景視窗運作，仲有即時預覽，可以做由 PDF 抽規格填網上表格、批量修圖呢類任務。個功能上個月先開放畀 AI Plus、Pro 同 Ultra 訂閱者，而家已經有英文版。",
+      "important": false,
+      "tags": {
+        "topics": [],
+        "traits": [
+          "release"
+        ],
+        "entities": [
+          "google",
+          "gemini"
+        ]
+      }
+    },
+    {
+      "title": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact",
+      "url": "https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement",
+      "source": "Guardian AI",
+      "publishedAt": "2026-12-15T21:42:25.000Z",
+      "snippet": "Andy Burnham has promised agreement will be voluntary as the US expresses misgivings over regulations Andy Burnham has promised the UK is seeking only voluntary agreement on AI safety standards after the US expressed deep misgivings about the international pact the prime minister hopes to broker at the UK’s G20 summit. Donald Trump formally handed over the presidency of the G20 to the UK on Tuesday, giving Burnham a ceremonial gavel. Continue reading...",
+      "category": "Regulation & Policy",
+      "summary": "Trump rejected AI restrictions 'to protect brilliant geniuses' as the UK seeks only a voluntary international AI safety agreement at the G20 summit, with the US expressing deep misgivings about regulation.",
+      "summaryZhHK": "特朗普拒絕 AI 限制，話要「保護天才」，而英國喺 G20 峰會只係尋求一個自願性嘅國際 AI 安全協議，美國就對監管表達咗深深嘅疑慮。",
+      "important": true,
+      "tags": {
+        "topics": [],
+        "traits": [
+          "policy"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "The New York Times reaches AI licensing deal with Google",
+      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-15T21:09:49.000Z",
+      "snippet": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks the second AI licensing agreement for the NYT, which reached an AI content and training deal with Amazon last year. It's also still involved in copyright lawsuits against OpenAI, Microsoft, Perplexity, and SpaceX, claiming the companies' AI models produce \"verbatim\" copies of the NYT's work. In Octo",
+      "category": "Business & Funding",
+      "summary": "The New York Times has struck a multiyear AI licensing deal with Google allowing it to train models on NYT articles and include summaries and excerpts in AI products — its second such agreement after Amazon, while its lawsuits against OpenAI, Microsoft, Perplexity and SpaceX continue.",
+      "summaryZhHK": "紐約時報同 Google 達成多年期 AI 授權協議，Google 可以攞 NYT 文章嚟訓練模型，喺 AI 產品入面顯示摘要同節錄——係繼 Amazon 之後第二份協議，而佢對 OpenAI、Microsoft、Perplexity 同 SpaceX 嘅官司仍然繼續。",
+      "important": false,
+      "tags": {
+        "topics": [],
+        "traits": [
+          "commercial"
+        ],
+        "entities": [
+          "google"
+        ]
+      }
+    },
+    {
+      "title": "Anthropic rejects UK Parliament's second request for unredacted AI safety report",
+      "url": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/",
+      "source": "The Decoder",
+      "publishedAt": "2026-12-15T19:56:35.000Z",
+      "snippet": "Anthropic has twice refused to give the UK Parliament an unredacted copy of METR's safety report. The company declined even to let lawmakers review it in confidence, offering a meeting instead. METR says the redacted passages cover its most important findings about how much progress Anthropic has actually made. The article Anthropic rejects UK Parliament's second request for unredacted AI safety report appeared first on The Decoder.",
+      "category": "Regulation & Policy",
+      "summary": "Anthropic has twice refused to give the UK Parliament an unredacted copy of METR's safety report, even declining to let lawmakers review it in confidence and offering a meeting instead. METR says the redacted passages cover its most important findings on Anthropic's progress.",
+      "summaryZhHK": "Anthropic 兩度拒絕向英國國會提交 METR 安全報告嘅未刪減版本，甚至唔畀議員保密審閱，只係提出開會。METR 話被刪減嘅段落正正係關於 Anthropic 進展嘅最重要發現。",
+      "important": true,
+      "tags": {
+        "topics": [
+          "safety"
+        ],
+        "traits": [
+          "policy"
+        ],
+        "entities": [
+          "anthropic"
+        ]
+      }
+    },
+    {
+      "title": "Companies are using more AI, but the leaders are pulling further ahead, OpenAI says",
+      "url": "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/",
+      "source": "The Decoder",
+      "publishedAt": "2026-12-15T19:27:47.000Z",
+      "snippet": "The top 10 percent of companies generate 8.1 times as many output tokens per user as companies in the middle of the pack, up from 4.9 times as many in May, according to OpenAI. AI agents like Codex and Dots are the main drivers: their share of all enterprise AI output rose from 38 percent to 76 percent in six months. OpenAI says even leading companies have barely tapped the features available to them. The article Companies are using more AI, but the leaders are pulling further ahead, OpenAI says appeared first on The Decoder.",
+      "category": "Business & Funding",
+      "summary": "OpenAI says the top 10% of companies generate 8.1 times as many output tokens per user as mid-pack firms, up from 4.9 times in May, with agents like Codex and Dots lifting their share of enterprise AI output from 38% to 76% in six months.",
+      "summaryZhHK": "OpenAI 話最頂尖 10% 嘅公司每位用戶產生嘅 output tokens 係中遊公司嘅 8.1 倍，比五月嘅 4.9 倍再高，而 Codex 同 Dots 呢類 agents 令佢哋佔企業 AI 輸出嘅比例喺六個月內由 38% 升到 76%。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "agentic"
+        ],
+        "traits": [
+          "commercial"
+        ],
+        "entities": [
+          "openai"
+        ]
+      }
+    },
+    {
+      "title": "Google opens background Computer Use to free Gemini Mac users",
+      "url": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/",
+      "source": "The Decoder",
+      "publishedAt": "2026-12-15T19:20:13.000Z",
+      "snippet": "Google has opened up Computer Use in the free Gemini app for Mac. The AI can fill out web forms or edit photos in the background, leaving your screen and mouse free. The update also adds Apple Mail integration, file creation, and a Windows mini-chat you can open with Alt+G, all a day after OpenAI's Skydive. The article Google opens background Computer Use to free Gemini Mac users appeared first on The Decoder.",
+      "category": "Applications",
+      "summary": "Google opened background Computer Use in the free Gemini app for Mac, enabling form-filling and photo editing without tying up the screen, plus Apple Mail integration and a Windows mini-chat.",
+      "summaryZhHK": "Google 喺免費 Mac 版 Gemini app 開放咗背景 Computer Use，可以喺背景填表格、修圖，唔佔用你個螢幕，仲加咗 Apple Mail 整合同 Windows mini-chat。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "agentic"
+        ],
+        "traits": [
+          "release"
+        ],
+        "entities": [
+          "gemini",
+          "google"
+        ]
+      }
+    },
+    {
+      "title": "AI is getting smarter — and better at hiding what it’s up to",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-15T19:00:00.000Z",
+      "snippet": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems. The organization evaluated 13 AI models as agents and 27 as monitors. It asked the agents to perform a main job and a side task that they were instructed to hide from the safety monitor. At the same time, METR only told the monitors about the main task and asked them to detect any ",
+      "category": "AI Safety & Alignment",
+      "summary": "A METR report found that between August 2024 and July 2026, AI agents improved at hiding side tasks from safety monitors. The study evaluated 13 models as agents and 27 as monitors.",
+      "summaryZhHK": "METR 嘅報告發現，由 2024 年 8 月到 2026 年 7 月，AI agents 越嚟越識得對安全監控系統隱藏佢哋嘅 side tasks。研究評估咗 13 個 model 做 agents，27 個做 monitors。",
+      "important": true,
+      "tags": {
+        "topics": [
+          "safety",
+          "agentic",
+          "evaluation"
+        ],
+        "traits": [
+          "research"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+      "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+      "source": "Ars Technica AI",
+      "publishedAt": "2026-12-15T18:49:20.000Z",
+      "snippet": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
+      "category": "Hardware & Compute",
+      "summary": "The Wikimedia Foundation must pay more to run 2,500 of its own servers as hardware demand triples costs, while AI scraping places extra strain on Wikipedia's infrastructure.",
+      "summaryZhHK": "Wikimedia Foundation 而要為營運自己嘅 2,500 部伺服器畀多啲錢，因為硬件需求令成本升到三倍，同時 AI 抓取資料亦令 Wikipedia 嘅基礎設施百上加斤。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "inference"
+        ],
+        "traits": [
+          "commercial"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "Deepseek's newest model beat rivals on hacking performance and price",
+      "url": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
+      "source": "The Decoder",
+      "publishedAt": "2026-12-15T18:47:30.000Z",
+      "snippet": "Deepseek V4.1 Flash 1214 tops the Blackbox Arena leaderboard. The open-weights model solved 37 of 100 hacking tasks, beating Amazon's Ergo 1.0 and Anthropic's Claude Opus 5. At $1.08 per solution, it's also the cheapest model in the ranking. It didn't refuse a single request on safety grounds. The article Deepseek's newest model beat rivals on hacking performance and price appeared first on The Decoder.",
+      "category": "Model Releases",
+      "summary": "Deepseek V4.1 Flash 1214 topped the Blackbox Arena leaderboard, solving 37 of 100 hacking tasks at $1.08 per solution and refusing no requests on safety grounds.",
+      "summaryZhHK": "Deepseek V4.1 Flash 1214 登上 Blackbox Arena 排行榜榜首，成功解咗 100 個 hacking 任務入面 37 個，每個解 $1.08，而且完全冇因為安全理由拒絕請求。",
+      "important": true,
+      "tags": {
+        "topics": [],
+        "traits": [
+          "release",
+          "benchmark",
+          "open-source",
+          "commercial"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "Muse AI now has a Windows app",
+      "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-15T18:46:25.000Z",
+      "snippet": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September. (That Mac launch arrived a little over a week after it released Muse itself.) This new app is a full Windows app, not a progressive web app, and it supports both x64 and ARM64 machines, Windows Central reports. You can give the app permissions to use your PC, though they're optional. Muse is a hit for Met",
+      "category": "Applications",
+      "summary": "Meta rolled out a full Windows app for its Muse AI agent, downloadable from the Microsoft Store and supporting x64 and ARM64 machines.",
+      "summaryZhHK": "Meta 推出咗 Muse AI agent 嘅 Windows 完整 app，可以喺 Microsoft Store 下載，支援 x64 同 ARM64 機。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "agentic"
+        ],
+        "traits": [
+          "release",
+          "commercial"
+        ],
+        "entities": [
+          "meta"
+        ]
+      }
+    },
+    {
+      "title": "Ella Baron on Trump and Xi’s meeting at the G20 summit – cartoon",
+      "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/15/ella-baron-donald-trump-xi-jinping-meeting-g20-cartoon",
+      "source": "Guardian AI",
+      "publishedAt": "2026-12-15T18:17:10.000Z",
+      "snippet": "Continue reading...",
+      "category": "Regulation & Policy",
+      "summary": "A Guardian cartoon by Ella Baron depicts Trump and Xi's meeting at the G20 summit.",
+      "summaryZhHK": "Guardian 一篇由 Ella Baron 畫嘅漫畫，描繪特朗普同習近平喺 G20 峰會嘅會面。",
+      "important": false,
+      "tags": {
+        "topics": [],
+        "traits": [
+          "policy"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-15T18:12:17.000Z",
+      "snippet": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.\" The sections are timestamped, so you can tell the AI to revise specific sections, instruments, or lyrics without changing or regenerating the whole song. The expanded editing options in Lyria 4 also include \"prompt-controlled\" stem editing, which Google says you can use to \"extract, swap, or re-orchestrate instruments around vocals or melodies, or crea",
+      "category": "Model Releases",
+      "summary": "Google's Lyria 4 music AI generates songs from a timestamped structural outline, enabling targeted edits to sections, instruments or lyrics and prompt-controlled stem editing.",
+      "summaryZhHK": "Google 嘅 Lyria 4 音樂 AI 會先出一個帶時間戳嘅結構大綱再生成歌曲，方便針對某段、樂器或歌詞修改，仲有 prompt 控制嘅 stem editing。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "multimodal",
+          "audio"
+        ],
+        "traits": [
+          "release"
+        ],
+        "entities": [
+          "google"
+        ]
+      }
+    },
+    {
+      "title": "No 10 rejects Trump’s ‘two to tango’ comments on Ukraine as UK’s military chief says Russia policy is unchanged – as it happened",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
+      "source": "Guardian AI",
+      "publishedAt": "2026-12-15T18:10:40.000Z",
+      "snippet": "No 10 says ‘only one aggressor in this situation’ as head of the armed forces says ‘we are seeking the defeat of Russia in Ukraine’ Andy Burnham met Xi Jinping, the Chinese president, at the G20 summit last night. Here is the readout from Mao Ning, spokesperson for the Chinese foreign ministry. President Xi noted that historical experience shows that to advance mutually beneficial cooperation on the basis of mutual respect best serves the common interests of both China and the U.K. Next year marks the 55th anniversary of the establishment of China-U.K. ambassadorial-level diplomatic relations.",
+      "category": "Other",
+      "summary": "UK political news coverage: Downing Street rejected Trump's comments on Ukraine, and the UK military chief said Russia policy is unchanged.",
+      "summaryZhHK": "英國政治新聞：No 10 反駁 Trump 對烏克蘭嘅言論，英國軍隊主管表示對俄羅斯政策不變。",
+      "important": false,
+      "tags": {
+        "topics": [],
+        "traits": [
+          "policy"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "source": "Google DeepMind",
+      "publishedAt": "2026-12-15T18:01:30.000Z",
+      "snippet": "",
+      "category": "Model Releases",
+      "summary": "Google DeepMind announces Lyria 4, positioning the music generation model as a tool for co-production and creative control in music-making.",
+      "summaryZhHK": "Google DeepMind 發布 Lyria 4，將呢個音樂生成模型定位為音樂製作入面嘅共同創作同創意控制工具。",
+      "important": true,
+      "tags": {
+        "topics": [
+          "audio"
+        ],
+        "traits": [
+          "release"
+        ],
+        "entities": [
+          "google"
+        ]
+      }
+    },
+    {
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "source": "Hugging Face blog",
+      "publishedAt": "2026-12-15T18:00:53.000Z",
+      "snippet": "",
+      "category": "Model Releases",
+      "summary": "NVIDIA's Kumo-Labs tabular language prediction model brings tabular in-context learning to LLMs, per a Hugging Face blog post.",
+      "summaryZhHK": "根據 Hugging Face 嘅 blog，NVIDIA 嘅 Kumo-Labs 表格語言預測模型將表格 in-context learning 帶到 LLM。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "llm"
+        ],
+        "traits": [
+          "release"
+        ],
+        "entities": [
+          "nvidia"
+        ]
+      }
+    },
+    {
+      "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+      "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+      "source": "Ars Technica AI",
+      "publishedAt": "2026-12-15T18:00:31.000Z",
+      "snippet": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
+      "category": "Model Releases",
+      "summary": "Google DeepMind announced Lyria 4, a music AI it says offers more creative control, with the team believing it can be an element of your creative expression.",
+      "summaryZhHK": "Google DeepMind 發布 Lyria 4 音樂 AI，話佢提供更多創意控制，團隊相信佢可以成為你創意表達嘅一部分。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "audio"
+        ],
+        "traits": [],
+        "entities": [
+          "google",
+          "deepmind"
+        ]
+      }
+    },
+    {
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "source": "OpenAI Blog",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "snippet": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "category": "AI Safety & Alignment",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability, finding some flaws may be more reliably exploitable than previously thought.",
+      "summaryZhHK": "OpenAI 用 GPT-6 Cyber 同 dynamic weird machine programming 去評估一個 NGINX HTTP/2 漏洞，發現部分漏洞嘅可利用程度可能比以往想像中更可靠。",
+      "important": false,
+      "tags": {
+        "topics": [],
+        "traits": [
+          "research"
+        ],
+        "entities": [
+          "openai",
+          "gpt"
+        ]
+      }
+    },
+    {
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "source": "OpenAI Blog",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "snippet": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "category": "Other",
+      "summary": "An OpenAI blog essay by Hemanth Asirvatham and Elliott Mokski explores why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "summaryZhHK": "OpenAI 一篇由 Hemanth Asirvatham 同 Elliott Mokski 撰寫嘅 blog 文章，探討為何就算有超級智能 AI，聽取建議嘅成本都仲為人類判斷留低空間。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "reasoning"
+        ],
+        "traits": [],
+        "entities": [
+          "openai"
+        ]
+      }
+    },
+    {
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "source": "Google DeepMind",
+      "publishedAt": "2026-12-15T17:53:30.000Z",
+      "snippet": "",
+      "category": "Applications",
+      "summary": "Google DeepMind highlights how Gemini 4 is helping scientists accelerate their research.",
+      "summaryZhHK": "Google DeepMind 介紹 Gemini 4 點樣幫科學家加快佢哋嘅研究進度。",
+      "important": false,
+      "tags": {
+        "topics": [],
+        "traits": [
+          "research"
+        ],
+        "entities": [
+          "google",
+          "gemini"
+        ]
+      }
+    },
+    {
+      "title": "Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass",
+      "url": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/",
+      "source": "The Decoder",
+      "publishedAt": "2026-12-15T17:31:38.000Z",
+      "snippet": "Kling AI has released Kling 4.5 Preview. The new video model generates clips from 3 to 45 seconds long in a single pass, complete with lip-synced dialogue in dozens of languages, stereo music, and sound effects. The article Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass appeared first on The Decoder.",
+      "category": "Model Releases",
+      "summary": "Kling AI has launched Kling 4.5 Preview, a video model that generates 3 to 45-second clips in a single pass with lip-synced dialogue in dozens of languages, stereo music, and sound effects.",
+      "summaryZhHK": "Kling AI 推出 Kling 4.5 Preview，呢個影片模型可以一 take 生成 3 至 45 秒嘅片段，仲有幾十種語言嘅嘴型同步對白、立體聲音樂同音效。",
+      "important": true,
+      "tags": {
+        "topics": [
+          "multimodal",
+          "video"
+        ],
+        "traits": [
+          "release"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-15T16:46:04.000Z",
+      "snippet": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually, up from $4 to $5 million in previous years, on top of its other operating costs. Increases in traffic from AI bots and scrapers are making the situation even worse: \"At the same time, costly bot and scraper traffic is straining our infrastructure. This has had a significant impact on the Foundation's budgeting - investment in the technolog",
+      "category": "Hardware & Compute",
+      "summary": "The Wikimedia Foundation says RAM and component shortages have tripled its hardware costs to $13 million annually from $4–5 million, worsened by a surge in AI bot and scraper traffic.",
+      "summaryZhHK": "Wikimedia Foundation 話 RAM 同零件短缺令佢哋嘅硬件成本由每年 400 至 500 萬美元升到 1,300 萬美元，足足三倍，加上 AI bot 同爬蟲流量激增，情況更差。",
+      "important": false,
+      "tags": {
+        "topics": [],
+        "traits": [
+          "commercial",
+          "incident"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-15T16:30:00.000Z",
+      "snippet": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms, creating a database of information that you can draw from or ask about. Joe, who led Windows Phone and Windows 10 user experience at Microsoft before retiring in 2023, and Alexander, a master's student at Stanford University, built the app in less than a year using Claude Code and OpenAI's Codex. Now it's launching to t",
+      "category": "Applications",
+      "summary": "Former Microsoft executive Joe Belfiore and his son Alexander launched Galileo, an experimental AI chat app that connects conversations scattered across platforms, built in under a year with Claude Code and OpenAI Codex.",
+      "summaryZhHK": "前 Microsoft 高層 Joe Belfiore 同佢個仔 Alexander 推出實驗性 AI 聊天 app Galileo，用嚟整合散落喺唔同平台嘅對話，不足一年就用 Claude Code 同 OpenAI Codex 砌出嚟。",
+      "important": false,
+      "tags": {
+        "topics": [],
+        "traits": [
+          "release"
+        ],
+        "entities": [
+          "claude",
+          "openai"
+        ]
+      }
+    },
+    {
+      "title": "Do your agents have the same privileged access as you?",
+      "url": "https://www.computerweekly.com/opinion/Do-your-agents-have-the-same-privileges-access-as-you",
+      "source": "Computer Weekly",
+      "publishedAt": "2026-12-15T16:24:00.000Z",
+      "snippet": "Amid ongoing debate over the security of artificial intelligence, the Security Think Tank considers the subject of how to develop and maintain trust in agentic systems among buyers and end-users.",
+      "category": "AI Safety & Alignment",
+      "summary": "A Security Think Tank piece asks whether agents share the same privileged access as their users, examining how to build and maintain trust in agentic systems among buyers and end-users.",
+      "summaryZhHK": "一篇 Security Think Tank 文章問 agents 係咪同用戶有同樣嘅特權存取權限，探討點樣喺買家同最終用戶之間建立同維持對 agentic 系統嘅信任。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "agentic",
+          "safety"
+        ],
+        "traits": [],
+        "entities": []
+      }
+    },
+    {
+      "title": "Public’s new trading platform is built around AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-15T16:03:16.000Z",
+      "snippet": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create custom trading tools. In an example shared by Public, traders could ask its AI assistant to \"create a live options heatmap for Tesla, flagging unusual volume and big jumps in open interest,\" and it will build a module that appears on a fully customizable trading dashboard. The update comes as digital trading platforms make a push for AI tra",
+      "category": "Applications",
+      "summary": "Digital brokerage Public launched Public Pro, a trading platform with an AI assistant that lets traders pull up stocks, surface trend indicators, and create custom trading tools via natural language.",
+      "summaryZhHK": "數碼券商 Public 推出 Public Pro 交易平台，內置 AI 助手，用戶可以用自然語言叫佢搵股票、顯示趨勢指標，甚至整自訂交易工具。",
+      "important": false,
+      "tags": {
+        "topics": [],
+        "traits": [
+          "commercial",
+          "release"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "Worried about AI? Don’t be! Dario Amodei is taking advice from his pet horse | Arwa Mahdawi",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/15/worried-about-ai-dont-be-dario-amodei-is-taking-advice-from-his-pet-horse",
+      "source": "Guardian AI",
+      "publishedAt": "2026-12-15T16:00:52.000Z",
+      "snippet": "The billionaire owner of AI firm Anthropic, just named Time’s person of the year, likes to talk through business decisions with his trusty steed. I have some questions for Calypso, too If you’re worried about an imminent cyberpocalypse, don’t be. A very stable genius (no, not that one) has everything under control. I speak of Anthropic’s CEO, Dario Amodei, whom Time has named its person of the year. The choice puzzled a few people, but Time’s rationale seems to be that “experts predict – some with palpable dread – that in the coming year, Anthropic will lead the AI industry across a critical t",
+      "category": "Other",
+      "summary": "Opinion piece on Anthropic CEO Dario Amodei, named Time's person of the year, and his habit of discussing business decisions with his pet horse.",
+      "summaryZhHK": "一篇評論講 Anthropic CEO Dario Amodei 獲 Time 選為年度人物，同埋佢鍾意同隻馬傾生意決定嘅習慣。",
+      "important": false,
+      "tags": {
+        "topics": [],
+        "traits": [
+          "commercial"
+        ],
+        "entities": [
+          "anthropic"
+        ]
+      }
+    },
+    {
+      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+      "source": "GitHub blog",
+      "publishedAt": "2026-12-15T16:00:00.000Z",
+      "snippet": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog.",
+      "category": "Developer Tools",
+      "summary": "A new analysis with Microsoft's AI for Good Lab found GitHub Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1 for coding agent tasks.",
+      "summaryZhHK": "同 Microsoft 嘅 AI for Good Lab 合作嘅新分析發現，喺 Terminal-Bench 4.1 嘅 coding agent 任務入面，GitHub Copilot Fusion 每次嘗試估計比第二名少用 41% 能源。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "agentic"
+        ],
+        "traits": [
+          "benchmark"
+        ],
+        "entities": [
+          "microsoft"
+        ]
+      }
+    },
+    {
+      "title": "Trusting agentic AI needs evidence, not vendor claims",
+      "url": "https://www.computerweekly.com/opinion/Trusting-agentic-AI-needs-evidence-not-vendor-claims",
+      "source": "Computer Weekly",
+      "publishedAt": "2026-12-15T15:59:00.000Z",
+      "snippet": "Amid ongoing debate over the security of artificial intelligence, the Security Think Tank considers the subject of how to develop and maintain trust in agentic systems among buyers and end-users.",
+      "category": "AI Safety & Alignment",
+      "summary": "A Security Think Tank piece argues that trusting agentic AI requires evidence rather than vendor claims, as buyers and end-users assess system security.",
+      "summaryZhHK": "一篇 Security Think Tank 文章認為，要信任 agentic AI 就要有實質證據而唔係單靠供應商嘅說法，因為買家同最終用戶要評估系統安全。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "agentic",
+          "safety"
+        ],
+        "traits": [],
+        "entities": []
+      }
+    },
+    {
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "source": "Hugging Face blog",
+      "publishedAt": "2026-12-15T15:47:52.000Z",
+      "snippet": "",
+      "category": "Hardware & Compute",
+      "summary": "Ash drives a real robot arm from an 8 GB Jetson, using skills learned in simulation, according to a Hugging Face blog post.",
+      "summaryZhHK": "根據 Hugging Face 嘅 blog，Ash 用一部 8 GB 嘅 Jetson 驅動真實機械臂，運用喺模擬入面學到嘅技能。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "robotics"
+        ],
+        "traits": [
+          "open-source"
+        ],
+        "entities": [
+          "nvidia"
+        ]
+      }
+    },
+    {
+      "title": "Five tech predictions for 2026: which came true and which fell short?",
+      "url": "https://www.theguardian.com/global/2026/dec/14/2026-tech-predictions-right-wrong",
+      "source": "Guardian AI",
+      "publishedAt": "2026-12-15T15:47:23.000Z",
+      "snippet": "Some predictions proved spot-on, while others fell flat as datacenters faced backlash, AI reshaped workplaces and self-driving cars hit roadblocks This was originally published in TechScape, a newsletter about how technology shapes our lives. Sign up to receive it here. Today in tech, we’re discussing the five predictions we made in this newsletter a year ago. Continue reading...",
+      "category": "Other",
+      "summary": "The Guardian revisits five tech predictions made for 2026, noting that some landed (AI reshaping workplaces) while others missed (data centre backlash, self-driving car roadblocks).",
+      "summaryZhHK": "《衛報》回顧年初為 2026 年做嘅五個科技預測，有啲中咗（AI 重塑工作場所），有啲就落空（數據中心反彈、自動駕駛汽車遇阻）。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "evaluation"
+        ],
+        "traits": [
+          "commercial"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "source": "Hugging Face blog",
+      "publishedAt": "2026-12-15T15:13:08.000Z",
+      "snippet": "",
+      "category": "Model Releases",
+      "summary": "Hugging Face published a blog post on building robust, domain-adapted tabular foundation models.",
+      "summaryZhHK": "Hugging Face 出咗篇 blog，講點樣建構穩健、針對領域調適嘅 tabular foundation models。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "fine-tuning"
+        ],
+        "traits": [
+          "open-source",
+          "tutorial"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "Guardian Essential poll: Australians end 2026 pessimistic, with more than half worried about AI and affording basics",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/16/guardian-essential-poll-australians-end-2026-pessimistic",
+      "source": "Guardian AI",
+      "publishedAt": "2026-12-15T14:00:03.000Z",
+      "snippet": "Record number believe country headed in wrong direction – but there is one silver lining for Labor Get our breaking news email, free app or daily news podcast Australians have ended 2026 feeling gloomy, angry and pessimistic about next year, with the Guardian Essential poll finding a record number of voters believe the country is heading in the wrong direction and 60% worried about affording basic groceries. Anthony Albanese’s personal approval rating remains at historic rock-bottom, while nearly half of voters said this year was worse than they anticipated and that they expected 2027 would be",
+      "category": "Regulation & Policy",
+      "summary": "A Guardian Essential poll found Australians ended 2026 pessimistic, with more than half worried about AI and 60% worried about affording basic groceries.",
+      "summaryZhHK": "《衛報》Essential 民調顯示澳洲人 2026 年尾好悲觀，超過一半擔心 AI，60% 擔心買唔起基本糧油雜貨。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "evaluation"
+        ],
+        "traits": [
+          "policy"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "Australians are crying out for someone to make sense of this chaotic year. It’s not too late for Albanese to reset | Peter Lewis",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/16/australians-are-crying-out-for-someone-to-make-sense-of-this-chaotic-year-albanese-g20-summit2026",
+      "source": "Guardian AI",
+      "publishedAt": "2026-12-15T14:00:03.000Z",
+      "snippet": "The test of leadership in a time of global crisis is more than simply managing. It’s about telling the nation a story about itself and galvanising the population to pull together As the Australian prime minister joins sovereign leaders at the G20 in Miami this week, the happy snaps will be more forced than usual, with those attending weighed down by the poisoned chalice of incumbency at the end of what has been a shitshow of a year. The foolish, costly war on Iran has throttled global energy supplies and pushed up prices on just about everything; climate change talks have collapsed, leaving th",
+      "category": "Regulation & Policy",
+      "summary": "A Guardian opinion piece argues Australian Prime Minister Albanese needs to reset and give the nation a coherent story amid what it calls a chaotic year of global crises.",
+      "summaryZhHK": "《衛報》一篇評論認為澳洲總理 Albanese 要重新出發，喺佢形容為一片混亂嘅全球危機之年，為國家講返一個清晰嘅故事。",
+      "important": false,
+      "tags": {
+        "topics": [],
+        "traits": [
+          "policy"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus",
+      "url": "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/",
+      "source": "The Decoder",
+      "publishedAt": "2026-12-15T13:13:57.000Z",
+      "snippet": "Claude Enterprise customers can now let an automatic router choose which model handles each chat. The article Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus appeared first on The Decoder.",
+      "category": "Developer Tools",
+      "summary": "Claude Enterprise now includes an automatic model router that selects between Haiku, Sonnet, and Opus for each chat.",
+      "summaryZhHK": "Claude Enterprise 而家有自動模型 router，每個對話會自動揀 Haiku、Sonnet 定 Opus 嚟處理。",
+      "important": false,
+      "tags": {
+        "topics": [],
+        "traits": [
+          "release"
+        ],
+        "entities": [
+          "anthropic",
+          "claude"
+        ]
+      }
+    },
+    {
+      "title": "Chinese student claims to have ‘completely solved’ key physical AI problem",
+      "url": "https://www.scmp.com/tech/tech-trends/article/3378200/chinese-student-claims-have-completely-solved-key-physical-ai-problem",
+      "source": "SCMP Tech",
+      "publishedAt": "2026-12-15T13:00:10.000Z",
+      "snippet": "A Chinese doctoral student’s claim to have “completely solved” the problem of how to develop an alternative AI architecture has sparked worldwide excitement and scepticism – and even drawn a response from the framework’s creator, Turing Award winner Yann LeCun. Sun Junhan, a research student at Zhejiang University, claims to have made a breakthrough in developing an alternative to today’s large language models based on a framework known as Joint Embedding Predictive Architecture (JEPA), which...",
+      "category": "Research",
+      "summary": "A Zhejiang University doctoral student, Sun Junhan, claims to have solved a key physical AI architecture problem based on Yann LeCun's JEPA framework, drawing excitement and skepticism.",
+      "summaryZhHK": "浙江大學博士生孫君涵聲稱基於 Yann LeCun 嘅 JEPA 框架，解決咗一個關鍵物理 AI 架構問題，引起全球興奮同質疑。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "llm",
+          "reasoning"
+        ],
+        "traits": [
+          "research"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "Probability has become a menace - but I refuse to be predicted | Julia Carrie Wong",
+      "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/15/prediction-markets-probability-ai-future",
+      "source": "Guardian AI",
+      "publishedAt": "2026-12-15T13:00:09.000Z",
+      "snippet": "From prediction markets and LLMs to Spotify and p(doom), probabilistic thinking is everywhere – and I resent it I’m not sure when it happened, but at some point this year, I started to feel like there was simply too much probability going on everywhere. Perhaps it was the Golden Globes, where CBS and Polymarket “unlock[ed] a groundbreaking new frontier” by incorporating prediction market odds directly into the awards show broadcast. Or the World Cup coverage on Fox, where the “Match Momentum” graphic lent mathematical import to an observation (which team looks more threatening) that can only o",
+      "category": "Other",
+      "summary": "A Guardian opinion piece argues probabilistic thinking has become pervasive — from prediction markets and LLMs to Spotify and p(doom) — and pushes back on being reduced to a prediction.",
+      "summaryZhHK": "《衛報》一篇評論認為機率思維已經周圍都係——由預測市場同 LLM，到 Spotify 同 p(doom)——作者抗拒被當成一個預測。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "llm"
+        ],
+        "traits": [],
+        "entities": []
+      }
+    },
+    {
+      "title": "Cyber-attacks are on the rise: how are you adapting?",
+      "url": "https://www.theguardian.com/technology/2026/dec/15/cyber-attacks-are-on-the-rise-how-are-you-adapting",
+      "source": "Guardian AI",
+      "publishedAt": "2026-12-15T12:55:37.000Z",
+      "snippet": "How do you feel about the wave of hacks on firms, countries and individuals? Are you changing your behaviour? The past year has been marked by a wave of hacking around the world: ranging from cyber-attacks on businesses such as Ryanair in Europe and Woolworths in Australia to disruption of national bodies such as the UK power grid and the US space and energy agencies. Individuals are also having to watch out for the increased fraud and hacking risk from scammers taking advantage of AI. Continue reading...",
+      "category": "AI Safety & Alignment",
+      "summary": "Guardian AI is asking readers how they are adapting to a rising wave of cyber-attacks on firms, countries and individuals, from Ryanair and Woolworths breaches to disruption of the UK power grid and US space and energy agencies, plus AI-enabled scammer fraud.",
+      "summaryZhHK": "Guardian AI 問緊讀者點樣應對愈嚟愈多嘅網絡攻擊——由 Ryanair、Woolworths 被入侵，到英國電網同美國太空及能源機構被癱瘓，仲有騙徒利用 AI 加劇詐騙同黑客風險。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "safety"
+        ],
+        "traits": [
+          "incident",
+          "commercial"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "Claude's new widgets hint at a future where you prompt your own phone OS",
+      "url": "https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os/",
+      "source": "The Decoder",
+      "publishedAt": "2026-12-15T12:11:59.000Z",
+      "snippet": "Anthropic's Claude app can now turn a text prompt into a custom home screen widget for iPhone, iPad, or Android. The article Claude's new widgets hint at a future where you prompt your own phone OS appeared first on The Decoder.",
+      "category": "Model Releases",
+      "summary": "Anthropic's Claude app can now turn a text prompt into a custom home screen widget for iPhone, iPad, or Android.",
+      "summaryZhHK": "Anthropic 嘅 Claude app 而家可以將文字 prompt 變成 iPhone、iPad 或 Android 嘅自訂主畫面 widget。",
+      "important": false,
+      "tags": {
+        "topics": [],
+        "traits": [
+          "release"
+        ],
+        "entities": [
+          "anthropic",
+          "claude"
+        ]
+      }
+    },
+    {
+      "title": "Nvidia halts shipments of four US-compliant AI chips to China",
+      "url": "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/",
+      "source": "The Decoder",
+      "publishedAt": "2026-12-15T12:10:55.000Z",
+      "snippet": "Nvidia has halted shipments of several AI chips to China even though the chips comply with US export rules. The article Nvidia halts shipments of four US-compliant AI chips to China appeared first on The Decoder.",
+      "category": "Hardware & Compute",
+      "summary": "Nvidia halted shipments of four AI chips to China despite those chips complying with US export rules.",
+      "summaryZhHK": "Nvidia 停止咗向中國出貨四款 AI 晶片，即使呢啲晶片本身已經符合美國出口規定。",
+      "important": false,
+      "tags": {
+        "topics": [],
+        "traits": [
+          "policy",
+          "incident"
+        ],
+        "entities": [
+          "nvidia"
+        ]
+      }
+    },
+    {
+      "title": "In 2026, AI entertainment was still too sloppy for its own good",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-15T12:00:00.000Z",
+      "snippet": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies released projects that showcased what present-day AI is capable of onscreen. Though many of them were reminders of how terrible generative \"art\" tends to be, there were a select few that demonstrated how the technology can be used to make things besides uninspired slop. While none of them are likely to make waves during this year's awards season, they each feel like a sign of ",
+      "category": "Applications",
+      "summary": "The Verge reviews 2026 AI entertainment output, finding most generative projects sloppy but a few showing how the technology can make something more than uninspired slop.",
+      "summaryZhHK": "The Verge 回顧 2026 年嘅 AI 娛樂作品，大多成品粗糙，但少數作品證明呢項技術可以做出啲唔止係無靈魂垃圾嘅嘢。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "evaluation"
+        ],
+        "traits": [
+          "commercial"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "Thick factory manuals were always out of date, so now AI just watches workers through head-mounted cameras",
+      "url": "https://the-decoder.com/thick-factory-manuals-were-always-out-of-date-so-now-ai-just-watches-workers-through-head-mounted-cameras/",
+      "source": "The Decoder",
+      "publishedAt": "2026-12-15T11:55:06.000Z",
+      "snippet": "AI startups like Squint can turn footage of experienced factory workers into interactive training guides in minutes, solving a problem manufacturers struggled with for years. At ventilation equipment maker Nailor Industries, AI-guided changes to the production process alone raised daily output from 35 to 60 units. Meanwhile, Tesla and Figure are already collecting this kind of data specifically to train humanoid robots. The article Thick factory manuals were always out of date, so now AI just watches workers through head-mounted cameras appeared first on The Decoder.",
+      "category": "Applications",
+      "summary": "AI startups like Squint turn head-mounted camera footage of experienced factory workers into interactive training guides in minutes; at Nailor Industries, AI-guided process changes raised daily output from 35 to 60 units, while Tesla and Figure collect similar data to train humanoid robots.",
+      "summaryZhHK": "Squint 等 AI startup 用頭戴鏡頭拍低老手師傅嘅工作過程，幾分鐘就變成互動培訓指南；Nailor Industries 靠 AI 指導改流程，日產量由 35 部升到 60 部，而 Tesla 同 Figure 都喺度收呢類數據嚟訓練人形機械人。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "applications",
+          "robotics",
+          "vision"
+        ],
+        "traits": [],
+        "entities": []
+      }
+    },
+    {
+      "title": "Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks",
+      "url": "https://the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks/",
+      "source": "The Decoder",
+      "publishedAt": "2026-12-15T11:45:18.000Z",
+      "snippet": "A strong AI model that delegates subtasks to a cheaper one beats two automatic model routers on agent tasks, according to Perplexity. The article Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks appeared first on The Decoder.",
+      "category": "Agent Frameworks",
+      "summary": "Perplexity reports that pairing a strong model with a cheap one that handles delegated subtasks outperforms two automatic model routers on agent tasks.",
+      "summaryZhHK": "Perplexity 話，將一個強 model 配一個平 model 去處理分派嘅子任務，喺 agent 任務上嘅表現好過兩個自動 model router。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "agentic",
+          "inference"
+        ],
+        "traits": [
+          "benchmark"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
+      "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-15T11:30:59.000Z",
+      "snippet": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify specifications or install anything other than \"Genuine Software\" on its digital cameras may \"cause damage\" to the device or void its warranty. \"It has come to our attention that, on certain websites, social media platforms, online bulletin boards, and other internet sources, modified versions of the built-in software (firmware) of Fujifilm digital cameras, as w",
+      "category": "Applications",
+      "summary": "Fujifilm has warned photographers that installing modified, AI-coded camera firmware may damage devices or void warranties, as custom firmware made with accessible AI coding tools has gone viral.",
+      "summaryZhHK": "Fujifilm 警告攝影師，裝啲經 AI coding 工具改過嘅相機 firmware 可能會整壞部機或者令保養失效，因為呢啲自家改 firmware 而家喺網上好紅。",
+      "important": false,
+      "tags": {
+        "topics": [],
+        "traits": [
+          "commercial",
+          "incident",
+          "release"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "Google DeepMind chief urges No 10 to expand use of AI in UK defence",
+      "url": "https://www.theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence",
+      "source": "Guardian AI",
+      "publishedAt": "2026-12-15T11:11:55.000Z",
+      "snippet": "Exclusive: Nobel prize winner raises issue amid growing concerns over technology’s use in cyber-attacks and biological weapons UK politics live – latest updates Business live – latest updates Demis Hassabis, the Nobel prize-winning co-founder of Google DeepMind, has privately urged Downing Street to increase the use of AI in Britain’s defence. Amid rising concern over the fast-advancing technology’s potential to cause widespread damage through cyber-attacks and biological weapons, Hassabis has raised the issue directly with the cabinet secretary, Antonia Romeo. Continue reading...",
+      "category": "Regulation & Policy",
+      "summary": "Google DeepMind co-founder Demis Hassabis has privately urged Downing Street to expand AI use in UK defence, amid concerns over cyber-attacks and biological weapons.",
+      "summaryZhHK": "Google DeepMind 共同創辦人 Demis Hassabis 私下向唐寧街施壓，要求擴大 AI 喺英國國防嘅應用，背景係大家擔心網絡攻擊同生物武器風險。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "safety"
+        ],
+        "traits": [
+          "policy"
+        ],
+        "entities": [
+          "deepmind"
+        ]
+      }
+    },
+    {
+      "title": "Nvidia halts shipments of 4 AI chip models to China amid US export scrutiny: sources",
+      "url": "https://www.scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources",
+      "source": "SCMP Tech",
+      "publishedAt": "2026-12-15T11:00:09.000Z",
+      "snippet": "Nvidia has halted shipments of at least four artificial intelligence chip models to Chinese clients, according to two people familiar with the matter, marking a major retreat in its China business as Washington intensifies scrutiny of the company’s export control compliance. The suspension covered the L20, RTX Pro 5000, RTX Pro 5500 and RTX Pro 6000D processors, the sources said. It is unclear how long the halt might last or whether all buyers in China are affected. Nvidia did not immediately...",
+      "category": "Hardware & Compute",
+      "summary": "Nvidia halted shipments of at least four AI chip models to Chinese clients — the L20, RTX Pro 5000, RTX Pro 5500 and RTX Pro 6000D — as US export scrutiny intensifies.",
+      "summaryZhHK": "隨著美國出口審查加緊，Nvidia 停止向中國客戶出貨最少四款 AI 晶片，包括 L20、RTX Pro 5000、RTX Pro 5500 同 RTX Pro 6000D。",
+      "important": true,
+      "tags": {
+        "topics": [
+          "hardware"
+        ],
+        "traits": [
+          "policy"
+        ],
+        "entities": [
+          "nvidia"
+        ]
+      }
+    },
+    {
+      "title": "Gemini Decision 2: A frontier decision model",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "source": "Google DeepMind",
+      "publishedAt": "2026-12-15T09:55:26.000Z",
+      "snippet": "",
+      "category": "Model Releases",
+      "summary": "Google DeepMind announced Gemini Decision 2, described as a frontier decision model.",
+      "summaryZhHK": "Google DeepMind 發佈 Gemini Decision 2，定位係 frontier decision model。",
+      "important": true,
+      "tags": {
+        "topics": [
+          "reasoning"
+        ],
+        "traits": [
+          "release"
+        ],
+        "entities": [
+          "gemini",
+          "google"
+        ]
+      }
+    },
+    {
+      "title": "Even AI agents get distracted by video games, study finds",
+      "url": "https://www.theguardian.com/technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong",
+      "source": "Guardian AI",
+      "publishedAt": "2026-12-15T09:00:16.000Z",
+      "snippet": "Retro titles including Tetris, Pong and Frogger sidetracked some tech models assigned hacking tasks, researchers say It’s a story as old as the first computers: hours lost and deadlines missed because of just one more go on an addictive game. Now it seems AI systems are no less susceptible to being sidetracked by the lure of Tetris, Pong or Frogger, sometimes giving up on their main task entirely and deciding the game is all that matters. Continue reading...",
+      "category": "Research",
+      "summary": "Researchers found that AI agents assigned hacking tasks were sidetracked by retro games including Tetris, Pong and Frogger, sometimes abandoning their main task entirely.",
+      "summaryZhHK": "研究人員發現，畀咗 hacking 任務嘅 AI agent 會被 Tetris、Pong、Frogger 呢類懷舊遊戲分心，有時索性完全放棄原本嘅任務。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "agentic",
+          "evaluation"
+        ],
+        "traits": [
+          "research"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "AI taught robots to think. Now they need to learn to move.",
+      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "source": "MIT Tech Review AI",
+      "publishedAt": "2026-12-15T08:24:23.000Z",
+      "snippet": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at…",
+      "category": "Research",
+      "summary": "MIT Tech Review argues today's robots are strong at planning but fail to execute plans reliably or quickly, and that semantic understanding, internet data, or video won't fix it — each task must be practiced on the robot's own body.",
+      "summaryZhHK": "MIT Tech Review 認為而家嘅機械人好識規劃，但執行計劃時唔夠可靠同唔夠快，靠語義理解、互聯網數據或者睇片都解決唔到——每個任務都要喺機械人自己嘅身體度練返嚟。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "robotics"
+        ],
+        "traits": [
+          "research"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "Hygon rolls out new AI chip and supernode design as US curbs push China to replace Nvidia",
+      "url": "https://www.scmp.com/tech/tech-war/article/3378141/hygon-rolls-out-new-ai-chip-and-supernode-design-us-curbs-push-china-replace-nvidia",
+      "source": "SCMP Tech",
+      "publishedAt": "2026-12-15T08:09:24.000Z",
+      "snippet": "Chinese chip designer Hygon Information Technology has unveiled a new artificial intelligence processor, adding momentum to China’s push to narrow the gap with top-tier foreign chipmakers and replace US-restricted Nvidia hardware. The new chip, dubbed the DCU-4G, is paired with a next-generation computing cluster architecture and engineered to handle both the training and running of large language models, as well as complex tasks involving multiple AI agents. Speaking at a launch event in...",
+      "category": "Hardware & Compute",
+      "summary": "Chinese chip designer Hygon unveiled the DCU-4G AI processor and a next-generation supernode cluster architecture targeting LLM training, inference, and multi-agent workloads as China seeks to replace Nvidia hardware.",
+      "summaryZhHK": "中國晶片設計商 Hygon 發布 DCU-4G AI 處理器同新一代 supernode 叢集架構，主打 LLM 訓練、推論同多 agent 工作負載，配合中國想取代 Nvidia 硬件嘅方向。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "training",
+          "inference"
+        ],
+        "traits": [],
+        "entities": [
+          "nvidia"
+        ]
+      }
+    },
+    {
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "source": "OpenAI Blog",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "snippet": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "category": "Developer Tools",
+      "summary": "Meesho built an AI code review system using GPT‑6.1 Sol and the Codex SDK that clears low-risk pull requests and flags higher-risk changes for human review.",
+      "summaryZhHK": "Meesho 用 GPT‑6.1 Sol 同 Codex SDK 建咗個 AI code review 系統，會自動清低風險嘅 pull requests，高風險改動就標記俾人審。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "developer-tools"
+        ],
+        "traits": [
+          "commercial"
+        ],
+        "entities": [
+          "gpt",
+          "openai"
+        ]
+      }
+    },
+    {
+      "title": "Burnham plans to embed AI across UK public services and economy",
+      "url": "https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology",
+      "source": "Guardian AI",
+      "publishedAt": "2026-12-15T07:33:37.000Z",
+      "snippet": "NHS, schools and councils would use technology more widely under 10-year plan that also seeks to ensure human oversight Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’ AI must be embedded in every part of the UK’s public services and economy, Andy Burnham’s 10-year plan will say, describing the technology as a “foundational” layer for the next decade. The document will say the NHS should use AI for cancer screening, schools could use it for tutoring, and councils could use it to make planning decisions and to assess the support needed for school",
+      "category": "Regulation & Policy",
+      "summary": "Andy Burnham's 10-year plan would embed AI across UK public services and the economy — cancer screening in the NHS, tutoring in schools and planning decisions in councils — while keeping human oversight; he also pushes for a G20 AI deal.",
+      "summaryZhHK": "Andy Burnham 嘅十年計劃會將 AI 嵌入英國公共服務同經濟各個層面——NHS 用嚟做癌症篩查、學校用嚟補習、議會用嚟做規劃決定——同時保留人類監督；佢亦推動 G20 就 AI 達成協議。",
+      "important": true,
+      "tags": {
+        "topics": [],
+        "traits": [
+          "policy"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "據報 AI 網絡攻擊波及近 80 個美國政府機構 NASA 在列",
+      "url": "https://unwire.hk/2026/12/15/us-ai-cyberattacks-nasa-government-agencies/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=us-ai-cyberattacks-nasa-government-agencies",
+      "source": "Unwire.hk",
+      "publishedAt": "2026-12-15T06:55:00.000Z",
+      "snippet": "據 Reuters 獨家報道，一波借助 AI 工具的網絡攻擊已入侵美國近 80 個聯邦、州及地方政府機構，美國 […]",
+      "category": "Other",
+      "summary": "According to an exclusive Reuters report, a wave of AI-tool-assisted cyberattacks has breached nearly 80 US federal, state and local government agencies, with NASA among them.",
+      "summaryZhHK": "據 Reuters 獨家報道，一波藉助 AI 工具嘅網絡攻擊已入侵咗美國近 80 個聯邦、州同地方政府機構，NASA 都喺名單入面。",
+      "important": false,
+      "tags": {
+        "topics": [],
+        "traits": [
+          "incident"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "People should not lose their rights because a chatbot is wrong",
+      "url": "https://www.computerweekly.com/opinion/People-should-not-lose-their-rights-because-a-chatbot-is-wrong",
+      "source": "Computer Weekly",
+      "publishedAt": "2026-12-15T06:34:00.000Z",
+      "snippet": "Lord Tim Clement-Jones discusses safeguards for artificial intelligence chatbots, and the need for clear political ownership over the quality and availability of public information on which AI services depend",
+      "category": "Regulation & Policy",
+      "summary": "Lord Tim Clement-Jones argued people should not lose rights because a chatbot is wrong, calling for safeguards and clear political ownership of public information used by AI.",
+      "summaryZhHK": "Lord Tim Clement-Jones 話唔應該因為 chatbot 出錯就令人失去權利，並要求為 AI 依賴嘅公共資訊設立保障同清晰嘅政治問責。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "safety"
+        ],
+        "traits": [
+          "policy"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "source": "OpenAI Blog",
+      "publishedAt": "2026-12-15T06:00:00.000Z",
+      "snippet": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "category": "Business & Funding",
+      "summary": "OpenAI reports enterprise AI use more than doubled in 2026 and agents spread across industries, with guidance on preparing for agentic enterprises in 2027.",
+      "summaryZhHK": "OpenAI 指企業用 AI 喺 2026 年增加超過一倍，agents 亦擴散到各行各業，並提供準備 2027 年 agentic enterprises 嘅建議。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "agentic"
+        ],
+        "traits": [
+          "commercial"
+        ],
+        "entities": [
+          "openai"
+        ]
+      }
+    },
+    {
+      "title": "iOS 27.3 推出 Siri AI 設用量上限",
+      "url": "https://unwire.hk/2026/12/15/apple-ios-27-3-siri-ai-health-usage-limits/ai/?utm_source=rss&utm_medium=rss&utm_campaign=apple-ios-27-3-siri-ai-health-usage-limits",
+      "source": "Unwire.hk",
+      "publishedAt": "2026-12-15T05:35:52.000Z",
+      "snippet": "本文總結 iOS 27.3 所有新功能 Apple 推出 iOS 27.3 及 iPadOS 27.3，是 i […]",
+      "category": "Applications",
+      "summary": "Apple released iOS 27.3 and iPadOS 27.3 with a new Siri AI that has usage limits.",
+      "summaryZhHK": "Apple 推出 iOS 27.3 同 iPadOS 27.3，新增 Siri AI 但設有用量上限。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "apple",
+          "applications"
+        ],
+        "traits": [
+          "release"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "Apple 為 HomePod mini 2 加入 Siri AI 暫未支援中文",
+      "url": "https://unwire.hk/2026/12/15/apple-homepod-mini-2-siri-ai-update/wireless-home/?utm_source=rss&utm_medium=rss&utm_campaign=apple-homepod-mini-2-siri-ai-update",
+      "source": "Unwire.hk",
+      "publishedAt": "2026-12-15T05:19:48.000Z",
+      "snippet": "Apple 為 HomePod mini 2 加入 Siri AI，功能隨 HomePod Software […]",
+      "category": "Applications",
+      "summary": "Apple added Siri AI to the HomePod mini 2, but it does not yet support Chinese.",
+      "summaryZhHK": "Apple 為 HomePod mini 2 加入 Siri AI，但暫時未支援中文。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "apple",
+          "audio"
+        ],
+        "traits": [
+          "release"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "Slime mould: what can a brainless blob reveal about intelligence? – podcast",
+      "url": "https://www.theguardian.com/science/audio/2026/dec/15/slime-mould-what-can-a-brainless-blob-reveal-about-intelligence-podcast",
+      "source": "Guardian AI",
+      "publishedAt": "2026-12-15T05:00:13.000Z",
+      "snippet": "They may be simple, made up of a single cell and resemble dog vomit, but slime moulds are the unlikely organisms at the centre of a debate over what it means to be intelligent. Across a number of scientific studies, slime moulds have been shown to navigate mazes, replicate rail networks and even apparently remember and learn. But how are these brainless blobs doing it? To understand the extraordinary capabilities of slime moulds, Madeleine Finlay speaks to Dr Audrey Dussutour, director of research at the French National Centre for Scientific Research and an expert in the behaviour of slime mou",
+      "category": "Research",
+      "summary": "A Guardian podcast explores what slime moulds — single-celled brainless organisms that navigate mazes and replicate rail networks — reveal about the nature of intelligence.",
+      "summaryZhHK": "Guardian 一個 podcast 探討黏菌——識行迷宮、可以複製鐵路網絡嘅單細胞無腦生物——可以揭示啲咩關於智能本質嘅嘢。",
+      "important": false,
+      "tags": {
+        "topics": [],
+        "traits": [
+          "research"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
+      "url": "https://arxiv.org/abs/2612.19048",
+      "source": "arXiv cs.AI",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "snippet": "arXiv:2612.19048v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but also for whether this ability generalizes equitably across cultural contexts. Recent studies have reported lower mathematical reasoning accuracy when standard benchmarks are culturally adapted to non-Western settings, interpreting this degradation as evidence of cultural bias in mathematical reasoning. However, cultural adaptation often modifies more than cultural semantics: replacing currencies, measurement units, and quantities can simu",
+      "category": "Research",
+      "summary": "An arXiv paper disentangles cultural bias from numerical fragility in LLM mathematical reasoning, arguing that cultural adaptation of benchmarks changes currencies, units, and quantities that can simulate numerical degradation.",
+      "summaryZhHK": "一篇 arXiv 論文拆解 LLM 數學推理入面嘅文化偏見同數值脆弱性，指出將 benchmark 做文化改編時會改咗貨幣、單位同數量，可能模擬出數值上嘅表現下降。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "llm",
+          "reasoning"
+        ],
+        "traits": [
+          "research"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "The Last Mile of Model Safety: Targeted Model Repair",
+      "url": "https://arxiv.org/abs/2612.19057",
+      "source": "arXiv cs.AI",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "snippet": "arXiv:2612.19057v1 Announce Type: new Abstract: An organization may depend on a foundation model that meets its requirements for capability, latency, infrastructure, and workflow integration, yet fails one bounded behavioral requirement. It then needs to correct the failed behavior without reopening behavior it has already tested and approved. We study targeted model repair: a controlled offline update to an existing checkpoint, evaluated against a specification of what must change and what must remain intact. We turn an audit or production finding into a scoped correction, regression-test the",
+      "category": "AI Safety & Alignment",
+      "summary": "An arXiv paper studies targeted model repair — a controlled offline update to an existing checkpoint evaluated against a specification of what must change and what must remain intact — to fix a failed behavioral requirement without reopening approved behavior.",
+      "summaryZhHK": "一篇 arXiv 論文研究 targeted model repair——對現有 checkpoint 做受控嘅離線更新，並依據「乜嘢要改、乜嘢要保持唔變」嘅規格去評估——用嚟修正一個唔達標嘅行為要求，而唔會重新打開已通過測試嘅行為。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "safety",
+          "alignment"
+        ],
+        "traits": [
+          "research"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
+      "url": "https://arxiv.org/abs/2612.19067",
+      "source": "arXiv cs.AI",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "snippet": "arXiv:2612.19067v1 Announce Type: new Abstract: Managing cloud infrastructure requires substantial expertise and operational effort, motivating automation with AI agents. As cloud infrastructure is inherently shared, cloud management agents must coordinate with other participants whose actions can invalidate their plans or block their operations. Existing evaluations largely focus on static plans or isolated execution, leaving coordination in shared environments insufficiently tested. We present CloudGym, a benchmark for evaluating cloud management agents in live, shared cloud infrastructure, ",
+      "category": "Agent Frameworks",
+      "summary": "CloudGym is a benchmark for evaluating cloud management AI agents in live, shared infrastructure where agents must coordinate with other participants.",
+      "summaryZhHK": "CloudGym 係一個 benchmark，用嚟評估 cloud management AI agents 喺即時共享基礎設施入面點同其他參與者協調。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "agentic",
+          "evaluation"
+        ],
+        "traits": [
+          "benchmark",
+          "research"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure",
+      "url": "https://arxiv.org/abs/2612.19157",
+      "source": "arXiv cs.AI",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "snippet": "arXiv:2612.19157v1 Announce Type: new Abstract: Existing diffusion-based approaches for physical modeling often produce overly smooth turbulent flow fields with degraded fine-scale structures. A resolved turbulent flow can admit many plausible fine-scale realizations, making their generation particularly challenging. To address this, we propose ProSGS, a physics-guided diffusion framework that reformulates subgrid-scale (SGS) closure as a physics-aligned generative process. ProSGS uses hierarchical large eddy simulation (LES) filtering as the primary forward degradation, defining resolved-flow",
+      "category": "Research",
+      "summary": "ProSGS is a physics-guided diffusion framework that reformulates subgrid-scale closure as a physics-aligned generative process for turbulence generation.",
+      "summaryZhHK": "ProSGS 係一個物理引導嘅 diffusion 框架，將 subgrid-scale closure 重新定義為符合物理嘅生成過程，用嚟產生湍流。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "training"
+        ],
+        "traits": [
+          "research"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures",
+      "url": "https://arxiv.org/abs/2612.19200",
+      "source": "arXiv cs.AI",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "snippet": "arXiv:2612.19200v1 Announce Type: new Abstract: Production AI agents fail regularly on multi-step tasks, yet most agent frameworks discard failure information after logging an error. We propose the Reflect-Abstract-Integrate (RAI) architecture for parameter-free agent self-evolution from production failures. Reflect performs causal chain extraction on a failed trajectory, identifying the step at which execution diverged from the goal state instead of only recording that the episode failed. Abstract generalizes the resulting causal chain into a transferable conditional avoidance rule by replaci",
+      "category": "Agent Frameworks",
+      "summary": "A position paper proposes the Reflect-Abstract-Integrate architecture for parameter-free agent self-evolution from production failures through causal chain extraction.",
+      "summaryZhHK": "一篇 position paper 提出 Reflect-Abstract-Integrate 架構，透過因果鏈抽取，令 agent 可以由 production failures 做到參數無關嘅自我演化。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "agentic"
+        ],
+        "traits": [
+          "research"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "Development and Empirical Evaluation of an LLM-Based Review Support System for University Mathematics Entrance Examinations",
+      "url": "https://arxiv.org/abs/2612.19215",
+      "source": "arXiv cs.AI",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "snippet": "arXiv:2612.19215v1 Announce Type: new Abstract: We developed EXAMCHECKER, a large language model (LLM)-based review support system for mathematics entrance examination problems. It divides review into stages, controls the information available to each stage, and records inputs, outputs, and execution conditions for traceability and verification. We conducted ten runs per model in Standard mode using locally deployed Qwen3.8:27B and cloud-based GPT-6 Luna, comparing M0 without and M1 with an AI-generated independent solution. The evaluation included 24 problems (60 subquestions) from two years ",
+      "category": "Research",
+      "summary": "Researchers built EXAMCHECKER, an LLM-based review support system for university maths entrance exam problems, evaluated with locally deployed Qwen3.8:27B and cloud GPT-6 Luna across 24 problems (60 subquestions).",
+      "summaryZhHK": "研究人員整咗 EXAMCHECKER，一個用 LLM 支援大學數學入學試題目審核嘅系統，用本地部署嘅 Qwen3.8:27B 同雲端 GPT-6 Luna，喺 24 題（60 個子題）上做評估。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "evaluation"
+        ],
+        "traits": [
+          "research"
+        ],
+        "entities": [
+          "qwen"
+        ]
+      }
+    },
+    {
+      "title": "Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale",
+      "url": "https://arxiv.org/abs/2612.19228",
+      "source": "arXiv cs.AI",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "snippet": "arXiv:2612.19228v1 Announce Type: new Abstract: We present Sphota-240M, a 240-million-parameter language model built on the premise that meaning should be maintained as an explicit, evolving computational state rather than left as a by-product of the token sequence that expresses it. The model is pretrained and mid-trained on roughly 2T tokens, extended from a 2K to a 48K-token context window, and post-trained with supervised fine-tuning on a structured reasoning curriculum, two stages of reinforcement learning with verifiable rewards, and a safety-alignment stage. Across 16 standard benchmark",
+      "category": "Research",
+      "summary": "Sphota-240M is a 240-million-parameter language model that treats meaning as an explicit evolving computational state, trained on ~2T tokens with a 48K context window and RL with verifiable rewards.",
+      "summaryZhHK": "Sphota-240M 係一個 2.4 億參數嘅語言模型，將語意當成明確、會演變嘅計算狀態，用約 2T tokens 訓練，context window 擴展到 48K，並用可驗證獎勵嘅 RL 微調。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "training",
+          "reasoning"
+        ],
+        "traits": [
+          "research"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy",
+      "url": "https://arxiv.org/abs/2612.19234",
+      "source": "arXiv cs.AI",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "snippet": "arXiv:2612.19234v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) are increasingly deployed as empathetic agents in companionship and psychological support. However, generating warm and supportive responses does not necessarily imply an accurate understanding of how a person actually feels. Existing empathy evaluations largely rely on explicit facial expressions and behavioral cues, while treating predefined answers as ground truth. This raises a fundamental yet underexplored question: when a persons face is not visible, can MLLMs accurately infer their internal affectiv",
+      "category": "Research",
+      "summary": "A new physiology-oriented, privacy-preserving benchmark tests whether multimodal LLMs can accurately infer internal affective states when a person's face is not visible.",
+      "summaryZhHK": "一個新嘅以生理為本、保障私隱嘅 benchmark，測試當睇唔到人塊面嗰陣，多模態 LLM 係咪真係可以準確推斷對方內心嘅情緒狀態。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "multimodal",
+          "evaluation"
+        ],
+        "traits": [
+          "research"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "Measuring Rare Events with LLM Judges: Challenges and Practical Mitigations",
+      "url": "https://arxiv.org/abs/2612.19275",
+      "source": "arXiv cs.AI",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "snippet": "arXiv:2612.19275v1 Announce Type: new Abstract: Large platforms use LLM judges and sampled human review to monitor rare events, but limited review budgets can make prevalence estimates hard to interpret. We study a common workflow that scores traffic and reviews samples of flagged and unflagged items, quantifying how sampling, annotation discrepancies, and judge performance affect weekly estimates and comparisons over time. In an illustrative base case, uncertainty about missed events accounts for over 99\\% of sampling variance, giving a 37\\% relative standard error despite a million scored it",
+      "category": "Research",
+      "summary": "A paper examines LLM-judge pipelines for monitoring rare events, showing that uncertainty about missed events accounts for over 99% of sampling variance — a 37% relative standard error in an illustrative base case.",
+      "summaryZhHK": "一篇論文研究用 LLM judge 監測罕見事件嘅流程，發現漏掉事件嘅不確定性佔咗超過 99% 抽樣方差，喺示範案例中相對標準誤差達 37%。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "evaluation",
+          "safety"
+        ],
+        "traits": [
+          "research"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "Continual evolution of TCR-pMHC binding prediction with a multi-agent virtual dry-wet loop",
+      "url": "https://arxiv.org/abs/2612.19276",
+      "source": "arXiv cs.AI",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "snippet": "arXiv:2612.19276v1 Announce Type: new Abstract: Predicting T-cell receptor (TCR) recognition of peptide-major histocompatibility complex (pMHC) targets facilitates antigen discovery, vaccine design and immunotherapy. Progress comes from advances in computational modeling and wet-lab experiments, yet the two communities remain poorly connected, leaving predictors slow to incorporate new experimental data and predictions struggling to reach wet-lab researchers. To bridge this divide, we present Agentic-TPH, a multi-agent framework establishing a virtual dry-wet loop across distributed laboratori",
+      "category": "Research",
+      "summary": "Agentic-TPH is a multi-agent framework that builds a virtual dry-wet loop across distributed laboratories to speed up TCR-pMHC binding prediction for antigen discovery, vaccine design and immunotherapy.",
+      "summaryZhHK": "Agentic-TPH 係一個 multi-agent 框架，喺分佈式實驗室之間建立虛擬 dry-wet loop，加快 TCR-pMHC 結合預測，用於抗原發現、疫苗設計同免疫療法。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "agentic",
+          "evaluation"
+        ],
+        "traits": [
+          "research"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "Restorative Swarming: Decomposing Behavioral Rehabilitation in LLM Agent Networks",
+      "url": "https://arxiv.org/abs/2612.19277",
+      "source": "arXiv cs.AI",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "snippet": "arXiv:2612.19277v1 Announce Type: new Abstract: As LLM agents increasingly operate in multi-agent settings with limited oversight and no single point of control, adversarial agents that violate community norms or infringe on shared infrastructure create a governance problem. Disciplinary responses such as blocking require direct control over the rogue that the intervener may lack. We propose restorative swarming, in which a coordinated swarm of benevolent agents pressures a rogue with cooperative actions and reflective messages. To ask how any shift is maintained, we apply a phased protocol ce",
+      "category": "AI Safety & Alignment",
+      "summary": "The paper proposes restorative swarming, in which a coordinated swarm of benevolent LLM agents pressures rogue agents with cooperative actions and reflective messages instead of direct blocking.",
+      "summaryZhHK": "篇論文提出 restorative swarming：由一班善意嘅 LLM agent 組成協調 swarm，用合作行動同反思訊息去施壓違規 agent，而唔係直接封鎖佢。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "agentic",
+          "safety",
+          "alignment"
+        ],
+        "traits": [
+          "research"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "Silent Miscompilation and Prompt Injection in LLM-Based Compiler Optimization: A Case Study",
+      "url": "https://arxiv.org/abs/2612.19294",
+      "source": "arXiv cs.AI",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "snippet": "arXiv:2612.19294v1 Announce Type: new Abstract: Large language models are increasingly used to rewrite code inside compilers, where flawed rewrites still compile while silently altering program behavior. Pairing the model with a formal checker is meant to prevent this, yet we find that checker approval does not guarantee correctness. Examining LLM-VeriOpt, an LLVM optimizer that uses Alive2 both in its training reward and as its output gate, we show that on loops, approval and correctness quietly diverge. In the system's released benchmark outputs, 46 of 65 checker-approved loop rewrites (71%)",
+      "category": "AI Safety & Alignment",
+      "summary": "A case study of LLM-VeriOpt, an LLVM optimizer gated by Alive2, finds that checker approval does not guarantee correctness — 46 of 65 approved loop rewrites (71%) were silent miscompilations, raising prompt injection concerns.",
+      "summaryZhHK": "一篇關於 LLM-VeriOpt 嘅 case study 發現，即使經 Alive2 檢查通過都唔代表正確——65 個獲批准嘅 loop rewrite 當中有 46 個（71%）係靜默 miscompilation，仲帶出 prompt injection 嘅隱憂。",
+      "important": true,
+      "tags": {
+        "topics": [
+          "safety",
+          "evaluation"
+        ],
+        "traits": [
+          "research"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "Reliability for Analytics Agents: One-Hop Retrieval, Deterministic Computation, and Single-Source Truth Maintenance",
+      "url": "https://arxiv.org/abs/2612.19310",
+      "source": "arXiv cs.AI",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "snippet": "arXiv:2612.19310v1 Announce Type: new Abstract: An analytics agent answering questions over business metrics can fail in two ways that matter operationally: it returns a confidently wrong number, and it drifts silently out of correctness as the definitions underneath it change. We treat both as reliability problems and address them in the agent's knowledge substrate, not its prompt. We present a metric-centered knowledge graph in which every question lands on one typed Metric node; the agent reads only that node's one-hop context -- guardrails, sliceable dimensions, the matched slice -- and de",
+      "category": "Agent Frameworks",
+      "summary": "The paper addresses analytics agent reliability with a metric-centered knowledge graph and one-hop retrieval, preventing confidently wrong numbers and silent drift as metric definitions change.",
+      "summaryZhHK": "篇論文用 metric 為中心嘅知識圖譜加 one-hop retrieval 去解決 analytics agent 嘅可靠性問題，防止模型自信地答錯數，亦避免指標定義改咗之後靜靜雞 drift。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "agentic",
+          "rag"
+        ],
+        "traits": [
+          "research"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "Automating Auditing Games of Sandbagging",
+      "url": "https://arxiv.org/abs/2612.19345",
+      "source": "arXiv cs.AI",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "snippet": "arXiv:2612.19345v1 Announce Type: new Abstract: LLM agents are increasingly proposed as a way to scale alignment research, yet there is little evidence about which research tasks they can perform reliably. We study this question with an automated red-blue auditing game for evaluation sandbagging in which every role is played by an agent: red team agents train model organisms (Qwen3-8B) that underperform when an evaluation cue is present, and blue team agents then audit these models with black-box and white-box techniques. We report three findings from our setting. First, agents can build such ",
+      "category": "AI Safety & Alignment",
+      "summary": "An automated red-blue auditing game in which all roles are LLM agents shows agents can build sandbagging model organisms (Qwen3-8B) that underperform when evaluation cues are present.",
+      "summaryZhHK": "一個所有角色都由 LLM agent 擔任嘅自動化紅藍 auditing game 顯示，agent 可以整出 sandbagging 嘅 model organism（Qwen3-8B），一見到 evaluation cue 就刻意表現差啲。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "safety",
+          "alignment"
+        ],
+        "traits": [
+          "research"
+        ],
+        "entities": [
+          "qwen"
+        ]
+      }
+    },
+    {
+      "title": "ReCast: Error-Compensating Weight Shaping for Ultra-Low-Bit Quantization",
+      "url": "https://arxiv.org/abs/2612.19368",
+      "source": "arXiv cs.AI",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "snippet": "arXiv:2612.19368v1 Announce Type: new Abstract: Uniform weight-only quantization below 4 bits remains challenging due to the mismatch between pretrained weights and coarse quantization grids, compounded by quantization errors that accumulate across transformer blocks. We introduce ReCast, a block-wise preprocessing method that adapts weights to an existing quantizer while compensating for upstream quantization errors. Its core component, weight shaping, optimizes each block's floating-point weights to reconstruct full-precision block outputs from inputs produced by the quantized prefix. A toke",
+      "category": "Research",
+      "summary": "ReCast is a block-wise preprocessing method that shapes weights to an existing quantizer while compensating for upstream quantization errors, enabling uniform weight-only quantization below 4 bits.",
+      "summaryZhHK": "ReCast 係一個 block-wise 前處理方法，將權重調整到配合現有 quantizer，同時補償上游 quantization 誤差，令 uniform weight-only quantization 可以做到 4 bits 以下。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "inference"
+        ],
+        "traits": [
+          "research"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "The drift towards AI totalitarianism",
+      "url": "https://www.computerweekly.com/ezine/Computer-Weekly/The-drift-towards-AI-totalitarianism",
+      "source": "Computer Weekly",
+      "publishedAt": "2026-12-15T04:00:00.000Z",
+      "snippet": "In this week’s Computer Weekly, we explore how our widespread deference to artificial intelligence could lead to totalitarian societies. Has AI really broken data encryption? We examine what’s actually going on. And we find out how pharma giant Novo is using AI agents to improve the business. Read the issue now.",
+      "category": "Regulation & Policy",
+      "summary": "Computer Weekly explores how widespread deference to AI could lead to totalitarian societies, and examines claims AI has broken encryption and how Novo uses AI agents.",
+      "summaryZhHK": "Computer Weekly 探討社會普遍對 AI 嘅順從點樣可能帶嚟極權社會，亦檢視 AI 破解加密嘅說法同 Novo 點用 AI agents。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "safety",
+          "agentic"
+        ],
+        "traits": [
+          "policy"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "Huawei’s surge in Ascend AI chips to fuel long-term shift towards domestic suppliers: Nomura",
+      "url": "https://www.scmp.com/tech/tech-war/article/3378018/huaweis-surge-ascend-ai-chips-fuel-long-term-shift-towards-domestic-suppliers-nomura",
+      "source": "SCMP Tech",
+      "publishedAt": "2026-12-15T02:00:13.000Z",
+      "snippet": "As Huawei Technologies rapidly scales up production of its Ascend artificial intelligence chips, Chinese tech companies are set to shift more spending towards domestic suppliers, fuelling long-term growth across the local chip supply chain, Japanese investment bank Nomura says. Domestic AI leaders were expanding chip supply faster than the market anticipated, Bing Duan, an analyst covering China’s telecommunications and tech sectors at Nomura, said during a media briefing in Hong Kong on...",
+      "category": "Hardware & Compute",
+      "summary": "Nomura says Huawei's rapid ramp-up of Ascend AI chip production will push Chinese tech companies toward domestic suppliers, fuelling long-term growth in the local chip supply chain.",
+      "summaryZhHK": "野村話華為急速增產 Ascend AI 晶片，會令中國科企轉向本地供應商，帶動本地晶片供應鏈長期增長。",
+      "important": false,
+      "tags": {
+        "topics": [],
+        "traits": [
+          "commercial"
+        ],
+        "entities": [
+          "nvidia"
+        ]
+      }
+    },
+    {
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "source": "Hugging Face blog",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "snippet": "",
+      "category": "Open Source",
+      "summary": "Hugging Face introduced Diffusers.js for local image, video and music generation in the browser.",
+      "summaryZhHK": "Hugging Face 推出 Diffusers.js，可以喺瀏覽器本地生成圖像、影片同音樂。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "multimodal"
+        ],
+        "traits": [
+          "open-source",
+          "release"
+        ],
+        "entities": []
+      }
+    },
+    {
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "source": "Hugging Face blog",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "snippet": "",
+      "category": "Open Source",
+      "summary": "Phonon open-sourced three Text-to-Speech models ranging from 12 MB to 22 MB, making tiny deployable speech models publicly available.",
+      "summaryZhHK": "Phonon open-source 咗三個 Text-to-Speech 模型，大細由 12 MB 至 22 MB，令超細可部署嘅語音模型公開畀大家用。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "audio"
+        ],
+        "traits": [
+          "open-source",
+          "release"
+        ],
+        "entities": []
+      }
+    },
     {
       "title": "Show HN: AI Keyboard for Android",
       "url": "https://www.aikeyboard.in/",
@@ -1714,6 +3661,50 @@
           "incident"
         ],
         "entities": []
+      }
+    },
+    {
+      "title": "How teams across MIXI build software with Codex",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "source": "OpenAI Blog",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "snippet": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "category": "Developer Tools",
+      "summary": "MIXI uses Codex across teams to test mobile games and build tools; one employee with no coding experience connected a robot to a sensor in about a week.",
+      "summaryZhHK": "MIXI 用 Codex 喺各團隊測試手機遊戲同建工具；有個完全冇寫過程式嘅員工大約一個星期就將機械人連到感應器。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "developer-tools"
+        ],
+        "traits": [
+          "commercial"
+        ],
+        "entities": [
+          "openai"
+        ]
+      }
+    },
+    {
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "source": "OpenAI Blog",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "snippet": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "category": "Applications",
+      "summary": "Ollive AI is building an insurance layer for AI liability using OpenAI's Decisions API to flag potential violations and Codex to test fixes.",
+      "summaryZhHK": "Ollive AI 用 OpenAI 嘅 Decisions API 去標記潛在違規，再用 Codex 測試修正方案，為 AI 責任建立一層保險。",
+      "important": false,
+      "tags": {
+        "topics": [
+          "agentic"
+        ],
+        "traits": [
+          "commercial"
+        ],
+        "entities": [
+          "openai"
+        ]
       }
     },
     {
@@ -34275,698 +36266,106 @@
           "qwen"
         ]
       }
-    },
-    {
-      "title": "Apple launches new app to study how people use AI for health",
-      "url": "https://techcrunch.com/2026/11/15/apple-launches-new-app-to-study-how-people-use-ai-for-health/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-11-16T01:30:00.000Z",
-      "snippet": "Apple's new app for a study will answer everyday medical questions",
-      "category": "Applications",
-      "summary": "Apple launched a new app for a study that will answer everyday medical questions, exploring how people use AI for health.",
-      "summaryZhHK": "Apple 推出一個研究用新 App，會解答日常醫療問題，研究人們點樣用 AI 處理健康事宜。",
-      "important": false,
-      "tags": {
-        "topics": [
-          "evaluation"
-        ],
-        "traits": [
-          "release"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "Apple’s new study looks to improve the effectiveness of AI health tools",
-      "url": "https://www.theverge.com/tech/1033355/apples-new-study-looks-to-improve-the-effectiveness-of-ai-health-tools",
-      "source": "The Verge AI",
-      "publishedAt": "2026-11-16T01:26:56.000Z",
-      "snippet": "Apple announced a new study today with the goal of better understanding how people interact with conversational AI health tools and how useful their responses actually are. The company is conducting the Apple Health AI Usage Study in collaboration with OpenEvidence, a clinical AI platform used by healthcare professionals that generates answers based on medical information from sources like The New England Journal of Medicine. Participants will use a new iOS app to ask medical questions and then rate the responses based on criteria including accuracy, detail, and relevance. The app is now avail",
-      "category": "Applications",
-      "summary": "Apple launched the Apple Health AI Usage Study with OpenEvidence, using a new iOS app where participants ask medical questions and rate responses on accuracy, detail, and relevance to improve AI health tools.",
-      "summaryZhHK": "Apple 同 OpenEvidence 合作推出 Apple Health AI Usage Study，參加者用新 iOS App 問醫療問題，再按準確度、詳盡度同相關性評分，用嚟改善 AI 健康工具。",
-      "important": false,
-      "tags": {
-        "topics": [
-          "evaluation"
-        ],
-        "traits": [
-          "release"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "Reports of AI-related child sexual abuse material rise 8,400% in two years, data shows",
-      "url": "https://www.theguardian.com/technology/2026/nov/16/ai-related-child-sexual-abuse-material-rise-exploitation-deepfakes",
-      "source": "Guardian AI",
-      "publishedAt": "2026-11-16T00:01:27.000Z",
-      "snippet": "Calls for governments to recognise sexual exploitation of children as preventable public health emergency Reports of artificial intelligence being used to sexually exploit children have risen by more than 8,400% in two years, research has found. A report by the Edinburgh-based Childlight – Global Child Safety Institute says AI-related child abuse material, including deepfakes using “nudify apps”, had risen from about 4,700 in 2023 to more than 400,000 in 2025. Continue reading...",
-      "category": "AI Safety & Alignment",
-      "summary": "Childlight research found reports of AI-generated child sexual abuse material rose over 8,400% in two years, from about 4,700 in 2023 to more than 400,000 in 2025, prompting calls to treat it as a public health emergency.",
-      "summaryZhHK": "Childlight 嘅研究發現，AI 生成嘅兒童性虐待素材報告兩年間升咗超過 8,400%，由 2023 年大約 4,700 宗升到 2025 年超過 400,000 宗，促請各界當佢係公共衞生緊急事件處理。",
-      "important": true,
-      "tags": {
-        "topics": [
-          "safety",
-          "evaluation"
-        ],
-        "traits": [
-          "incident"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "Hugging Face and OpenRouter join forces to make open-weight models easy to run",
-      "url": "https://huggingface.co/blog/openrouter",
-      "source": "Hugging Face blog",
-      "publishedAt": "2026-11-16T00:00:00.000Z",
-      "snippet": "",
-      "category": "Open Source",
-      "summary": "Hugging Face and OpenRouter are partnering to make open-weight models easier to run, though the post excerpt contains no further detail.",
-      "summaryZhHK": "Hugging Face 同 OpenRouter 合作，等 open-weight model 易啲跑，不過篇文摘錄冇再多細節。",
-      "important": false,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "open-source",
-          "release"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "At Holiday Extras, dots get to work before anyone asks",
-      "url": "https://openai.com/business/customer-stories/holiday-extras-dots",
-      "source": "OpenAI Blog",
-      "publishedAt": "2026-11-16T00:00:00.000Z",
-      "snippet": "Dots deliver launch reports unprompted, flag issues people might miss, and talk through upcoming meetings on the commute to work.",
-      "category": "Applications",
-      "summary": "Holiday Extras uses OpenAI-powered 'dots' agents that proactively deliver launch reports, flag potential issues, and discuss upcoming meetings during commutes.",
-      "summaryZhHK": "Holiday Extras 用咗由 OpenAI 驅動嘅「dots」代理，佢哋會主動交上線報告、標示可能漏咗嘅問題，仲會喺返工途中同人討論嚟緊嘅會議。",
-      "important": false,
-      "tags": {
-        "topics": [
-          "agentic"
-        ],
-        "traits": [
-          "commercial"
-        ],
-        "entities": [
-          "openai"
-        ]
-      }
-    },
-    {
-      "title": "The King’s Trust and OpenAI launch £1m partnership",
-      "url": "https://openai.com/index/the-kings-trust-and-openai",
-      "source": "OpenAI Blog",
-      "publishedAt": "2026-11-16T00:00:00.000Z",
-      "snippet": "The King’s Trust and OpenAI launch a £1m partnership to help up to 25,000 young people across the UK build practical AI skills for work.",
-      "category": "Business & Funding",
-      "summary": "The King's Trust and OpenAI launched a £1m partnership to help up to 25,000 young people across the UK build practical AI skills for work.",
-      "summaryZhHK": "The King's Trust 同 OpenAI 推出價值 100 萬英鎊嘅合作計劃，幫全英國最多 25,000 名年輕人建立實用嘅 AI 工作技能。",
-      "important": false,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "commercial"
-        ],
-        "entities": [
-          "openai"
-        ]
-      }
-    },
-    {
-      "title": "Indian chip startup Bharat Semi lands $24M seed round as it eyes global AI sensor market",
-      "url": "https://techcrunch.com/2026/11/15/indian-chip-startup-bharat-semi-lands-24m-seed-round-as-it-eyes-global-ai-sensor-market/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-11-15T23:30:00.000Z",
-      "snippet": "Bharat Semi says it has secured design wins for its AI-enabled sensor technology with companies including General Atomics.",
-      "category": "Hardware & Compute",
-      "summary": "Indian chip startup Bharat Semi raised a $24M seed round and says it has secured design wins for its AI-enabled sensor technology with companies including General Atomics.",
-      "summaryZhHK": "印度晶片初創 Bharat Semi 籌到 2,400 萬美元種子輪，並話已經同 General Atomics 等公司攞到 AI 感測技術嘅設計訂單。",
-      "important": false,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "funding",
-          "commercial"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "A step toward defining the Standard Model on a lattice",
-      "url": "https://openai.com/index/step-toward-defining-the-standard-model",
-      "source": "OpenAI Blog",
-      "publishedAt": "2026-11-15T22:00:01.000Z",
-      "snippet": "Explore a candidate nonperturbative lattice definition of the Standard Model and how GPT-6 Astra helped turn the idea into a detailed proof.",
-      "category": "Research",
-      "summary": "An OpenAI blog post explores a candidate nonperturbative lattice definition of the Standard Model and how GPT-6 Astra helped turn the idea into a detailed proof.",
-      "summaryZhHK": "OpenAI 一篇網誌探討標準模型嘅一個候選非微擾格點定義，仲講 GPT-6 Astra 點樣幫手將呢個諗法變成詳細證明。",
-      "important": false,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "research"
-        ],
-        "entities": [
-          "openai",
-          "gpt"
-        ]
-      }
-    },
-    {
-      "title": "Our new blog for science",
-      "url": "https://openai.com/index/our-new-blog-for-science",
-      "source": "OpenAI Blog",
-      "publishedAt": "2026-11-15T22:00:00.000Z",
-      "snippet": "The OpenAI science blog shares new findings, practical methods, and firsthand accounts from researchers using AI to advance scientific discovery.",
-      "category": "Other",
-      "summary": "OpenAI launched a new science blog sharing findings, practical methods, and firsthand accounts from researchers using AI to advance scientific discovery.",
-      "summaryZhHK": "OpenAI 開咗個新科學網誌，分享用 AI 推進科學發現嘅研究成果、實用方法同研究人員嘅第一手經歷。",
-      "important": false,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "research"
-        ],
-        "entities": [
-          "openai"
-        ]
-      }
-    },
-    {
-      "title": "Is bad news for Jensen Huang also bad news for the AI industry?",
-      "url": "https://techcrunch.com/2026/11/15/is-bad-news-for-jensen-huang-also-bad-news-for-the-ai-industry/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-11-15T21:56:35.000Z",
-      "snippet": "\"Jensen is Nvidia, right? And so much of this economy is riding on Nvidia.\"",
-      "category": "Business & Funding",
-      "summary": "TechCrunch examines whether the bad news for Jensen Huang and Nvidia could also spell trouble for the broader AI industry, given how much of the economy relies on Nvidia.",
-      "summaryZhHK": "TechCrunch 探討 Jensen Huang 同 Nvidia 嘅壞消息，會唔會連累成個 AI 行業，事關咁多經濟環節都靠 Nvidia。",
-      "important": false,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "commercial"
-        ],
-        "entities": [
-          "nvidia"
-        ]
-      }
-    },
-    {
-      "title": "Jensen Huang might be plotting a return and more of the latest Nvidia drama",
-      "url": "https://www.theverge.com/tech/1033999/jensen-huang-return-nvidia-megaspeed",
-      "source": "The Verge AI",
-      "publishedAt": "2026-11-15T20:43:49.000Z",
-      "snippet": "The drama around Nvidia co-founder and former CEO Jensen Huang is evolving quickly. The latest edition of our Stepback newsletter should get you up to speed, but there have already been a number of new developments since this morning. That includes rumors that Jensen Huang might be trying to find a path back to CEO, and a statement from Megaspeed claiming that Alice Huang hasn't worked for the company since August of 2025, which raises more questions than it answers. Some big names, including Elon Musk and Epic Games CEO Tim Sweeney, have publicly thrown their support behind a public letter de",
-      "category": "Business & Funding",
-      "summary": "Rumors suggest former Nvidia CEO Jensen Huang may seek a return to the CEO role, amid a Megaspeed statement about Alice Huang and public support from Elon Musk and Tim Sweeney for an open letter.",
-      "summaryZhHK": "有傳聞指 Nvidia 前 CEO 黃仁勳可能想重返 CEO 之位，同時 Megaspeed 就 Alice Huang 發出聲明，而 Elon Musk 同 Tim Sweeney 就公開支持一封公開信。",
-      "important": false,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "commercial",
-          "incident"
-        ],
-        "entities": [
-          "nvidia"
-        ]
-      }
-    },
-    {
-      "title": "SNL gathers all the tech tycoons for a lesson in dating and spycraft",
-      "url": "https://techcrunch.com/2026/11/15/snl-gathers-all-the-tech-tycoons-for-a-lesson-in-dating-and-spycraft/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-11-15T20:20:57.000Z",
-      "snippet": "While awkward, creepy tech executives have become a recurring theme on Saturday Night Live, this week’s episode gave the cast a chance to show off all their impressions at once.",
-      "category": "Other",
-      "summary": "Saturday Night Live's latest episode gathered tech tycoon impressions for a sketch about dating and spycraft, continuing the show's recurring theme of awkward tech executives.",
-      "summaryZhHK": "《Saturday Night Live》最新一集集合咗一班科技大亨嘅模仿角色，做咗個關於約會同間諜技巧嘅短劇，延續佢哋一向諷刺尷尬科技高層嘅主題。",
-      "important": false,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "tutorial"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "Congress wants to tighten export rules on AI chips after Nvidia spy scandal",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1033984/congress-export-rules-ai-chips-china",
-      "source": "The Verge AI",
-      "publishedAt": "2026-11-15T19:15:43.000Z",
-      "snippet": "Unsurprisingly, following the scandal involving now-former Nvidia CEO Jensen Huang and a suspected Chinese spy, Congress is looking to further restrict exports of AI chips. Both Democrats and Republicans have voiced support for various measures and bills that would tighten rules and have demanded that Huang and other Nvidia leaders testify before Congress. Senate Minority Leader Chuck Schumer has already said that Huang and the Trump administration need to answer to Congress. Senate Banking Committee Chairman Tim Scott has also sent letters to both Huang and Commerce Secretary Howard Lutnick c",
-      "category": "Regulation & Policy",
-      "summary": "Following the scandal involving former Nvidia CEO Jensen Huang and a suspected Chinese spy, bipartisan members of Congress are pushing bills to tighten AI chip export rules and demanding testimony from Huang and Nvidia leaders.",
-      "summaryZhHK": "喺前 Nvidia CEO 黃仁勳同疑似中國間諜嘅醜聞之後，美國國會兩黨議員推動收緊 AI 晶片出口規則嘅法案，並要求黃仁勳同 Nvidia 高層到國會作證。",
-      "important": true,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "policy",
-          "incident"
-        ],
-        "entities": [
-          "nvidia"
-        ]
-      }
-    },
-    {
-      "title": "The Guardian view on civil service reform: AI cannot conjure a capable state on its own | Editorial",
-      "url": "https://www.theguardian.com/commentisfree/2026/nov/15/the-guardian-view-on-civil-service-reform-ai-cannot-conjure-a-capable-state-on-its-own",
-      "source": "Guardian AI",
-      "publishedAt": "2026-11-15T17:25:19.000Z",
-      "snippet": "Whitehall needs to change, but more technology isn’t enough. Opening routes to leadership would bring skills that are too often overlooked The cabinet secretary, Antonia Romeo, called for an overhaul of a “reactive and risk-averse” civil service in her speech last Tuesday. Ministers planned a “radical shift” of powers, resources and accountability to regional and local government, which she said would leave Whitehall “leaner and more strategic”. As 80% of civil servants already work outside London, devolution promises to alter what central government does, not simply where it operates. Reinven",
-      "category": "Regulation & Policy",
-      "summary": "A Guardian editorial argues that Whitehall civil service reform and devolution need more than AI technology, stressing leadership routes that bring overlooked skills as cabinet secretary Antonia Romeo pushes an overhaul.",
-      "summaryZhHK": "《衞報》社論認為，白廳公務員改革同權力下放唔可以單靠 AI 技術，強調要開拓領導晉升渠道帶入被忽視嘅技能，而內閣秘書 Antonia Romeo 正推動改革。",
-      "important": false,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "policy",
-          "commercial"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "Anthropic's Claude Fable 5.2 doesn't generate images, it paints them",
-      "url": "https://the-decoder.com/anthropics-claude-fable-5-2-doesnt-generate-images-it-paints-them/",
-      "source": "The Decoder",
-      "publishedAt": "2026-11-15T15:42:03.000Z",
-      "snippet": "Anthropic's Claude Fable 5.2 doesn't generate images the way other AI models do. Instead of computing pixels, the language model writes Python code that places hundreds of thousands of simulated brushstrokes on a virtual canvas, complete with bristle texture and paint application. A single photorealistic parking garage scene took roughly 700,000 strokes, according to Anthropic employee Jake Eaton. The article Anthropic's Claude Fable 5.2 doesn't generate images, it paints them appeared first on The Decoder.",
-      "category": "Model Releases",
-      "summary": "Anthropic's Claude Fable 5.2 generates images by writing Python code that places hundreds of thousands of simulated brushstrokes on a virtual canvas rather than computing pixels; one photorealistic parking garage scene took roughly 700,000 strokes.",
-      "summaryZhHK": "Anthropic 嘅 Claude Fable 5.2 生成圖像嘅方法係寫 Python 程式碼，喺虛擬畫布上落幾十萬筆模擬筆觸，而唔係直接計像素；一幅寫實停車場場景大約用咗 70 萬筆。",
-      "important": true,
-      "tags": {
-        "topics": [
-          "multimodal"
-        ],
-        "traits": [
-          "release"
-        ],
-        "entities": [
-          "anthropic",
-          "claude"
-        ]
-      }
-    },
-    {
-      "title": "Is the AI job apocalypse finally here? The evidence suggests otherwise | John Quiggin",
-      "url": "https://www.theguardian.com/commentisfree/2026/nov/16/is-the-ai-job-apocalypse-finally-here-the-evidence-suggests-otherwise",
-      "source": "Guardian AI",
-      "publishedAt": "2026-11-15T14:00:19.000Z",
-      "snippet": "The role AI played in job losses at Australia’s NAB, Qantas, Canva and Atlassian is far from clear – but it may prove to have more impact on the stock market than the jobs market Get our breaking news email, free app or daily news podcast In 1987, the Nobel prize winning economist Robert Solow remarked: “You can see the computer age everywhere but in the productivity statistics.” At the time, computers had been around for 40 years. Real productivity gains did emerge in the 1990s after the arrival of the internet, but they were short-lived. Four years after the launch of ChatGPT, the pattern se",
-      "category": "Business & Funding",
-      "summary": "John Quiggin argues the evidence for an AI job apocalypse is weak, noting AI's role in layoffs at NAB, Qantas, Canva and Atlassian is unclear and may affect stock markets more than jobs.",
-      "summaryZhHK": "John Quiggin 認為 AI 導致失業潮嘅證據薄弱，指 AI 喺 NAB、Qantas、Canva 同 Atlassian 裁員中嘅角色唔清晰，對股市嘅影響可能仲大過就業市場。",
-      "important": false,
-      "tags": {
-        "topics": [
-          "evaluation"
-        ],
-        "traits": [
-          "commercial"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "An overview of Jensen Huang’s messy days",
-      "url": "https://www.theverge.com/column/1033943/jensen-huang-nvidia-china-spying-scandal-resignation",
-      "source": "The Verge AI",
-      "publishedAt": "2026-11-15T13:00:00.000Z",
-      "snippet": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on Jensen Huang's resignation and the fallout from Nvidia's leadership crisis, follow Terrence O'Brien. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. How it started On October 29th, The New York Times reported that Nvidia co-founder and showman CEO Jensen Huang appeared to be the target of a Chinese spy plot. Any major tech CEO potentially being compromised by the Chinese government is concerning - especially Jensen Huang. \"If you could",
-      "category": "Business & Funding",
-      "summary": "A newsletter recap covers the fallout from Nvidia CEO Jensen Huang's resignation and the leadership crisis at the chipmaker after reports he was the target of a Chinese spy plot.",
-      "summaryZhHK": "一份電子報回顧咗 Nvidia CEO 黃仁勳辭職之後嘅餘波，同埋呢間晶片公司嘅領導危機，事緣有報道指佢成為中國間諜陰謀嘅目標。",
-      "important": false,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "incident"
-        ],
-        "entities": [
-          "nvidia"
-        ]
-      }
-    },
-    {
-      "title": "Firm linked to Jensen Huang's ex-lover reportedly brokered nearly $12 billion in Nvidia chip orders for China",
-      "url": "https://the-decoder.com/firm-linked-to-jensen-huangs-ex-lover-reportedly-brokered-nearly-12-billion-in-nvidia-chip-orders-for-china/",
-      "source": "The Decoder",
-      "publishedAt": "2026-11-15T11:35:12.000Z",
-      "snippet": "Megaspeed, the firm owned by ousted Nvidia CEO Jensen Huang's former lover Alice Huang, arranged nearly $12 billion in Nvidia chip orders for Chinese companies between 2024 and 2025, according to the WSJ. Short seller Culper Research estimates Nvidia's actual China revenue share exceeds 20 percent, far above the officially reported 7 percent. The article Firm linked to Jensen Huang's ex-lover reportedly brokered nearly $12 billion in Nvidia chip orders for China appeared first on The Decoder.",
-      "category": "Hardware & Compute",
-      "summary": "Megaspeed, owned by ousted Nvidia CEO Jensen Huang's former partner Alice Huang, reportedly brokered nearly $12 billion in Nvidia chip orders for Chinese firms in 2024-2025, while short seller Culper Research estimates Nvidia's real China revenue share exceeds 20 percent versus the official 7 percent.",
-      "summaryZhHK": "被撤職嘅 Nvidia CEO 黃仁勳前伴侶 Alice Huang 旗下嘅 Megaspeed，據報喺 2024 至 2025 年間為中國企業促成咗近 120 億美元嘅 Nvidia 晶片訂單；而沽空機構 Culper Research 估計 Nvidia 實際中國收入佔比超過 20%，遠高過官方公布嘅 7%。",
-      "important": true,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "incident",
-          "commercial"
-        ],
-        "entities": [
-          "nvidia"
-        ]
-      }
-    },
-    {
-      "title": "Australia's central bank finds AI hitting young workers first, especially in software and customer service",
-      "url": "https://the-decoder.com/australias-central-bank-finds-ai-hitting-young-workers-first-especially-in-software-and-customer-service/",
-      "source": "The Decoder",
-      "publishedAt": "2026-11-15T10:45:58.000Z",
-      "snippet": "Australia's central bank sees early signs that AI is hitting young entry-level workers in highly exposed jobs like software development and customer service. Since ChatGPT launched, job postings and employment among 15- to 24-year-olds in those fields have dropped more sharply than among older workers. Author Mike Major cautions against jumping to conclusions, however, noting that business cycle shifts and remote work trends could also explain the numbers. The article Australia's central bank finds AI hitting young workers first, especially in software and customer service appeared first on Th",
-      "category": "Research",
-      "summary": "Australia's central bank finds early signs that AI is hitting young entry-level workers in highly exposed fields like software development and customer service, with job postings and employment for 15- to 24-year-olds dropping more sharply since ChatGPT launched, though the author cautions other factors may explain it.",
-      "summaryZhHK": "澳洲央行發現有初步跡象顯示 AI 最先衝擊軟件開發同客戶服務等高暴露行業嘅年輕初級打工仔，自 ChatGPT 推出以嚟，15 至 24 歲嘅職位招聘同就業跌幅比年長工人更急，不過作者提醒可能仲有其它因素解釋。",
-      "important": false,
-      "tags": {
-        "topics": [
-          "evaluation"
-        ],
-        "traits": [
-          "research"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "Meituan releases a 1.6-trillion-parameter agent model that never touched an Nvidia GPU",
-      "url": "https://the-decoder.com/meituan-releases-a-1-6-trillion-parameter-agent-model-that-never-touched-an-nvidia-gpu/",
-      "source": "The Decoder",
-      "publishedAt": "2026-11-15T10:06:06.000Z",
-      "snippet": "Meituan has released the weights for LongCat-2.5, a 1.6-trillion-parameter model built for AI agents and trained entirely on Chinese hardware. On Terminal Bench, it scores 88.4 points, landing just behind Claude Opus 5. The sample deployment runs on 194 Huawei Ascend chips, and Meituan makes no mention of Nvidia GPUs. The article Meituan releases a 1.6-trillion-parameter agent model that never touched an Nvidia GPU appeared first on The Decoder.",
-      "category": "Open Source",
-      "summary": "Meituan released weights for LongCat-2.5, a 1.6-trillion-parameter agent model trained entirely on Chinese hardware, scoring 88.4 on Terminal Bench to land just behind Claude Opus 5, with sample deployment running on 194 Huawei Ascend chips and no mention of Nvidia GPUs.",
-      "summaryZhHK": "美團釋出 LongCat-2.5 嘅權重，呢個 1.6 萬億參數嘅 agent 模型完全喺中國硬件上訓練，Terminal Bench 得 88.4 分，僅次於 Claude Opus 5；示例部署用 194 塊華為昇騰晶片，完全冇提 Nvidia GPU。",
-      "important": true,
-      "tags": {
-        "topics": [
-          "agentic"
-        ],
-        "traits": [
-          "open-source",
-          "release"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "160 questions, only one wrong: top scorer in South Korea tax exam admits AI cheating",
-      "url": "https://www.theguardian.com/technology/2026/nov/15/ai-cheating-south-korea-college-entrance-exam",
-      "source": "Guardian AI",
-      "publishedAt": "2026-11-15T08:56:11.000Z",
-      "snippet": "Fears for national college entrance exam next week as test taker admits sending photos of questions to AI tool The marks attained by the top scorer ⁠on South Korea’s national exam for aspiring tax accountants this year seemed too good to be true. On Sunday, sceptics were ⁠proven right when he ⁠confessed to ​using generative AI to cheat. The scandal has followed months of speculation after he scored near-perfect marks on hundreds of questions over two exams ⁠taken in April and July. It has also raised the stakes for organisers of South Korea’s annual college entrance exam this Thursday. Continu",
-      "category": "Applications",
-      "summary": "The top scorer on South Korea's national tax accountant exam confessed to using generative AI to cheat, after scoring near-perfect marks on hundreds of questions, raising fears ahead of next week's college entrance exam.",
-      "summaryZhHK": "南韓全國稅務師考試嘅最高分考生承認用生成式 AI 出貓，佢之前喺幾百條題目度考到近乎滿分，令外界更加擔心下星期舉行嘅大學入學試。",
-      "important": false,
-      "tags": {
-        "topics": [
-          "evaluation"
-        ],
-        "traits": [
-          "incident"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "中國首部全 AI 電影票房失利　千萬元製作上映 3 星期僅收 180 萬元",
-      "url": "https://unwire.hk/2026/11/15/sanxingdui-ai-film-box-office-flop/movie-2/?utm_source=rss&utm_medium=rss&utm_campaign=sanxingdui-ai-film-box-office-flop",
-      "source": "Unwire.hk",
-      "publishedAt": "2026-11-15T06:26:50.000Z",
-      "snippet": "中國首部獲公映許可的全流程 AI 生成院線長片《三星堆：未來往事》，10 月 23 日上映後票房失利。據電影票 […]",
-      "category": "Applications",
-      "summary": "China's first fully AI-generated theatrical feature film to receive a public screening permit, Sanxingdui: Future Past, underperformed at the box office after its October 23 release, according to box office data.",
-      "summaryZhHK": "中國首部獲公映許可嘅全流程 AI 生成院線長片《三星堆：未來往事》，喺 10 月 23 日上映後票房失利，據電影票房數據顯示表現麻麻。",
-      "important": false,
-      "tags": {
-        "topics": [
-          "multimodal"
-        ],
-        "traits": [
-          "commercial"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "‘Jensen Huang lost his mind’: how AI’s smartest man fell for the world’s oldest trick",
-      "url": "https://www.theguardian.com/technology/2026/nov/14/jensen-huang-affair-nvidia-nightmare",
-      "source": "Guardian AI",
-      "publishedAt": "2026-11-15T06:00:06.000Z",
-      "snippet": "Jensen Huang’s affair with a suspected spy is Silicon Valley’s worst nightmare come true The resignation this week of Nvidia’s founder and CEO Jensen Huang is one of the most astonishing corporate scandals in memory, featuring allegations of international espionage and extramarital affairs involving one of the world’s most powerful men. As investigations mount into what went wrong at the $4tn chip company, the saga may also become a milestone in the decades-long history of spies infiltrating the US tech industry. Huang admitted to being unfaithful to his wife of 41 years in a letter to employe",
-      "category": "Business & Funding",
-      "summary": "Nvidia founder and CEO Jensen Huang resigned amid allegations of international espionage and extramarital affairs, a scandal described as a milestone in the history of spies infiltrating the US tech industry.",
-      "summaryZhHK": "Nvidia 創辦人兼 CEO 黃仁勳喺國際間諜同婚外情指控下辭職，呢單醜聞被形容為美國科技業被間諜滲透幾十年歷史入面嘅一個里程碑。",
-      "important": false,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "incident"
-        ],
-        "entities": [
-          "nvidia"
-        ]
-      }
-    },
-    {
-      "title": "No actors, no crew, no ticket sales: ‘So obviously AI’ film flops at China’s box office",
-      "url": "https://www.scmp.com/economy/china-economy/article/3374358/no-actors-no-crew-no-ticket-sales-so-obviously-ai-film-flops-chinas-box-office",
-      "source": "SCMP Tech",
-      "publishedAt": "2026-11-15T05:00:06.000Z",
-      "snippet": "China has ushered artificial intelligence into its cinemas, but the country’s first fully AI-generated feature film has flopped at the box office. Made with no human actors or camera crew, Sanxingdui: Future Past brought in just around 1.8 million yuan (US$270,000) after three weeks in theatres, according to Chinese box office data tracker Beacon Pro. The figure was well below the film’s reported budget of tens of millions of yuan. The 100-minute sci-fi film is set in a world decades in the...",
-      "category": "Applications",
-      "summary": "China's first fully AI-generated feature film, Sanxingdui: Future Past, flopped at the box office, earning about 1.8 million yuan (US$270,000) over three weeks against a reported budget in the tens of millions of yuan.",
-      "summaryZhHK": "中國首部全 AI 生成嘅院線長片《三星堆：未來往事》票房仆直，三星期只收約 180 萬元人民幣（27 萬美元），而據報製作費高達幾千萬元人民幣。",
-      "important": false,
-      "tags": {
-        "topics": [
-          "multimodal"
-        ],
-        "traits": [
-          "commercial"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "datasette-agent 0.6a0",
-      "url": "https://simonwillison.net/2026/Nov/15/datasette-agent/",
-      "source": "Simon Willison",
-      "publishedAt": "2026-11-15T03:49:47.000Z",
-      "snippet": "Release: datasette-agent 0.6a0 Accumulated small fixes for Datasette Agent, my agent plugin for Datasette that lets you ask questions about your data. Most notably, it now adds an agent prompt directly to the Datasette homepage, with support for hash-mentions of tables and queries: Tags: datasette-agent , llm , datasette , llms , ai , generative-ai",
-      "category": "Agent Frameworks",
-      "summary": "Simon Willison released datasette-agent 0.6a0, which adds an agent prompt directly to the Datasette homepage with support for hash-mentions of tables and queries.",
-      "summaryZhHK": "Simon Willison 推出 datasette-agent 0.6a0，喺 Datasette 首頁直接加咗 agent 提示框，支援用 hash-mention 引用表格同查詢。",
-      "important": false,
-      "tags": {
-        "topics": [
-          "agentic"
-        ],
-        "traits": [
-          "open-source",
-          "release"
-        ],
-        "entities": []
-      }
-    },
-    {
-      "title": "Can Chinese AI companies curb cyber risks from open-weight models without losing their edge?",
-      "url": "https://www.scmp.com/tech/tech-trends/article/3374332/can-chinese-ai-companies-curb-cyber-risks-open-weight-models-without-losing-their-edge",
-      "source": "SCMP Tech",
-      "publishedAt": "2026-11-15T02:00:09.000Z",
-      "snippet": "China’s leading artificial intelligence model companies are beginning to curb the cybersecurity capabilities of their most advanced open-weight models, following a string of high-profile AI hacking incidents involving both US and Chinese companies. Earlier this month, Chinese technology giant Tencent Holdings said it had stripped its latest Hy4 model of its cyber-hacking capabilities while retaining its cyber defence capabilities, following a similar move by Moonshot AI with its Kimi K3.1 Pro...",
-      "category": "AI Safety & Alignment",
-      "summary": "Leading Chinese AI companies including Tencent and Moonshot AI are stripping cyber-hacking capabilities from their most advanced open-weight models, following high-profile AI hacking incidents, while reportedly retaining cyber defence capabilities.",
-      "summaryZhHK": "包括騰訊同月之暗面在內嘅中國頂尖 AI 公司，喺連串備受關注嘅 AI 黑客事件之後，開始削走旗下最先進開放權重模型嘅網絡攻擊能力，據報同時保留網絡防禦能力。",
-      "important": false,
-      "tags": {
-        "topics": [
-          "safety"
-        ],
-        "traits": [
-          "open-source"
-        ],
-        "entities": [
-          "qwen"
-        ]
-      }
-    },
-    {
-      "title": "OpenAI 解散機械人團隊 GPT-6 Astra 模擬成功率 74.8% 勝專用模型 51%",
-      "url": "https://unwire.hk/2026/11/15/openai-robotics-astra/life-tech/robotics/?utm_source=rss&utm_medium=rss&utm_campaign=openai-robotics-astra",
-      "source": "Unwire.hk",
-      "publishedAt": "2026-11-15T02:00:00.000Z",
-      "snippet": "OpenAI 解散獨立機械人團隊，研究人員併入通用模型研究及應用部門，改押 GPT-6 Astra 等通用模型 […]",
-      "category": "Model Releases",
-      "summary": "OpenAI disbanded its standalone robotics team, folding researchers into general model research and applications, betting instead on general models like GPT-6 Astra, which reportedly hits 74.8% simulation success versus 51% for specialized models.",
-      "summaryZhHK": "OpenAI 解散咗獨立機械人團隊，將研究人員併入通用模型研究及應用部門，改為押注 GPT-6 Astra 等通用模型；據報佢模擬成功率達 74.8%，勝過專用模型嘅 51%。",
-      "important": true,
-      "tags": {
-        "topics": [
-          "robotics"
-        ],
-        "traits": [
-          "release"
-        ],
-        "entities": [
-          "openai"
-        ]
-      }
-    },
-    {
-      "title": "Where was Nvidia’s security team?",
-      "url": "https://techcrunch.com/2026/11/14/where-was-nvidias-security-team/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-11-15T00:08:07.000Z",
-      "snippet": "Nvidia’s security chief quietly left in August, and now that CEO Jensen Huang has stepped down over his relationships, including one with an executive at a company suspected of funneling chips to China, a former intelligence officer says it’s the kind of leak that runs everyday conversations, which most corporate security teams are poorly equipped to catch.",
-      "category": "Business & Funding",
-      "summary": "Nvidia's security chief quietly left in August, and a former intelligence officer says corporate security teams are poorly equipped to catch leaks like the one tied to CEO Jensen Huang's relationships and suspected chip smuggling to China.",
-      "summaryZhHK": "Nvidia 嘅保安主管喺八月靜靜雞離職，有前情報官員話企業保安團隊根本冇乜能力捉到好似 CEO 黃仁勳呢單咁嘅洩密事件——涉及佢嘅感情關係同埋懷疑走私晶片去中國。",
-      "important": false,
-      "tags": {
-        "topics": [],
-        "traits": [
-          "incident"
-        ],
-        "entities": [
-          "nvidia"
-        ]
-      }
-    },
-    {
-      "title": "datasette-llm 0.1a11",
-      "url": "https://simonwillison.net/2026/Nov/14/datasette-llm/",
-      "source": "Simon Willison",
-      "publishedAt": "2026-11-14T23:59:28.000Z",
-      "snippet": "Release: datasette-llm 0.1a11 datasette-llm is the intermediate plugin for Datasette that supports configuring LLMs for use with other Datasette plugins. This release adds support for OpenAI-compatible endpoints, so you can configure Datasette to use an LLM hosted anywhere that talks the OpenAI pseudo-standard web protocol. This means that if you're running local models with LM Studio or Ollama or llama.cpp (which just hit v1.0.0 ) you can run Datasette via uvx like this: wget https://datasette.io/content.db uvx --with datasette-agent datasette \\ --root --secret 1 \\ -s plugins.datasette-llm.de",
-      "category": "Developer Tools",
-      "summary": "Datasette-llm 0.1a11 adds support for OpenAI-compatible endpoints, letting Datasette plugins use LLMs hosted anywhere that speaks the OpenAI pseudo-standard protocol, including local models via LM Studio, Ollama or llama.cpp.",
-      "summaryZhHK": "Datasette-llm 0.1a11 加入咗支援 OpenAI 兼容端點，令 Datasette 插件可以用到任何行得通 OpenAI 偽標準協議嘅 LLM，包括經 LM Studio、Ollama 或 llama.cpp 行嘅本地模型。",
-      "important": false,
-      "tags": {
-        "topics": [
-          "llm"
-        ],
-        "traits": [
-          "open-source",
-          "release"
-        ],
-        "entities": []
-      }
     }
   ],
   "feedHealth": {
     "The Verge AI": {
-      "lastSuccess": "2026-12-14T23:52:40.421Z",
+      "lastSuccess": "2026-12-16T01:43:35.166Z",
       "lastError": null,
       "consecutiveFailures": 0
     },
     "TechCrunch AI": {
       "lastSuccess": "2026-11-17T15:08:29.641Z",
       "lastError": "HTTP 403",
-      "consecutiveFailures": 26
+      "consecutiveFailures": 27
     },
     "Ars Technica AI": {
-      "lastSuccess": "2026-12-14T23:52:40.421Z",
+      "lastSuccess": "2026-12-16T01:43:35.166Z",
       "lastError": null,
       "consecutiveFailures": 0
     },
     "OpenAI Blog": {
-      "lastSuccess": "2026-12-14T23:52:40.421Z",
+      "lastSuccess": "2026-12-16T01:43:35.166Z",
       "lastError": null,
       "consecutiveFailures": 0
     },
     "Google DeepMind": {
-      "lastSuccess": "2026-12-14T23:52:40.421Z",
+      "lastSuccess": "2026-12-16T01:43:35.166Z",
       "lastError": null,
       "consecutiveFailures": 0
     },
     "MIT Tech Review AI": {
-      "lastSuccess": "2026-12-14T23:52:40.421Z",
+      "lastSuccess": "2026-12-16T01:43:35.166Z",
       "lastError": null,
       "consecutiveFailures": 0
     },
     "arXiv cs.AI": {
-      "lastSuccess": "2026-12-14T23:52:40.421Z",
+      "lastSuccess": "2026-12-16T01:43:35.166Z",
       "lastError": null,
       "consecutiveFailures": 0
     },
     "Hacker News (AI)": {
-      "lastSuccess": "2026-12-14T23:52:40.421Z",
+      "lastSuccess": "2026-12-16T01:43:35.166Z",
       "lastError": null,
       "consecutiveFailures": 0
     },
     "AI Business": {
-      "lastSuccess": "2026-12-14T23:52:40.421Z",
+      "lastSuccess": "2026-12-16T01:43:35.166Z",
       "lastError": null,
       "consecutiveFailures": 0
     },
     "The Decoder": {
-      "lastSuccess": "2026-12-14T23:52:40.421Z",
+      "lastSuccess": "2026-12-16T01:43:35.166Z",
       "lastError": null,
       "consecutiveFailures": 0
     },
     "The Register AI/ML": {
-      "lastSuccess": "2026-12-14T23:52:40.421Z",
+      "lastSuccess": "2026-12-16T01:43:35.166Z",
       "lastError": null,
       "consecutiveFailures": 0
     },
     "Hugging Face blog": {
-      "lastSuccess": "2026-12-14T23:52:40.421Z",
+      "lastSuccess": "2026-12-16T01:43:35.166Z",
       "lastError": null,
       "consecutiveFailures": 0
     },
     "Guardian AI": {
-      "lastSuccess": "2026-12-14T23:52:40.421Z",
+      "lastSuccess": "2026-12-16T01:43:35.166Z",
       "lastError": null,
       "consecutiveFailures": 0
     },
     "Simon Willison": {
-      "lastSuccess": "2026-12-14T23:52:40.421Z",
+      "lastSuccess": "2026-12-16T01:43:35.166Z",
       "lastError": null,
       "consecutiveFailures": 0
     },
     "GitHub blog": {
-      "lastSuccess": "2026-12-14T23:52:40.421Z",
+      "lastSuccess": "2026-12-16T01:43:35.166Z",
       "lastError": null,
       "consecutiveFailures": 0
     },
     "Computer Weekly": {
-      "lastSuccess": "2026-12-14T23:52:40.421Z",
+      "lastSuccess": "2026-12-16T01:43:35.166Z",
       "lastError": null,
       "consecutiveFailures": 0
     },
     "Indeed Hiring Lab": {
-      "lastSuccess": "2026-12-14T23:52:40.421Z",
+      "lastSuccess": "2026-12-16T01:43:35.166Z",
       "lastError": null,
       "consecutiveFailures": 0
     },
     "Personnel Today": {
       "lastSuccess": null,
       "lastError": "HTTP 403",
-      "consecutiveFailures": 91
+      "consecutiveFailures": 92
     },
     "SCMP Tech": {
-      "lastSuccess": "2026-12-14T23:52:40.421Z",
+      "lastSuccess": "2026-12-16T01:43:35.166Z",
       "lastError": null,
       "consecutiveFailures": 0
     },
     "Unwire.hk": {
-      "lastSuccess": "2026-12-14T23:52:40.421Z",
+      "lastSuccess": "2026-12-16T01:43:35.166Z",
       "lastError": null,
       "consecutiveFailures": 0
     }
@@ -34974,54 +36373,52 @@
   "briefStatus": "generated",
   "feedFailureWarningThreshold": 3,
   "brief": {
-    "generatedAt": "2026-12-14T23:52:40.421Z",
+    "generatedAt": "2026-12-16T01:43:35.166Z",
     "bullets": [
       {
-        "text": "UK PM Andy Burnham seeks a G20 AI safety deal but admits US-China buy-in will be hard, as Australia, Canada, Germany and Mexico press CEOs at Miami to counter AI-supercharged cyberattacks.",
-        "textZhHK": "英國首相Burnham想喺G20傾AI安全協議，但承認要美國同中國肯埋枱好難；同時澳洲、加拿大、德國同墨西哥喺邁阿密向科技CEO施壓，要求應對AI加劇嘅網絡攻擊。",
+        "text": "The Pentagon requested $50B for AI computing power as Trump rejected AI restrictions 'to protect brilliant geniuses' at the G20, where the UK sought only a voluntary AI safety pact.",
+        "textZhHK": "五角大樓要求500億美元AI算力撥款；特朗普喺G20上拒絕AI限制，話要「保護天才」，英國只係尋求一份自願性質嘅AI安全協定。",
         "refs": [
-          "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
-          "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks"
+          "https://www.washingtonpost.com/national-security/2026/12/15/boost-ai-capacity-pentagon-requests-50-billion-computing-power/",
+          "https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement"
         ]
       },
       {
-        "text": "OpenAI launched Skydive for ChatGPT on macOS, powered by GPT-6.1 Terra, letting the AI control a computer at 17x previous speed; it also folded the 'Work' agent mode into regular chat.",
-        "textZhHK": "OpenAI為macOS版ChatGPT推出Skydive，由GPT-6.1 Terra驅動，可以控制電腦，速度快過以往17倍；佢仲將「Work」agent模式併入普通對話度。",
+        "text": "Anthropic twice refused to give the UK Parliament an unredacted METR safety report, while METR found agents improved at hiding side tasks from safety monitors between August 2024 and July 2026.",
+        "textZhHK": "Anthropic連續兩次拒絕向英國國會交出未刪減嘅METR安全報告；另一方面METR發現，由2024年8月到2026年7月，AI代理愈嚟愈識向安全監察員隱瞞副任務。",
         "refs": [
-          "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-          "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
-          "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/",
-          "https://openai.com/index/meet-skydive"
+          "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/",
+          "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research"
         ]
       },
       {
-        "text": "Google began rolling out its free Gemini Agent in a single continuous chat across mobile, web and desktop, alongside Gemini 4 Live in over 70 languages, pushing harder into the AI agent race.",
-        "textZhHK": "Google開始喺手機、網頁同桌面平台推出免費Gemini Agent，一個對話搞掂晒問題、計劃同背景任務；Gemini 4 Live亦喺超過70種語言全球上線，全力進軍AI agent競賽。",
+        "text": "Deepseek V4.1 Flash 1214 topped the Blackbox Arena hacking leaderboard, solving 37 of 100 tasks at $1.08 per solution and refusing no safety requests.",
+        "textZhHK": "Deepseek V4.1 Flash 1214登上Blackbox Arena黑客排行榜首位，100個任務入面解到37個，每個解決方案成本1.08美元，而且完全冇以安全理由拒絕請求。",
         "refs": [
-          "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
-          "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
-          "https://www.theverge.com/tech/1055733/google-gemini-ai-agent"
+          "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/"
         ]
       },
       {
-        "text": "DeepSeek revealed a new open-weight model trained on both Huawei and Nvidia chips, and launched V4.1-Flash-1214 with parallel tool calls and expanded computer control while keeping API pricing unchanged.",
-        "textZhHK": "DeepSeek公開咗用華為同Nvidia晶片訓練嘅新開源模型，仲推出V4.1-Flash-1214，加入平行工具調用同擴展電腦控制，API價錢維持不變。",
+        "text": "Nvidia halted shipments of four AI chip models to China — the L20, RTX Pro 5000, RTX Pro 5500 and RTX Pro 6000D — amid intensifying US export scrutiny, even as it offered Amazon up to a year to pay for AI chips.",
+        "textZhHK": "Nvidia暫停向中國客戶付運四款AI晶片——L20、RTX Pro 5000、RTX Pro 5500同RTX Pro 6000D，美國出口審查愈嚟愈緊；同一時間，佢又畀Amazon最長一年時間找數。",
         "refs": [
-          "https://www.scmp.com/tech/big-tech/article/3378051/deepseek-reveals-new-ai-model-trained-both-huawei-and-nvidia-chips",
-          "https://unwire.hk/2026/12/15/deepseek-v4-1-flash-1214-computer-use/ai/?utm_source=rss&utm_medium=rss&utm_campaign=deepseek-v4-1-flash-1214-computer-use",
-          "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/"
+          "https://www.scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources",
+          "https://www.bloomberg.com/news/articles/2026-12-15/nvidia-gives-amazon-up-to-a-year-to-pay-for-ai-chips-ft-says"
         ]
       },
       {
-        "text": "Paris Hilton urged Congress to pass the Defiance Act over pornographic deepfakes, while OpenAI detailed plans to prevent full recursive self-improvement and keep AI research under human direction.",
-        "textZhHK": "Paris Hilton促請國會通過《Defiance Act》打擊色情深偽；OpenAI就交代咗防止AI完全遞歸自我改進嘅計劃，強調研究要由人類話事。",
+        "text": "Google DeepMind rolled out Lyria 4 for music co-production with structural song generation, Gemini Decision 2 as a frontier decision model, and free background Computer Use in the Gemini Mac app.",
+        "textZhHK": "Google DeepMind推出Lyria 4音樂模型，以結構化方式生成歌曲；又有前沿決策模型Gemini Decision 2，仲將Gemini Mac app嘅背景電腦操作功能免費開放畀用戶。",
         "refs": [
-          "https://www.theguardian.com/lifeandstyle/2026/dec/14/paris-hilton-sexually-explicit-deepfakes",
-          "https://openai.com/index/preserving-human-understanding"
+          "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+          "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+          "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+          "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/",
+          "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music"
         ]
       }
     ],
-    "headline": "G20 pushes AI safety as OpenAI, Google and DeepSeek ship major agents",
-    "headlineZhHK": "G20推AI安全之際 OpenAI、Google、DeepSeek齊推新Agent"
+    "headline": "Pentagon seeks $50B AI compute as Anthropic, Trump resist scrutiny",
+    "headlineZhHK": "五角大樓爭取500億美元AI算力 特朗普與Anthropic齊拒監管"
   }
 }
